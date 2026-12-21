@@ -22,16 +22,16 @@ description: Where evidence for a Watchline portfolio coherence report comes fro
 | CONNECTED_BY_CURATION | 100 | hand-verified by a person, with evidence; says operator, not owner |
 One edge per pair is used for the graph: curated, else deed, else name, else address, else Splink (company ranks after deed, before name). The KG keeps every type.
 
-## Justfix Neo4j KG (neo4j-justfix)
+## Justfix Neo4j KG (direct connection; credentials in `.env`)
 Nodes: Landlord(nodeId,name,businessAddress,isMasked), Lot(bbl,address,unitsRes,buildingClass,assessedTotal,hpdRegistered,yearBuilt), Building(bin), Registration, Contact, Deed(documentId,docType,recordedDate,amount), Grantee/Grantor(name,nameKey,partyKey,mailingAddress,zip), DosEntity (no relationships yet: unusable), WoW_Portfolio, Watchline_Portfolio (portfolioId, origId, landlordNames, relatedPortfoliosBbls).
 Rels: COVERS (Landlord->Lot), IN_WOW_PORTFOLIO / IN_WATCHLINE_PORTFOLIO (Landlord and Lot -> portfolio), HAS_DEED, HAS_GRANTEE, HAS_GRANTOR, HAS_BUILDING, HAS_REGISTRATION, HAS_CONTACT, CONNECTED_BY_*.
 Gotchas:
-- `get_neo4j_schema` fails (apoc); use `CALL db.schema.visualization()`.
+- `apoc.meta.schema` fails on this database; get the schema with `CALL db.schema.visualization()`.
 - `Deed.recordedDate` may be a date type: compare with `toString()`.
 - Lots have NO assembly district. Get AD from Postgres `pluto_latest_districts_25a.assem_dist` (text; bbl is text) and pass BBLs into Cypher.
 - Latest deed = order by `toString(recordedDate)` DESC; take head.
 
-## Postgres (postgres-justfix, nycdb)
+## Postgres (`JUSTFIX_DATABASE_URL`, nycdb)
 - Has hpd_registrations, hpd_contacts, hpd_violations, dof_exemptions, pluto_latest, pluto_latest_districts_25a, ACRIS tables.
 - Does NOT have wow_*/watchline_* tables or the provenance tables (`watchline_deed_nodes`, `watchline_company_nodes`, `watchline_curated_nodes`). Those are in the Watchline database (`WATCHLINE_DATABASE_URL`, not connected here).
 - HPD bbl = `boroid::text || lpad(block::text,5,'0') || lpad(lot::text,4,'0')`. Contact types: CorporateOwner, HeadOfficer, Officer, Agent, IndividualOwner, SiteManager.
