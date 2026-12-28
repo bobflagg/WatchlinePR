@@ -38,8 +38,6 @@ class Edge:
     target: int
     edge_type: str
     weight: float | None
-    in_wow: bool
-    in_watchline: bool
 
 
 @dataclass(frozen=True)
@@ -68,7 +66,7 @@ def load_portfolio(run_cypher: RunCypher, portfolio_id: str) -> Portfolio:
         for r in landlord_rows
     )
     edges = tuple(
-        Edge(r["source"], r["target"], r["edgeType"], r.get("weight"), bool(r.get("inWow")), bool(r.get("inWatchline")))
+        Edge(r["source"], r["target"], r["edgeType"], r.get("weight"))
         for r in edge_rows
     )
 

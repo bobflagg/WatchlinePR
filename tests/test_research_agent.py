@@ -134,3 +134,11 @@ def test_the_run_stops_at_a_cap_and_marks_the_rest_not_checked():
 def test_no_model_means_nothing_is_researched():
     r, led, b = go(q(), None)
     assert r.outcome == "not_checked" and "no model" in r.reason and b.searches == 0
+
+
+def test_a_model_error_fails_the_question_and_not_the_run():
+    def broken(system, user):
+        raise RuntimeError("404 model: nope")
+    r, led, _ = go(q(), broken)
+    assert r.outcome == "failed" and r.reason == "RuntimeError" and "404" not in led.get(r.item_ids[0]).claim
+    assert "the model call raised RuntimeError" in led.get(r.item_ids[0]).claim

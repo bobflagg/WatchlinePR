@@ -139,7 +139,12 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
     for _ in range(MAX_TURNS):
         if budget.tokens_left <= 0:
             return unchecked("the token ceiling was reached")
-        act = _action(agent(SYSTEM, _prompt(q, allow, log)))
+        try:
+            reply = agent(SYSTEM, _prompt(q, allow, log))
+        except Exception as e:   # a model error (a wrong model name, no network) fails this question, not the run
+            return QuestionResult(q, "failed", type(e).__name__, allow.used_searches, allow.used_fetches,
+                                  item_ids=(_check(ledger, q, "failed", f"Research failed (the model call raised {type(e).__name__}): {q.text}"),))
+        act = _action(reply)
         if act is None:
             bad_replies += 1
             if bad_replies >= 2:

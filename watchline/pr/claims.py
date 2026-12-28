@@ -79,6 +79,15 @@ def names_entity(passage: str, entity: str) -> bool:
     return bool(words) and all(w.casefold() in flat for w in words)
 
 
+_ORDER = re.compile(r"\b(appoint\w*|designat\w*|order\w*|direct\w*|grant\w*)\b", re.I)
+_ROLE = re.compile(r"\b(receiver|administrator)\b", re.I)
+
+
+def is_order(passage: str) -> bool:
+    """The passage says an order appoints or names a receiver or administrator (a docket caption alone does not)."""
+    return bool(_ORDER.search(passage) and _ROLE.search(passage))
+
+
 def judge(llm: LLM | None, claim: Claim) -> tuple[str, str]:
     if llm is None:
         return UNRESOLVED, "no model was available to check the claim against its passage"
@@ -139,6 +148,6 @@ def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None,
         site = "an official site" if cls == "official" else "a site that is not an official record"
         item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),
                           source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=f"{c.entity}: {c.text.strip()}",
-                          capacity=c.capacity, as_of=c.retrieved)
+                          capacity=c.capacity if c.capacity != "receiver" or (cls == "official" and is_order(c.passage)) else None, as_of=c.retrieved)
         out.append(Result(c, SUPPORTED, reason, cls, item.id))
     return out

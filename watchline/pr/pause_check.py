@@ -15,6 +15,7 @@ from watchline.pr.collectors.compute_shares import OUTSIDE_PAUSE_SHARE, Shares
 from watchline.pr.collectors.resolve_entities import ResolvedEntities
 from watchline.pr.ledger import Ledger, LedgerItem
 from watchline.pr.levels import LevelResult, level_of, relied_on
+from watchline.pr.research_run import is_order_lead, lead_url
 from watchline.pr.rubric import CANT_TELL, NETWORK, NETWORK_SHARE, SEVERAL, Verdict
 
 MARGIN_POINTS = 10
@@ -24,6 +25,7 @@ ALIAS = "alias"
 OUTSIDE = "outside_owners"
 FRAGILE = "fragile_level"
 LEAD = "unverified_claim"
+COURT = "court_order"
 
 
 @dataclass(frozen=True)
@@ -141,7 +143,17 @@ def find_level_pauses(levels: LevelResult, shares: Shares, resolved: ResolvedEnt
         ], p.names)
 
     on_links = {l.key.split(":", 1)[1] for l in levels.links if l.key.split(":", 1)[0] in ("person", "manager")}
-    for lead in (i for i in ledger.items if i.kind == "lead" and on_links & set(i.entities)):
+    for lead in (i for i in ledger.items if is_order_lead(i)):   # research found an order on an official site: Bob decides whether it counts (R5)
+        who, url = (lead.entities[0] if lead.entities else "a receiver"), lead_url(lead) or ""
+        n = len(levels.core)
+        add(COURT,
+            f"Research found a page on an official site that appears to show a court order naming a receiver or administrator: {lead.claim} "
+            f"({url}). Read it first. Does it cover {'both buildings' if n == 2 else f'all {n} core buildings'}?",
+            [lead], [
+                Choice(1, f"Yes: count it as a level 2 link for all {n} buildings", "The report adds a level 2 link (one operator) that cites the order; it can lift a lower level to 2.", "count_order"),
+                Choice(2, "No or not sure: keep it as a lead", "The report lists it under what we couldn't confirm; the level does not change.", "lead_only"),
+            ], (who, url))
+    for lead in (i for i in ledger.items if i.kind == "lead" and not is_order_lead(i) and on_links & set(i.entities)):
         add(LEAD,
             f"A source that is not a court order or an HPD record says: {lead.claim} ({lead.source.removeprefix('Lead, not verified: ')}). "
             "It cannot raise the level. How should the report treat it?",

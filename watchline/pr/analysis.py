@@ -18,6 +18,7 @@ from watchline.pr.collectors.deed_groups import DeedGroups, collect_deed_groups
 from watchline.pr.collectors.deeds import DeedFindings, collect_deeds
 from watchline.pr.collectors.dos import collect_dos
 from watchline.pr.collectors.hpd_litigation import collect_litigation
+from watchline.pr.research_run import is_order_lead, lead_url, replay
 from watchline.pr.collectors.footprints import collect_footprints, collect_manager_footprints
 from watchline.pr.collectors.hpd_roles import HpdFindings, collect_hpd_roles
 from watchline.pr.collectors.load_portfolio import Portfolio, load_portfolio
@@ -44,6 +45,7 @@ class Decisions:
     """What the reviewer has decided so far; each changes the numbers, so the analysis runs again."""
     hdfc_llc_as_network: bool = False
     merges: tuple[tuple[str, ...], ...] = ()
+    orders: tuple[tuple[str, str], ...] = ()   # (name, URL) of a court order the reviewer confirmed covers the cluster's buildings
 
 
 @dataclass
@@ -118,7 +120,8 @@ class ClusterError(ValueError):
 
 
 def analyze(portfolio_id: str, ad: str | int, runners: Runners, decisions: Decisions = Decisions(),
-            cluster: tuple[str, ...] | None = None, leads: tuple[dict, ...] = (), today: str | None = None) -> Analysis:
+            cluster: tuple[str, ...] | None = None, leads: tuple[dict, ...] = (), today: str | None = None,
+            research: tuple[dict, ...] = ()) -> Analysis:
     ledger = Ledger()
     portfolio = load_portfolio(runners.cypher, portfolio_id)
     scope = scope_ad(runners.sql, portfolio, ad, ledger)
@@ -145,8 +148,10 @@ def analyze(portfolio_id: str, ad: str | int, runners: Runners, decisions: Decis
         footprints = collect_footprints(runners.sql, hpd, ledger)
         manager_footprints = collect_manager_footprints(runners.sql, hpd, core, ledger)
         litigation = collect_litigation(runners.sql, core, ledger, today)
+        replay(ledger, research)   # items the research made earlier (never searched again here)
+        confirmed = [i for i in ledger.items if is_order_lead(i) and (i.entities[0] if i.entities else "", lead_url(i)) in set(decisions.orders)]
         levels = assess_cluster(core, portfolio, shares, deeds, hpd, hubs, acris, prov, groups, resolved, footprints, ledger,
-                                manager_footprints, litigation)
+                                manager_footprints, litigation, tuple(confirmed))
         collect_dos(runners.cypher, core, deeds, hpd, resolved, ledger)
         ledger.add(kind="check", role="context", tier="none", source="Not checked in this review", query_id="derived",
                    claim=("HPD housing litigation was checked. Supreme Court dockets and receivership orders were not, so a "

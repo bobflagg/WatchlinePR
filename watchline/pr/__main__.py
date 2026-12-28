@@ -30,6 +30,9 @@ def main(argv: list[str]) -> int:
                         help="the map's output file; PORTFOLIO_ID is then a cluster id and its core buildings are used")
     parser.add_argument("--lead", action="append", default=[], metavar="NAME|CLAIM|SOURCE",
                         help="an unverified claim about a name (for example a receiver from a docket seen elsewhere); repeatable; a lead, never evidence")
+    parser.add_argument("--research", action="store_true",
+                        help="after the analysis, search public sources for who the people and companies on the links are (needs TAVILY_API_KEY and ANTHROPIC_API_KEY; "
+                             "a budget of 12 searches, 20 fetches and 300,000 tokens); only for a cluster")
     parser.add_argument("--no-llm", action="store_true", help="write the report from the evidence's own wording (no API call)")
     parser.add_argument("--resume", metavar="RUN_ID", help="resume a run that stopped at a question")
     args = parser.parse_args(argv)
@@ -60,13 +63,23 @@ def main(argv: list[str]) -> int:
             llm = None if args.no_llm else anthropic_llm()
             if llm is None:
                 print('Writing the report from the evidence\'s own wording (no ANTHROPIC_API_KEY, or --no-llm).')
-            graph = build_graph(runners, checkpointer, llm=llm)
+            backend = None
+            if args.research:
+                from watchline.pr.research_tools import research_models, tavily_tools
+
+                tools, (agent, judge) = tavily_tools(), research_models()
+                backend = (tools, agent, judge) if tools and agent else None
+                if backend is None:
+                    print("Research skipped: it needs TAVILY_API_KEY and ANTHROPIC_API_KEY in .env.")
+                elif not args.cluster:
+                    print("Research skipped: it works on a map cluster (use --map-file or --cluster).")
+            graph = build_graph(runners, checkpointer, llm=llm, research=backend)
             if args.resume:
                 result = _resume_value(graph, config)
             else:
                 print(f"Run {run_id}: portfolio {args.portfolio_id}, Assembly District {args.ad}")
                 result = graph.invoke({"portfolio_id": args.portfolio_id, "ad": str(args.ad), "run_id": run_id,
-                                       "out_dir": str(out), "answers": [],
+                                       "out_dir": str(out), "answers": [], "research_on": bool(args.research),
                                        "leads": [dict(zip(("entity", "claim", "source"), (x.strip() for x in l.split("|", 2)))) for l in args.lead if l.count("|") == 2],
                                        "cluster": [b.strip() for b in (args.cluster or "").split(",") if b.strip()]}, config)
             while result.get("__interrupt__"):

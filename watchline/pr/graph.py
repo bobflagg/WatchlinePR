@@ -1,4 +1,4 @@
-"""The LangGraph app: analyze, pause_check (asks the reviewer, one question at a time), finish, write_report, verify,
+"""The LangGraph app: analyze, research (only with --research), pause_check (asks the reviewer, one question at a time), finish, write_report, verify,
 render_html.
 
 The collectors, shares and rubric run inside `analyze` (see analysis.py), so the nodes are few and each is safe to
@@ -35,6 +35,8 @@ class State(TypedDict, total=False):
     leads: list[dict[str, str]]   # {"entity", "claim", "source"}: unverified claims about a name, from outside sources
     cluster: list[str]   # core building BBLs of one map cluster; empty or missing: the old whole-portfolio verdict
     answers: list[dict[str, Any]]
+    research_on: bool    # --research was given
+    research: dict[str, Any]   # what the research found (see research_run.py); stored once, replayed into every rebuilt ledger
     status: str          # "ready" once no question is left, "done" after finish
     verdict: dict[str, Any]
     files: list[str]
@@ -47,7 +49,8 @@ class State(TypedDict, total=False):
 
 def decisions_from(answers: list[dict[str, Any]]) -> Decisions:
     merges = tuple(tuple(a["names"]) for a in answers if a["effect"] == "merge" and a["names"])
-    return Decisions(hdfc_llc_as_network=any(a["effect"] == "count_as_network" for a in answers), merges=merges)
+    orders = tuple((a["names"][0], a["names"][1]) for a in answers if a["effect"] == "count_order" and len(a["names"]) == 2)
+    return Decisions(hdfc_llc_as_network=any(a["effect"] == "count_as_network" for a in answers), merges=merges, orders=orders)
 
 
 def payload(pause: Pause, error: str | None = None) -> dict[str, Any]:
@@ -81,13 +84,15 @@ class Prepared:
     unconfirmed: list[dict[str, Any]]
 
 
-def build_nodes(runners: Runners, ask: Ask, llm: report_writer.LLM | None = None) -> dict[str, Callable[[State], dict[str, Any]]]:
-    """Node functions. `ask` is langgraph's interrupt in the real app and a stand-in in tests; `llm` writes the report text."""
+def build_nodes(runners: Runners, ask: Ask, llm: report_writer.LLM | None = None, research=None) -> dict[str, Callable[[State], dict[str, Any]]]:
+    """Node functions. `ask` is langgraph's interrupt in the real app and a stand-in in tests; `llm` writes the report text;
+    `research` is (tools, agent, judge) for --research, or None."""
     runners = cached_runners(runners)
 
     def analysis_for(state: State) -> Analysis:
         return analyze(state["portfolio_id"], state["ad"], runners, decisions_from(state.get("answers", [])),
-                       tuple(state.get("cluster") or ()) or None, tuple(state.get("leads") or ()))
+                       tuple(state.get("cluster") or ()) or None, tuple(state.get("leads") or ()),
+                       research=tuple((state.get("research") or {}).get("items", ())))
 
     def prepare(state: State) -> Prepared:
         """Deterministic: the analysis, the reviewer's answers in the ledger, the final verdict and the 'couldn't confirm' items."""
@@ -101,6 +106,19 @@ def build_nodes(runners: Runners, ask: Ask, llm: report_writer.LLM | None = None
         a = analysis_for({**state, "answers": []})
         return {"status": "analyzed", "answers": state.get("answers", []),
                 "verdict": {"label": a.verdict.label, "margin": a.verdict.margin, "level": a.verdict.level}}
+
+    def research_node(state: State) -> dict[str, Any]:
+        """Run the web research once and keep its ledger items in the state. A resumed run finds them there and searches nothing."""
+        if not state.get("research_on") or state.get("research") or not state.get("cluster"):
+            return {"research_on": bool(state.get("research_on"))}   # a node must write something; nothing to run
+        if research is None:
+            return {"research": {"items": [], "questions": [], "sources": [], "budget": "",
+                                 "skipped": "research was requested but the search tool or the model is not set up"}}
+        from watchline.pr.research_run import run_research
+
+        a = analysis_for({**state, "answers": [], "research": {}})
+        tools, agent, judge = research
+        return {"research": run_research(a, tuple(state.get("leads") or ()), tools, agent, judge, datetime.now(timezone.utc).date().isoformat())}
 
     def pause_check(state: State) -> dict[str, Any]:
         answers = list(state.get("answers", []))
@@ -156,9 +174,16 @@ def build_nodes(runners: Runners, ask: Ask, llm: report_writer.LLM | None = None
         (out / "report.html").write_text(html)
         (out / "ledger.json").write_text(p.ledger.to_json() + "\n")
         (out / "verdict.json").write_text(json.dumps(asdict(p.verdict), indent=2) + "\n")
-        return {"files": ["report.html", "ledger.json", "verdict.json"], "verdict": asdict(p.verdict)}
+        files = ["report.html", "ledger.json", "verdict.json"]
+        found = state.get("research") or {}
+        if found.get("questions") or found.get("sources"):   # what was asked and which pages were used (no pages, no searched addresses)
+            (out / "research").mkdir(exist_ok=True)
+            (out / "research" / "questions.json").write_text(json.dumps(found.get("questions", []), indent=2) + "\n")
+            (out / "research" / "sources.json").write_text(json.dumps(found.get("sources", []), indent=2) + "\n")
+            files += ["research/questions.json", "research/sources.json"]
+        return {"files": files, "verdict": asdict(p.verdict)}
 
-    return {"analyze": analyze_node, "pause_check": pause_check, "finish": finish, "write_report": write_report,
+    return {"analyze": analyze_node, "research": research_node, "pause_check": pause_check, "finish": finish, "write_report": write_report,
             "verify": verify, "render_html": render_html}
 
 
@@ -166,16 +191,17 @@ def route_after_pause(state: State) -> str:
     return "finish" if state.get("status") == "ready" else "pause_check"
 
 
-def build_graph(runners: Runners, checkpointer, ask: Ask | None = None, llm: report_writer.LLM | None = None):
+def build_graph(runners: Runners, checkpointer, ask: Ask | None = None, llm: report_writer.LLM | None = None, research=None):
     from langgraph.graph import END, START, StateGraph
     from langgraph.types import interrupt
 
-    nodes = build_nodes(runners, ask or interrupt, llm)
+    nodes = build_nodes(runners, ask or interrupt, llm, research)
     graph = StateGraph(State)
     for name, fn in nodes.items():
         graph.add_node(name, fn)
     graph.add_edge(START, "analyze")
-    graph.add_edge("analyze", "pause_check")
+    graph.add_edge("analyze", "research")
+    graph.add_edge("research", "pause_check")
     graph.add_conditional_edges("pause_check", route_after_pause, {"pause_check": "pause_check", "finish": "finish"})
     graph.add_edge("finish", "write_report")
     graph.add_edge("write_report", "verify")

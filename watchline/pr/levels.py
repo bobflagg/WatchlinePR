@@ -114,7 +114,7 @@ def _claim_ids(ledger: Ledger, kinds: tuple[str, ...], *needles: str) -> tuple[s
 def build_links(
     core: tuple[str, ...], portfolio: Portfolio, shares: Shares, deeds: DeedFindings, hpd: HpdFindings, hubs: AddressFindings,
     acris: tuple[FinancingCluster, ...], prov: ProvenanceFindings, groups: DeedGroups, resolved: ResolvedEntities,
-    footprints: dict[str, int], ledger: Ledger, manager_footprints: dict[str, int] | None = None, litigation=None,
+    footprints: dict[str, int], ledger: Ledger, manager_footprints: dict[str, int] | None = None, litigation=None, orders=(),
 ) -> list[PairLink]:
     from watchline.pr.rubric import _tie  # the same plain wording the old rubric used for deed ties
 
@@ -171,6 +171,10 @@ def build_links(
                 else:
                     add(a, b, 2, f"person:{name}", f"HPD lists {name} as head officer or individual owner of their owner companies, "
                         f"and for {_lots(reach)} citywide, which looks more like a manager or court-appointed receiver than an owner", ids)
+        # Level 2: a court order the reviewer confirmed names a receiver or administrator for these buildings (research, after a pause)
+        for item in orders:
+            who = item.entities[0] if item.entities else "a receiver"
+            add(a, b, 2, f"order:{who}", f"a court order, confirmed by the reviewer, names {who} as receiver or administrator for them", (item.id,))
         # Level 2: a party HPD named as respondent for both buildings (it may be an owner, a manager or a receiver)
         for name, lots in respondents.items():
             if a in lots and b in lots:
@@ -228,14 +232,14 @@ def build_links(
 def assess_cluster(
     core: tuple[str, ...], portfolio: Portfolio, shares: Shares, deeds: DeedFindings, hpd: HpdFindings, hubs: AddressFindings,
     acris: tuple[FinancingCluster, ...], prov: ProvenanceFindings, groups: DeedGroups, resolved: ResolvedEntities,
-    footprints: dict[str, int], ledger: Ledger, manager_footprints: dict[str, int] | None = None, litigation=None,
+    footprints: dict[str, int], ledger: Ledger, manager_footprints: dict[str, int] | None = None, litigation=None, orders=(),
 ) -> LevelResult:
     links = build_links(core, portfolio, shares, deeds, hpd, hubs, acris, prov, groups, resolved, footprints, ledger,
-                        manager_footprints, litigation)
+                        manager_footprints, litigation, orders)
     level = level_of(core, links)
     for l in links:   # every item a link rests on records the level and the party it points to
         for item_id in l.ids:
-            ledger.annotate(item_id, level=l.level, capacity=CAPACITY[l.level])
+            ledger.annotate(item_id, level=l.level, capacity="receiver" if l.key.startswith("order:") else CAPACITY[l.level])
     basis = relied_on(core, links)
     keys = {l.key for l in basis if l.level <= level}
     fragile = level < 5 and any(level_of(core, [l for l in basis if l.key != k]) > level for k in keys)

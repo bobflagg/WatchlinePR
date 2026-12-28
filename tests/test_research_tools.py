@@ -76,3 +76,14 @@ def test_models_come_from_the_environment(monkeypatch):
     assert [c["model"] for c in client.calls] == ["agent-model", "judge-model"]
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     assert research_models() == (None, None)
+
+
+def test_a_langchain_style_model_name_loses_its_provider_prefix(monkeypatch):
+    from watchline.pr.research_tools import model_name
+    assert model_name("anthropic:claude-sonnet-5-5") == "claude-sonnet-5-5" and model_name("claude-sonnet-5-5") == "claude-sonnet-5-5"
+    monkeypatch.setenv("RESEARCH_MODEL", "anthropic:agent-model")
+    monkeypatch.setenv("JUDGE_MODEL", "")
+    client = Client()
+    agent, judge = research_models(client)
+    agent("s", "u"); judge("s", "u")
+    assert [c["model"] for c in client.calls][0] == "agent-model" and client.calls[1]["model"]   # an empty value falls back to the default

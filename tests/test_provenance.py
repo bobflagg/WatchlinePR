@@ -12,7 +12,7 @@ from watchline.pr.ledger import Ledger
 
 
 def edge(a, b, kind):
-    return {"source": a, "target": b, "edgeType": kind, "weight": 1.0, "inWow": False, "inWatchline": True}
+    return {"source": a, "target": b, "edgeType": kind, "weight": 1.0}
 
 
 def built():

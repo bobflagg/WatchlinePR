@@ -31,8 +31,7 @@ PORTFOLIO_EDGES = Query(
 MATCH (p:Portfolio {portfolioId: $portfolio_id})<-[:IN_PORTFOLIO]-(a:Landlord)
 MATCH (a)-[r]-(b:Landlord)-[:IN_PORTFOLIO]->(p)
 WHERE type(r) STARTS WITH 'CONNECTED_BY' AND a.nodeId < b.nodeId
-RETURN a.nodeId AS source, b.nodeId AS target, type(r) AS edgeType, r.weight AS weight,
-       r.inWow AS inWow, r.inWatchline AS inWatchline
+RETURN a.nodeId AS source, b.nodeId AS target, type(r) AS edgeType, r.weight AS weight
 ORDER BY source, target, edgeType
 """,
 )

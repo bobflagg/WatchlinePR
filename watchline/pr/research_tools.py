@@ -77,9 +77,15 @@ def claude_llm(model: str, max_tokens: int = 2000, client: Any = None) -> LLM:
     return call
 
 
+def model_name(value: str | None) -> str:
+    """A model id for the API. A provider prefix written the LangChain way ('anthropic:claude-sonnet-5-5') is dropped."""
+    value = (value or "").strip()
+    return (value.split(":", 1)[1] if value.lower().startswith("anthropic:") else value) or MODEL
+
+
 def research_models(client: Any = None) -> tuple[LLM | None, LLM | None]:
     """(agent, judge) from RESEARCH_MODEL and JUDGE_MODEL; (None, None) without an ANTHROPIC_API_KEY."""
     if client is None and not os.environ.get("ANTHROPIC_API_KEY"):
         return None, None
-    return (claude_llm(os.environ.get("RESEARCH_MODEL") or MODEL, 2000, client),
-            claude_llm(os.environ.get("JUDGE_MODEL") or MODEL, 300, client))
+    return (claude_llm(model_name(os.environ.get("RESEARCH_MODEL")), 2000, client),
+            claude_llm(model_name(os.environ.get("JUDGE_MODEL")), 300, client))
