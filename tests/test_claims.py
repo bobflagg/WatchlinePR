@@ -75,3 +75,14 @@ def test_without_a_model_nothing_is_accepted():
 def test_an_http_source_is_invalid():
     [r] = validate_claims([claim(url="http://www.nycourts.gov/case/1")], {"http://www.nycourts.gov/case/1": PAGE}, llm_says("supported"), Ledger())
     assert r.source_class == "invalid" and r.verdict == "unsupported"
+
+
+def test_a_claim_may_not_state_an_address_the_agent_searched_with_and_saved_text_is_redacted():
+    from watchline.pr.claims import redact
+    led = Ledger()
+    [r] = validate_claims([claim(text="Pat Rivera lives at 12 Oak Street and was appointed receiver")], {URL: PAGE}, llm_says("supported"), led,
+                          private=("12 OAK STREET",))
+    assert r.verdict == "unsupported" and "states an address" in r.reason and "12 Oak" not in led.get(r.item_id).claim
+    assert redact("filed at 12 oak street, Bronx", ("12 OAK STREET",)) == "filed at [address], Bronx"
+    [ok] = validate_claims([claim()], {URL: PAGE}, llm_says("supported"), Ledger(), private=("12 OAK STREET",))
+    assert ok.verdict == "supported"

@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from urllib.parse import urlparse
 
@@ -99,10 +99,26 @@ def _reject(ledger: Ledger, claim: Claim, reason: str) -> str:
                       claim=f"Not used ({reason}): {claim.entity}: {claim.text.strip().rstrip('.')}").id
 
 
-def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None, ledger: Ledger) -> list[Result]:
-    """`pages` maps each URL the agent fetched to its text. A claim whose URL was not fetched cannot pass check 2."""
+def states_address(text: str, private: tuple[str, ...]) -> bool:
+    flat = _flat(normalize_name(text))
+    return any(_flat(normalize_name(a)) in flat for a in private if normalize_name(a))
+
+
+def redact(text: str, private: tuple[str, ...]) -> str:
+    """The text with any of the private addresses replaced by [address], for files that are kept."""
+    for a in private:
+        text = re.sub(re.escape(a), "[address]", text, flags=re.I) if a else text
+    return text
+
+
+def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None, ledger: Ledger, private: tuple[str, ...] = ()) -> list[Result]:
+    """`pages` maps each URL the agent fetched to its text. A claim whose URL was not fetched cannot pass check 2.
+    `private` are HPD business addresses the agent searched with: a claim may not state one."""
     out: list[Result] = []
     for c in claims:
+        if states_address(c.text, private):
+            out.append(Result(c, UNSUPPORTED, "the claim states an address", source_class(c.url), _reject(ledger, replace(c, text=redact(c.text, private)), "the claim states an address")))
+            continue
         cls = source_class(c.url)
         if cls == "invalid":
             out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page")))
