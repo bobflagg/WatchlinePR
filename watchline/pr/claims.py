@@ -1,0 +1,128 @@
+"""Claim validator (specs/research-phase.md): checks a researched claim against its source before it reaches the ledger.
+
+A claim from the web agent carries the entity it is about, a short paraphrase, the page URL, the retrieval date and the passage
+it rests on. Three checks, in this order, and the first failure ends it:
+  1. the URL is https, and its site is classed (an official site on the allowlist, or any other site: a lead only);
+  2. the passage is really on the fetched page, and it names the entity;
+  3. a separate model pass, with its own prompt, judges whether the passage supports the claim.
+Supported claims become `lead` ledger items. Everything else becomes a `rejected` item for the appendix, with the reason. No
+claim raises a level here: only a court order or an HPD record can, and only after a pause (R5). Without a model nothing can be
+judged, so every claim that passes check 2 is left unresolved.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass
+from datetime import date
+from urllib.parse import urlparse
+
+from watchline.pr.ledger import Ledger
+from watchline.pr.names import normalize_name
+from watchline.pr.report_writer import LLM
+
+OFFICIAL = ("nycourts.gov", "nyc.gov", "ny.gov", "data.cityofnewyork.us")   # may yield a court order or HPD record (R5)
+MAX_PASSAGE = 300
+SUPPORTED, UNSUPPORTED, UNRESOLVED = "supported", "unsupported", "unresolved"
+
+JUDGE_SYSTEM = """You check one claim against one passage from a web page. You do not know anything else.
+Answer with JSON only: {"verdict": "supported" | "unsupported" | "unresolved", "reason": "one short sentence"}.
+- supported: the passage states what the claim says, about the same person or company, with no more certainty than the passage has.
+- unsupported: the passage says something different, is about someone else, or the claim says more than the passage does (for example a name match presented as an ownership fact).
+- unresolved: the passage is too vague or cut off to tell.
+Judge only the words you are given."""
+
+
+@dataclass(frozen=True)
+class Claim:
+    entity: str          # the person or company the claim is about
+    text: str            # the claim, in the agent's words
+    url: str
+    retrieved: str       # YYYY-MM-DD
+    passage: str         # words from the page the claim rests on (300 characters at most)
+    capacity: str | None = None   # "receiver", "operator" or None
+
+
+@dataclass(frozen=True)
+class Result:
+    claim: Claim
+    verdict: str         # supported, unsupported or unresolved
+    reason: str
+    source_class: str    # official, other or invalid
+    item_id: str | None = None
+
+
+def source_class(url: str) -> str:
+    """official for an https page on the allowlist, other for any other https page, invalid for anything else."""
+    parts = urlparse(url or "")
+    host = (parts.hostname or "").lower()
+    if parts.scheme != "https" or not host or "." not in host:
+        return "invalid"
+    return "official" if any(host == d or host.endswith("." + d) for d in OFFICIAL) else "other"
+
+
+def _flat(text: str) -> str:
+    text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    return re.sub(r"\s+", " ", text).strip().casefold()
+
+
+def passage_on_page(passage: str, page_text: str) -> bool:
+    p = _flat(passage)
+    return len(p) >= 20 and p in _flat(page_text)
+
+
+def names_entity(passage: str, entity: str) -> bool:
+    """Every word of the entity's name (of 3 letters or more) appears in the passage."""
+    words = [w for w in normalize_name(entity).split() if len(w) >= 3]
+    flat = _flat(normalize_name(passage))
+    return bool(words) and all(w.casefold() in flat for w in words)
+
+
+def judge(llm: LLM | None, claim: Claim) -> tuple[str, str]:
+    if llm is None:
+        return UNRESOLVED, "no model was available to check the claim against its passage"
+    try:
+        raw = llm(JUDGE_SYSTEM, f"Claim about {claim.entity}: {claim.text}\n\nPassage: {claim.passage}")
+        data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
+        verdict = data.get("verdict")
+        if verdict in (SUPPORTED, UNSUPPORTED, UNRESOLVED):
+            return verdict, str(data.get("reason") or "").strip()[:200]
+    except Exception:   # an unreadable answer is not support
+        pass
+    return UNRESOLVED, "the model's answer could not be read"
+
+
+def _reject(ledger: Ledger, claim: Claim, reason: str) -> str:
+    return ledger.add(kind="rejected", role="context", tier="none", made_by="llm", query_id="research", entities=(claim.entity,),
+                      source=f"Researched claim, not used: {claim.url} (retrieved {claim.retrieved})",
+                      claim=f"Not used ({reason}): {claim.entity}: {claim.text.strip().rstrip('.')}").id
+
+
+def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None, ledger: Ledger) -> list[Result]:
+    """`pages` maps each URL the agent fetched to its text. A claim whose URL was not fetched cannot pass check 2."""
+    out: list[Result] = []
+    for c in claims:
+        cls = source_class(c.url)
+        if cls == "invalid":
+            out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page")))
+            continue
+        page = pages.get(c.url)
+        if page is None or len(c.passage) > MAX_PASSAGE or not passage_on_page(c.passage, page):
+            why = "the page was not fetched" if page is None else "the passage is too long" if len(c.passage) > MAX_PASSAGE else "the passage is not on the page"
+            out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why)))
+            continue
+        if not names_entity(c.passage, c.entity):
+            out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them")))
+            continue
+        verdict, reason = judge(llm, c)
+        if verdict != SUPPORTED:
+            why = f"{verdict}: {reason}" if reason else verdict
+            out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why)))
+            continue
+        site = "an official site" if cls == "official" else "a site that is not an official record"
+        item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),
+                          source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=f"{c.entity}: {c.text.strip()}",
+                          capacity=c.capacity, as_of=c.retrieved)
+        out.append(Result(c, SUPPORTED, reason, cls, item.id))
+    return out

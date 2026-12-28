@@ -1,0 +1,77 @@
+"""The claim validator (specs/research-phase.md): a researched claim must be on its page, name the entity, and be judged supported."""
+
+import json
+
+from watchline.pr.claims import Claim, source_class, validate_claims
+from watchline.pr.ledger import Ledger
+
+URL = "https://www.nycourts.gov/case/1"
+PAGE = "The Court appoints   Pat Rivera as receiver of the premises at 5 Main Street, Bronx, effective June 1, 2025."
+PASSAGE = "appoints Pat Rivera as receiver of the premises"
+
+
+def claim(**kw):
+    base = dict(entity="Pat Rivera", text="Pat Rivera was appointed receiver", url=URL, retrieved="2026-12-28", passage=PASSAGE, capacity="receiver")
+    return Claim(**{**base, **kw})
+
+
+def llm_says(verdict, calls=None):
+    def run(system, user):
+        if calls is not None:
+            calls.append(user)
+        return json.dumps({"verdict": verdict, "reason": "ok"})
+    return run
+
+
+def test_source_classes():
+    assert source_class("https://iapps.courts.state.ny.us/x") == "other"
+    assert source_class("https://www.nycourts.gov/a") == source_class("https://data.cityofnewyork.us/x") == "official"
+    assert source_class("https://nyc.gov.evil.com/a") == "other" and source_class("https://evilnyc.gov/a") == "other"
+    assert source_class("http://www.nycourts.gov/a") == "invalid" and source_class("nycourts.gov") == "invalid"
+
+
+def test_a_supported_claim_becomes_a_lead_item_and_sets_no_level():
+    led = Ledger()
+    [r] = validate_claims([claim()], {URL: PAGE}, llm_says("supported"), led)
+    item = led.get(r.item_id)
+    assert r.verdict == "supported" and item.kind == "lead" and item.made_by == "llm" and item.level is None
+    assert item.capacity == "receiver" and item.entities == ("Pat Rivera",) and "official site" in item.source and "2026-12-28" in item.source
+
+
+def test_a_passage_that_is_not_on_the_page_is_rejected_without_asking_the_model():
+    led, calls = Ledger(), []
+    [r] = validate_claims([claim(passage="appoints Sam Jones as receiver of the premises")], {URL: PAGE}, llm_says("supported", calls), led)
+    assert r.verdict == "unsupported" and "not on the page" in r.reason and not calls
+    assert led.get(r.item_id).kind == "rejected" and "Not used" in led.get(r.item_id).claim
+
+
+def test_an_unfetched_page_a_long_passage_and_an_unnamed_entity_are_rejected():
+    ok = llm_says("supported")
+    assert "not fetched" in validate_claims([claim()], {}, ok, Ledger())[0].reason
+    assert "too long" in validate_claims([claim(passage="x" * 301)], {URL: PAGE}, ok, Ledger())[0].reason
+    assert "does not name them" in validate_claims([claim(entity="Lee Chan")], {URL: PAGE}, ok, Ledger())[0].reason
+
+
+def test_whitespace_and_curly_quotes_do_not_matter():
+    r = validate_claims([claim(passage="The Court appoints Pat Rivera as receiver")], {URL: PAGE}, llm_says("supported"), Ledger())[0]
+    assert r.verdict == "supported"
+
+
+def test_the_judge_can_reject_or_leave_unresolved_and_unreadable_answers_are_not_support():
+    for verdict in ("unsupported", "unresolved"):
+        led = Ledger()
+        [r] = validate_claims([claim()], {URL: PAGE}, llm_says(verdict), led)
+        assert r.verdict == verdict and led.get(r.item_id).kind == "rejected"
+    [r] = validate_claims([claim()], {URL: PAGE}, lambda s, u: "I think so", Ledger())
+    assert r.verdict == "unresolved" and "could not be read" in r.reason
+
+
+def test_without_a_model_nothing_is_accepted():
+    led = Ledger()
+    [r] = validate_claims([claim()], {URL: PAGE}, None, led)
+    assert r.verdict == "unresolved" and not [i for i in led.items if i.kind == "lead"]
+
+
+def test_an_http_source_is_invalid():
+    [r] = validate_claims([claim(url="http://www.nycourts.gov/case/1")], {"http://www.nycourts.gov/case/1": PAGE}, llm_says("supported"), Ledger())
+    assert r.source_class == "invalid" and r.verdict == "unsupported"

@@ -11,7 +11,7 @@ from dataclasses import asdict, dataclass, replace
 
 KINDS = {
     "graph_edge", "hpd_role", "deed", "acris_link", "owner_type", "agent_office",
-    "address_hub", "ad_scope", "merge", "human_answer", "context", "share", "check", "lead", "dos", "litigation",
+    "address_hub", "ad_scope", "merge", "human_answer", "context", "share", "check", "lead", "dos", "litigation", "rejected",
 }
 ROLES = {"ownership", "operation", "owner_type", "scope", "context"}
 # "none" is for scope and context items, which are not evidence of a link.
@@ -98,7 +98,8 @@ class Ledger:
         if not set(in_ad) <= set(lots):
             raise LedgerError("in_ad must be a subset of lots")
         known = {i.id for i in self._items}
-        if made_by == "llm" and not supports:
+        # A researched claim rests on a fetched page (its source), not on other ledger items.
+        if made_by == "llm" and not supports and kind not in ("lead", "rejected"):
             raise LedgerError("an LLM item must name the items it rests on")
         missing = [s for s in supports if s not in known]
         if missing:

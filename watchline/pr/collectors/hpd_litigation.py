@@ -142,7 +142,7 @@ def collect_litigation(run_sql: RunSql, core: tuple[str, ...], ledger: Ledger, t
                    source_date=opened[-1] if opened else None, as_of=opened[-1] if opened else None)
     elif rows:
         ledger.add(kind="check", role="context", tier="none", source=SOURCE, query_id=queries.HPD_LITIGATION.id, outcome="none_found",
-                   claim="No 7A case (a request for a court-appointed administrator) was found for the cluster's buildings in HPD litigation records")
+                   claim="No 7A case (a request for a court-appointed administrator) was found for the cluster's buildings")
     if not rows:
         ledger.add(kind="check", role="context", tier="none", source=SOURCE, query_id=queries.HPD_LITIGATION.id, outcome="not_in_data",
                    claim="No HPD litigation was found for the cluster's buildings")
