@@ -95,6 +95,18 @@ ORDER BY r.bbl, r.registrationid, c.type, c.corporationname, c.lastname, c.first
 """,
 )
 
+# HPD housing-maintenance litigation (a government record) for the given lots: who HPD named as respondent. The respondent
+# column is free text, comma separated, with typos; the collector splits and normalizes it.
+HPD_LITIGATION = Query(
+    "Q-hpd-litigation",
+    """
+SELECT litigationid, bbl, casetype, caseopendate, casestatus, findingofharassment, respondent
+FROM hpd_litigations
+WHERE bbl = ANY(%(bbls)s) AND respondent IS NOT NULL AND btrim(respondent) <> ''
+ORDER BY bbl, caseopendate, litigationid
+""",
+)
+
 # How many lots each person is registered for as head officer or individual owner, citywide (the reach test in
 # specs/rubric-thresholds.md). Names match the collectors' contact_name form (upper case, single spaces); a name with
 # punctuation may not match, and a common name can count other people with it, which can only demote a link to level 2.

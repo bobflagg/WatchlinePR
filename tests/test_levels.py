@@ -26,6 +26,7 @@ CORES = {
 def assess(case, core=None, footprints=FOOTPRINTS):
     fx = load_fixture(case)
     fx["footprints"] = footprints
+    fx["litigation"] = []   # the recaptured litigation rows would add level 2 links; test_litigation.py covers them
     runners = Runners(fake_cypher(fx), fake_sql(fx), fake_watchline_sql(fx))
     return analyze(fx["portfolio_id"], fx["ad"], runners, cluster=core or CORES[case])
 

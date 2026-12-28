@@ -27,7 +27,7 @@ def render_html(a: Analysis, verdict: Verdict, ledger: Ledger, reasons: list[dic
         portfolio_id=a.portfolio.portfolio_id, ad=a.scope.ad, date=today or date.today().isoformat(),
         scope_sentence=scope_sentence(a), verdict=verdict, level_scale=LEVEL_SCALE, confidence=confidence(verdict),
         flags=[(FLAG_NAMES.get(k, k), rows) for k, rows in flagged_lots(a).items() if rows],
-        reasons=reasons, unconfirmed=unconfirmed, dropped=dropped, link_map=link_map_svg(cluster_view(a)), buildings=building_rows(a, "core" if a.levels else "all"), context_buildings=building_rows(a, "context") if a.levels else [],
+        reasons=reasons, unconfirmed=unconfirmed, dropped=dropped, link_map=link_map_svg(a), buildings=building_rows(a, "core" if a.levels else "all"), context_buildings=building_rows(a, "context") if a.levels else [],
         answers=[i for i in items if i.kind == "human_answer"], merges=[i for i in items if i.kind == "merge" and i.made_by == "human"],
         dates=list(data_dates(ledger).items()), sources=sorted({i.source.split(":")[0] for i in items if i.kind not in ("context", "check", "human_answer") and i.source}),
         evidence=items, queries=queries_used(ledger),

@@ -30482,5 +30482,4057 @@
    "processAddress": "2751 GRAND CONCOURSE",
    "processAddressEntities": 83
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 231976,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1854 MONROE AVENUE HDFC,ELISA COLOMA,MARTHA GUTIERREZ"
+  },
+  {
+   "litigationid": 249118,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-01-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1854 MONROE AVENUE HDFC,MARTHA GUTIERREZ"
+  },
+  {
+   "litigationid": 273403,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1854 MONROE AVENUE HDFC,MARTHA GUTIERREZ"
+  },
+  {
+   "litigationid": 301653,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1854 MONROE AVENUE HOUSING DEVELOPMENT FUND CORPORATION,MARTHA GUTIERREZ"
+  },
+  {
+   "litigationid": 323161,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-12-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1854 MONROE AVENUE HDFC,MARTHA GUTIERREZ"
+  },
+  {
+   "litigationid": 395234,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN GARCIA,JOHN REILLY,PARK GATES LLC,RAFAEL MENDEZ"
+  },
+  {
+   "litigationid": 409589,
+   "bbl": "2028020005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-01-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG LY,PARK GATES LLC"
+  },
+  {
+   "litigationid": 417238,
+   "bbl": "2028020005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,PARK GATES LLC"
+  },
+  {
+   "litigationid": 331132,
+   "bbl": "2028140034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-04-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,JOHN REILLY,RAFAEL MENDEZ,TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 367164,
+   "bbl": "2028140034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,JOHN REILLY,RAFAEL MENDEZ,TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 463551,
+   "bbl": "2028140034",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-07-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 525227,
+   "bbl": "2028140034",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-11-13",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 299151,
+   "bbl": "2028140045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-12-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING COMPANY,TREMONT ECHO/HDFC"
+  },
+  {
+   "litigationid": 404829,
+   "bbl": "2028140045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-06-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM-BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 437594,
+   "bbl": "2028140045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-11-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "TREMONT-ECHO HDFC"
+  },
+  {
+   "litigationid": 442197,
+   "bbl": "2028140045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-01-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 513153,
+   "bbl": "2028140045",
+   "casetype": "Comprehensive",
+   "caseopendate": "2026-08-25",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG  K. LY,IBSAM MARTINEZ,TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 520921,
+   "bbl": "2028140045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-09-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 273273,
+   "bbl": "2028280022",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN M. REILLY,RAFAEL MENDEZ,TREMONT ECHO HDFC"
+  },
+  {
+   "litigationid": 47341,
+   "bbl": "2028280026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-03-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN RILLEY,TREMONT ECHO HOUSING DEVELOPMENT FU"
+  },
+  {
+   "litigationid": 155548,
+   "bbl": "2028280026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-04-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING COMPANY,MS CATHY BRADY"
+  },
+  {
+   "litigationid": 11729,
+   "bbl": "2028790200",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-03-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 81566,
+   "bbl": "2028790200",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACHS,HENG LY,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 235225,
+   "bbl": "2028790200",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-05-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN S. SACHS,HENG K. LY,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 421280,
+   "bbl": "2028790200",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-03-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SACHS CHRISTIAN,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 450301,
+   "bbl": "2028790200",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-05-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACHS,HENG  K. LY,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 472418,
+   "bbl": "2028790200",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-03-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,WEST SIDE BRONX"
+  },
+  {
+   "litigationid": 72514,
+   "bbl": "2030230009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOS CORPORATION"
+  },
+  {
+   "litigationid": 231983,
+   "bbl": "2030230009",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-03-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HATTIE DE CRESCENZO,NEW FORDHAM HOUSING DEVELOPMENT FUND CORPORATIOLN,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 271794,
+   "bbl": "2030230009",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-12-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HATTIE DECRESCENZO,NEW FORDHAM HDFC,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 299443,
+   "bbl": "2030230009",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HATTIE DECRESCENZO,NEW FORDHAM HDFC,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 408845,
+   "bbl": "2030230009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-09-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD HOUSING,NEW FORDAM HDFC"
+  },
+  {
+   "litigationid": 410305,
+   "bbl": "2030230009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-10-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD HOUSING CORP,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 428870,
+   "bbl": "2030230009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-07-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HDFC"
+  },
+  {
+   "litigationid": 439159,
+   "bbl": "2030230009",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-01-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,FORDHAM BEDGORD HOUSING CORP,HENG LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 493980,
+   "bbl": "2030230009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-10-14",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 71057,
+   "bbl": "2030230100",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "303 EAST HDFC,EVELYN COLON,HATTIE DECRESCENZO"
+  },
+  {
+   "litigationid": 209971,
+   "bbl": "2030230100",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-03-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVELYN COLON,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 163572,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-07-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 164599,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-08-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 186303,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-07-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 208700,
+   "bbl": "2030310021",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2013-05-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PATRICK METELLUS"
+  },
+  {
+   "litigationid": 287339,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-06-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 391734,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-09-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JACOBS PLACE LLC"
+  },
+  {
+   "litigationid": 424029,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A/K/A FORDHAM BEDFORD HOUSING,JACOBS PLACE LLC"
+  },
+  {
+   "litigationid": 428779,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-07-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING,JACOBS PLACE"
+  },
+  {
+   "litigationid": 429448,
+   "bbl": "2030310021",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-08-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "DONNALESE DONALDSON,JACOBS PLACE LLC"
+  },
+  {
+   "litigationid": 440771,
+   "bbl": "2030310021",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-05-09",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG K LY,JACOBS PLACE HDFC,JACOBS PLACE LLC"
+  },
+  {
+   "litigationid": 467012,
+   "bbl": "2030310021",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-12-02",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,IBSAM MARTINEZ,JACOBS PLACE LLC"
+  },
+  {
+   "litigationid": 394560,
+   "bbl": "2030310027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP,HENG LY,IBSAM MARTINEZ,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 325528,
+   "bbl": "2030310029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-12-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 24654,
+   "bbl": "2030310033",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-12-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WESTER RYER COMM. ASSOC. LP"
+  },
+  {
+   "litigationid": 266833,
+   "bbl": "2030310033",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-09-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,PATRICK METELLUS"
+  },
+  {
+   "litigationid": 240748,
+   "bbl": "2030310034",
+   "casetype": "Comprehensive",
+   "caseopendate": "2014-07-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HATTIE DECRESCENZO,NEW FORDHAM HDFC,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 436048,
+   "bbl": "2030310034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,FORDHAM BEDFORD HOUSING CORP,HENG LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 499149,
+   "bbl": "2030310034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-05-11",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG  K. LY,IBSAM MARTINEZ,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 258657,
+   "bbl": "2030310038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYER H D F C"
+  },
+  {
+   "litigationid": 358090,
+   "bbl": "2030310038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-07-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "Z WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 400027,
+   "bbl": "2030310038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-02-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER/RYDER HDFC"
+  },
+  {
+   "litigationid": 410432,
+   "bbl": "2030310038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-10-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYDER"
+  },
+  {
+   "litigationid": 76608,
+   "bbl": "2030310051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2008-07-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1967 MARMIAN AVE OWNER LLC,MARCOS REYES"
+  },
+  {
+   "litigationid": 80094,
+   "bbl": "2030310051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2008-09-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1967 MARMIAN AVE OWNER LLC,LUIGI CAPRIGLIONE,MARCOS REYES,PASQUALINA CAPRIGLIONE,SALVATORE CAPRIGLIONE"
+  },
+  {
+   "litigationid": 83546,
+   "bbl": "2030310051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AKA SALVATORE CAPRIGLIONE,ALVATORE CAPRIGLIONE,LUIGI CAPRIGLIONE,PASQUALINA CAPINGLIONE"
+  },
+  {
+   "litigationid": 99240,
+   "bbl": "2030310051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-06-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIGI CAPRIGLIONE,SALVATORE CAPRIGLIONE"
+  },
+  {
+   "litigationid": 110609,
+   "bbl": "2030310051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-01-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIGI CAPRIGLIONE,PASQUALINA CAPRIGLIONE,SALVATORE CAPRIGLIONE"
+  },
+  {
+   "litigationid": 142789,
+   "bbl": "2030310051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-11-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIGI CAPRIGLIONE,PASQUALINA CAPRIGLIONE,SALVATORE CAPRIGLIONE"
+  },
+  {
+   "litigationid": 144494,
+   "bbl": "2030310051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2010-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALVATORE CAPRIG SALVATORE CAPRIGLIONE,LUIGI CAPRIGLIONE,PASQUALINA CAPRIGLIONE"
+  },
+  {
+   "litigationid": 144677,
+   "bbl": "2030310051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-12-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALVATORE CAPRIG SALVATORE CAPRIGLIONE,LUIGI CAPRIGLIONE,PASQUALINA  CAPRIGLIONE"
+  },
+  {
+   "litigationid": 168961,
+   "bbl": "2030310051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIGI CAPRIGLIONE,PASQUALINA CAPRIGLIONE,SALVATORE CAPRIGLOINE"
+  },
+  {
+   "litigationid": 144139,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY,METRO PARK HDFC,PATRICK METELLUS"
+  },
+  {
+   "litigationid": 413076,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-12-21",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG K LY,HENG LY"
+  },
+  {
+   "litigationid": 435780,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG K LY,METRO PARK HDFC"
+  },
+  {
+   "litigationid": 491027,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-09-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,METRO PARK HDFC"
+  },
+  {
+   "litigationid": 494006,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-10-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,IBSAM MARTINEZ,METRO PARK HDFC"
+  },
+  {
+   "litigationid": 514315,
+   "bbl": "2030310053",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-08-24",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,IBSAM MARTINEZ,METRO PARK HDFC"
+  },
+  {
+   "litigationid": 132729,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-07-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 226969,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-12-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 261077,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-06-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYER H D F C"
+  },
+  {
+   "litigationid": 396549,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-12-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 423864,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-04-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 429453,
+   "bbl": "2030320002",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-08-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION McCATHY,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 446493,
+   "bbl": "2030320002",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-03-01",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG  K. LY,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 64575,
+   "bbl": "2030320005",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HATTIE DE CRESCENZO,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 358601,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2019-07-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 389889,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2021-08-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 450846,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-04-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 455245,
+   "bbl": "2030320005",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2024-07-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG  K LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 472761,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-01-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM BEDFORD HDFC"
+  },
+  {
+   "litigationid": 477465,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 479402,
+   "bbl": "2030320005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 164357,
+   "bbl": "2030320055",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-08-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "4673 H D F C,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 185065,
+   "bbl": "2030320055",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-06-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "4673 HOUSING DEVELOPMENT FUND CORPORATION,ATT:   PATRICK METELLUS"
+  },
+  {
+   "litigationid": 185845,
+   "bbl": "2030320055",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-07-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "4673 HOUSING DEVELOPMENT,ATT:  MR PATRIC METELLUS"
+  },
+  {
+   "litigationid": 306821,
+   "bbl": "2030320055",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-04-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "4673 HDFC,HENG K. LY,JOHN M. REILLY,PATRICK METELLUS"
+  },
+  {
+   "litigationid": 522348,
+   "bbl": "2030390005",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-10-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 28068,
+   "bbl": "2030410028",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2006-02-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "457 E 187TH ST CORP,CHRISTIAN SACHS,DOUGLAS SACHS"
+  },
+  {
+   "litigationid": 111427,
+   "bbl": "2030410028",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGLAS SACHS,HENG LY,JOHN REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 276779,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-02-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 278122,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 324687,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-12-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 400354,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 433700,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-10-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MAX CORPORATION,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 453667,
+   "bbl": "2030410028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-04-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION  ET AL,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 379829,
+   "bbl": "2030450019",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2021-03-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN GARCIA,JOHN REILLY,PARK GATES, LLC,PATRICK METELLUS"
+  },
+  {
+   "litigationid": 392717,
+   "bbl": "2030450019",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2021-12-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN GARCIA,JOHN REILLY,PARK GATES LLC"
+  },
+  {
+   "litigationid": 398837,
+   "bbl": "2030450019",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2022-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN GARCIA,JOHN M. REILLY,PARK GATES LLC"
+  },
+  {
+   "litigationid": 411852,
+   "bbl": "2030450019",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG LY,PARK GATES LLC"
+  },
+  {
+   "litigationid": 455957,
+   "bbl": "2030450019",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-06-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG K. LY,PARK GATES LLC"
+  },
+  {
+   "litigationid": 258659,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK H D F C"
+  },
+  {
+   "litigationid": 293882,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-09-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 308704,
+   "bbl": "2030530072",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,RAFAEL MENDEZ,WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 369072,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-01-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 450755,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-03-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 453034,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-04-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 453704,
+   "bbl": "2030530072",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-05-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING ,WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 503259,
+   "bbl": "2030530072",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-03-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,IBSAM MARTINEZ,WASHINGTON PARK HDFC"
+  },
+  {
+   "litigationid": 368193,
+   "bbl": "2030690088",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY,NEW WALTON AVENUE HDFC,PETER BOURBEAU"
+  },
+  {
+   "litigationid": 96940,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-03-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 98001,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER NEIGHBORHOOD HOUSING INCORPORATED"
+  },
+  {
+   "litigationid": 99868,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-05-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 100675,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-06-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 317065,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-08-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTERNEIGHBORHOOD HDFC"
+  },
+  {
+   "litigationid": 396309,
+   "bbl": "2030800038",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-12-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON AVENUE HDFC,PETER BOURBEAU"
+  },
+  {
+   "litigationid": 245277,
+   "bbl": "2030810045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-09-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING DEVELOPMENT"
+  },
+  {
+   "litigationid": 248939,
+   "bbl": "2030810045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-11-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING"
+  },
+  {
+   "litigationid": 392136,
+   "bbl": "2030810045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-09-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SYCAMORE BIRCH MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 393130,
+   "bbl": "2030810045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-10-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SYCAMORE BIRCH MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 180714,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-03-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTERNEIGHBORHOOD H D F C"
+  },
+  {
+   "litigationid": 242556,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-07-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER NEIGHBORHOOD HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 257147,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTERNEIGHBORHOOD H D F C,P W B MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 302453,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PWB MANAGEMENT"
+  },
+  {
+   "litigationid": 417244,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-01-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SYCAMORE BIRCH MANAGEMENT,SYCAMORE BIRCH MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 504064,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON AVENUE HDFC"
+  },
+  {
+   "litigationid": 509690,
+   "bbl": "2030990004",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON AVENUE HDFC"
+  },
+  {
+   "litigationid": 78957,
+   "bbl": "2030990006",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 273735,
+   "bbl": "2030990006",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2016-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "INTER-NEIGHBORHOOD HDFC"
+  },
+  {
+   "litigationid": 256707,
+   "bbl": "2031110009",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-04-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "INTER-NEIGHBORHOOD HDFC,PETER BOURBEAU,WANDA SALAMAN"
+  },
+  {
+   "litigationid": 334362,
+   "bbl": "2031130007",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-05-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON AVENUE HDFC"
+  },
+  {
+   "litigationid": 6713,
+   "bbl": "2031310020",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-01-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEST FARMS HOUSING NHDFC INC"
+  },
+  {
+   "litigationid": 16817,
+   "bbl": "2031310020",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-08-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEST FARMS NHDFC INC"
+  },
+  {
+   "litigationid": 188960,
+   "bbl": "2031310020",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEST FARMS SQUARE LLC"
+  },
+  {
+   "litigationid": 211680,
+   "bbl": "2031310020",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-04-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEST FARMS SQUARE LLC"
+  },
+  {
+   "litigationid": 141477,
+   "bbl": "2031430173",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-10-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 344123,
+   "bbl": "2031430173",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-11-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "METRO PARK HDFC"
+  },
+  {
+   "litigationid": 421285,
+   "bbl": "2031430173",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 36614,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-07-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 234253,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-02-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBOR H D F C INCORPORATED"
+  },
+  {
+   "litigationid": 272337,
+   "bbl": "2031450025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-01-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,HENG LY,JOHN REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 458205,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-07-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORP,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 472713,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-01-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 474555,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 490590,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-08-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 502872,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-01-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM-BEDFORD HOUSING,UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 506868,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 510769,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-04-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "2283 TIEBOUT AVENUE BRONX  NY LTD"
+  },
+  {
+   "litigationid": 512975,
+   "bbl": "2031450025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-05-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 163600,
+   "bbl": "2031450026",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2011-08-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PATRICK METELLUS"
+  },
+  {
+   "litigationid": 178112,
+   "bbl": "2031450026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-03-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEIGHBORHOOD RESTORE HDFC,PATRICK METELLUS,SALVATORE D'AVOLA"
+  },
+  {
+   "litigationid": 187187,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-08-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEIGHBORHOO RESTORE H D F C"
+  },
+  {
+   "litigationid": 198360,
+   "bbl": "2031450026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-12-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEIGHBORHOOD RESTORE HDFC,PATRICK METELLUS,SALVATORE D'AVOLA"
+  },
+  {
+   "litigationid": 207990,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-03-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 254793,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 337813,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-07-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O FORDHAM BEDFORD HOUSING CO,CRESTON HEIGHTS LLC"
+  },
+  {
+   "litigationid": 438387,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-11-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HEIGHTS LLC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 481437,
+   "bbl": "2031450026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-04-17",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "CRESTON HEIGHTS LLC"
+  },
+  {
+   "litigationid": 149094,
+   "bbl": "2031450028",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-02-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VASQUEZ,HENG LY,JOHN REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 242130,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-07-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS H D F C"
+  },
+  {
+   "litigationid": 452005,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-04-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 474364,
+   "bbl": "2031450028",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-04-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,UNITED NEIGHBORS HOUSING DEVELOPMENT FUND COMPANY INC"
+  },
+  {
+   "litigationid": 477848,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 485623,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-05-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD HOSING CORP"
+  },
+  {
+   "litigationid": 522752,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-10-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 524568,
+   "bbl": "2031450028",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-10-26",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BALFORE HOUSING CORPORATION,UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 147590,
+   "bbl": "2031450031",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-02-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VASQUEZ,HENG LY,JOHN REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 99470,
+   "bbl": "2031450032",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-05-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS HDFC INCORPORATED"
+  },
+  {
+   "litigationid": 228940,
+   "bbl": "2031450032",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-02-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VASQUEZ,JOHN REILLY,UNITED NEIGHBORS HDFC  AKA UNITED NEIGHBOUR HOUSING DEVELOPMENT FUND COMPANY, INC."
+  },
+  {
+   "litigationid": 401103,
+   "bbl": "2031450032",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-03-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 403315,
+   "bbl": "2031450032",
+   "casetype": "Comprehensive",
+   "caseopendate": "2022-09-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,HENG  K. LY,JOHN  M. REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 478076,
+   "bbl": "2031450032",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 471345,
+   "bbl": "2031460067",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-12-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM-BEDFORD CORPORATION"
+  },
+  {
+   "litigationid": 476230,
+   "bbl": "2031460067",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-02-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM-BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 479412,
+   "bbl": "2031460067",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-03-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM-BEDFORD HOUSING CORPORATION,TIEBOUT GREEN LLC"
+  },
+  {
+   "litigationid": 497205,
+   "bbl": "2031460067",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,TIEBOUT GREEN LLC"
+  },
+  {
+   "litigationid": 506375,
+   "bbl": "2031460067",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-02-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,TIEBOUT GREEN LLC"
+  },
+  {
+   "litigationid": 407229,
+   "bbl": "2031510010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-08-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORP,UNITED NEIGHBOURS HDFC INCORPORATED"
+  },
+  {
+   "litigationid": 6709,
+   "bbl": "2031510012",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORP"
+  },
+  {
+   "litigationid": 215111,
+   "bbl": "2031510012",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2013-06-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VASQUEZ,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 276179,
+   "bbl": "2031510012",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-03-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,HENG K. LY,JOHN M. REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 399846,
+   "bbl": "2031510012",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 444654,
+   "bbl": "2031510012",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-01-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 491221,
+   "bbl": "2031510012",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-10-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,HENG LY,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 502873,
+   "bbl": "2031510012",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-01-14",
+   "casestatus": "PENDING",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 276568,
+   "bbl": "2031510046",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-03-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,HENG LY,JOHN REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 425192,
+   "bbl": "2031510046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-05-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNITED NEIGHBOR HDFC INCORPORATED"
+  },
+  {
+   "litigationid": 109455,
+   "bbl": "2031520003",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-12-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY,PATRICK METELLUS,WBSTER RYER COMMUNITY ASSOCIATES LP"
+  },
+  {
+   "litigationid": 110667,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-12-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDDAM BEDFORD HOUSING CORP."
+  },
+  {
+   "litigationid": 111160,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-12-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYER COMMUNITY ASSOCIATE L P"
+  },
+  {
+   "litigationid": 122902,
+   "bbl": "2031520003",
+   "casetype": "Heat Supplemental Cases",
+   "caseopendate": "2010-05-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY,PATRICK METELLUS,WBSTER RYER COMMUNITY ASSOCIATES LP"
+  },
+  {
+   "litigationid": 204391,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-01-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 324838,
+   "bbl": "2031520003",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2020-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,JOHN REILLY,PATRICK METELLUS,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 327933,
+   "bbl": "2031520003",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,JOHN REILLY,PATRICK METELLUS,WEBSTER RYER HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 337540,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-07-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 355896,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-05-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 387769,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-06-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 437210,
+   "bbl": "2031520003",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,FORDHAM BEDFORD HOUSING CORP,HENG LY,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 474227,
+   "bbl": "2031520003",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-03-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,IBSAM MARTINEZ,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 475107,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-02-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,WEBSTER RYER HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 510386,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-03-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 521531,
+   "bbl": "2031520003",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-09-22",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD HOUSING CORP,WEBSTER RYER HDFC"
+  },
+  {
+   "litigationid": 344067,
+   "bbl": "2031520029",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2019-07-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2385 VALENTINE AVE HDFC,HENG LY,JOHN REILLY"
+  },
+  {
+   "litigationid": 346367,
+   "bbl": "2031520029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-12-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FBHC"
+  },
+  {
+   "litigationid": 371235,
+   "bbl": "2031520029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2020-11-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2385 VALENTINE AVE HDFC,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 85188,
+   "bbl": "2031570011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2172 ANTHONY AV HDFC,2172 ANTHONY AVE,EVELYN COLON,JOHN REILLY"
+  },
+  {
+   "litigationid": 206971,
+   "bbl": "2031570011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVELYN COLON"
+  },
+  {
+   "litigationid": 111307,
+   "bbl": "2031580015",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-01-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,HENG LY,JOHN REILLY,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 459800,
+   "bbl": "2031580015",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-08-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 504193,
+   "bbl": "2031580015",
+   "casetype": "Comprehensive",
+   "caseopendate": "2026-07-10",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,UNITED NEIGHBORS HOUSING DEVELOPMENT FUND COMPANY, INC."
+  },
+  {
+   "litigationid": 366706,
+   "bbl": "2031650022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-12-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 20458,
+   "bbl": "2031700027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-10-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 87148,
+   "bbl": "2031720008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-12-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES L P"
+  },
+  {
+   "litigationid": 97454,
+   "bbl": "2031720008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-04-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES,FORDHAM BEDFORD"
+  },
+  {
+   "litigationid": 218193,
+   "bbl": "2031720008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-07-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM -BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 256396,
+   "bbl": "2031720008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-04-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HOUSING DEVELOPMENT FUND CORPORATION,GERARD WOLLWEBER,JOHN JENIK,JOHN M. REILLY"
+  },
+  {
+   "litigationid": 258506,
+   "bbl": "2031720008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES"
+  },
+  {
+   "litigationid": 249927,
+   "bbl": "2031740024",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN M. REILLY,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 270483,
+   "bbl": "2031740024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-11-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 438305,
+   "bbl": "2031740024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-11-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HSG CORP,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 253753,
+   "bbl": "2031790047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-02-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PATRIC McGARRY"
+  },
+  {
+   "litigationid": 255214,
+   "bbl": "2031790047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PATRIC McGARRY"
+  },
+  {
+   "litigationid": 255336,
+   "bbl": "2031790047",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HATTIE DECRESCENZO,JOHN REILLY,MT SHARON,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 263339,
+   "bbl": "2031790047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-07-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 321893,
+   "bbl": "2031790047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-10-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 85423,
+   "bbl": "2031790052",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GERARD WOLLWEBER,JOHN REILLY,WALTON HEIGHTS LP"
+  },
+  {
+   "litigationid": 454172,
+   "bbl": "2031790052",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-05-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,WALTON HEIGHTS HDFC"
+  },
+  {
+   "litigationid": 501386,
+   "bbl": "2031790052",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,WALTON HEIGHTS HDFC"
+  },
+  {
+   "litigationid": 110121,
+   "bbl": "2031810022",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "182ND ST HDFC,EVELYN COLON,HATTIE DE CRESCENZO"
+  },
+  {
+   "litigationid": 257518,
+   "bbl": "2031810022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,RALPHY MENDEZ"
+  },
+  {
+   "litigationid": 414595,
+   "bbl": "2031810022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-12-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD CORPORATION"
+  },
+  {
+   "litigationid": 142005,
+   "bbl": "2031820004",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-10-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON ASSOCIATES"
+  },
+  {
+   "litigationid": 43105,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-11-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON ASSOCIATE LP"
+  },
+  {
+   "litigationid": 99469,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-05-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW WALTON ASSOCIATES L P"
+  },
+  {
+   "litigationid": 299864,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 349084,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-01-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHY BRADY,RAFAEL MENDEZ  ET AL"
+  },
+  {
+   "litigationid": 350548,
+   "bbl": "2031820019",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-03-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN RIELLY,RAFAEL MENDEZ,TWO WALTONS HDFC"
+  },
+  {
+   "litigationid": 404544,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2022-05-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING,RALPH MENDEZ"
+  },
+  {
+   "litigationid": 410934,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-10-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING,TWO WALTONS HDFC"
+  },
+  {
+   "litigationid": 478747,
+   "bbl": "2031820019",
+   "casetype": "Comprehensive",
+   "caseopendate": "2025-05-14",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP,HENG K. LY,IBSAM MARTINEZ,TWO WALTONS HDFC"
+  },
+  {
+   "litigationid": 484356,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-06-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TWO WALTONS HDFC"
+  },
+  {
+   "litigationid": 492412,
+   "bbl": "2031820019",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-08-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TWO WALTONS HDFC"
+  },
+  {
+   "litigationid": 257745,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EUGENE (AKA ABDULLAH THE SUPER)"
+  },
+  {
+   "litigationid": 259223,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-05-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AGENT FOR UNITED NEIGHBORS H D F C,DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 376757,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-08-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY"
+  },
+  {
+   "litigationid": 477919,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGLASS MANAGEMENT,UNITED NEIGHBORS HDFC"
+  },
+  {
+   "litigationid": 515436,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-06-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "IBSAM MARTINEZ,UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 519127,
+   "bbl": "2031820050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-08-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,UNITED NEIGHBORS"
+  },
+  {
+   "litigationid": 57962,
+   "bbl": "2031830033",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-08-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 341217,
+   "bbl": "2031830033",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2018-12-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG K LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 92224,
+   "bbl": "2031830037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-03-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,HATTIE DECRESCENZO,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 244590,
+   "bbl": "2031830037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-08-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW FORDHAM H D F C"
+  },
+  {
+   "litigationid": 411199,
+   "bbl": "2031830037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-11-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 433924,
+   "bbl": "2031830037",
+   "casetype": "Comprehensive",
+   "caseopendate": "2023-11-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG K. LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 445107,
+   "bbl": "2031830037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMION MCCATHY,HENG LY,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 470009,
+   "bbl": "2031830037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-05-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP,HENG LY,IBSAM MARTINEZ,NEW FORDHAM HDFC"
+  },
+  {
+   "litigationid": 75283,
+   "bbl": "2031870047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-05-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 230438,
+   "bbl": "2031870047",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2323 WALTON AVENUE HOUSING DEVELOPMENT FUND CORPORATION,EVELYN COLON,HATTIE DECRESCENZO,JOHN REILLY"
+  },
+  {
+   "litigationid": 428184,
+   "bbl": "2031870047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-07-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 460572,
+   "bbl": "2031870047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-08-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2323 WALTON AVE HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 492290,
+   "bbl": "2031870047",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-09-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 501860,
+   "bbl": "2031870047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 248525,
+   "bbl": "2031930024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-11-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 427154,
+   "bbl": "2031930024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-06-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 435249,
+   "bbl": "2031930024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-10-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 445470,
+   "bbl": "2031930024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-02-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERTH MANAGEMENT CORPORATION,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 502726,
+   "bbl": "2031930024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 301444,
+   "bbl": "2031950016",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "182ND STREET HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 438417,
+   "bbl": "2031950016",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "182ND STREET HDFC,DAMION MCCATHY,FORDHAM BEDFORD HOUSING CORP,HENG LY"
+  },
+  {
+   "litigationid": 460932,
+   "bbl": "2031950016",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-10-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "182ND STREET HDFC,HENG LY,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 495908,
+   "bbl": "2031950016",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-12-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "182ND STREET HDFC,HENG LY,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 3350,
+   "bbl": "2031970009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2004-12-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSIN"
+  },
+  {
+   "litigationid": 18403,
+   "bbl": "2031970009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-09-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 20247,
+   "bbl": "2031970009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-10-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HSG. CORP."
+  },
+  {
+   "litigationid": 51332,
+   "bbl": "2031970009",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-01-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "METRO PARK,NEIGHBORHOOD RESTORE HDFC,PATRICK METELLUS"
+  },
+  {
+   "litigationid": 373774,
+   "bbl": "2031970009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-06-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY"
+  },
+  {
+   "litigationid": 10131,
+   "bbl": "2031980050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-02-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 88284,
+   "bbl": "2031980050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-01-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES LP,GERARD WOLLWEBER,JOHN REILLY"
+  },
+  {
+   "litigationid": 146845,
+   "bbl": "2031980050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES LP,GERARD WOLLWEBER,JOHN REILLY"
+  },
+  {
+   "litigationid": 201684,
+   "bbl": "2031980050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-03-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES LP,GERARD WOLLWEBER,JOHN REILLY"
+  },
+  {
+   "litigationid": 443551,
+   "bbl": "2031980050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-01-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 171205,
+   "bbl": "2032060022",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "56-58W 180TH ST HDFC,EARTHA FERGUSON,JOHN REILLY"
+  },
+  {
+   "litigationid": 229422,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-10-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD H C"
+  },
+  {
+   "litigationid": 370841,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 373502,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-05-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD  HOUSING INC"
+  },
+  {
+   "litigationid": 373635,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 374562,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-07-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY"
+  },
+  {
+   "litigationid": 377461,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-10-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHM BEDFORD HOUSING CORPORATION,JOHN REILLY  AS MANAGING AGENT"
+  },
+  {
+   "litigationid": 387454,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-05-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "56-58 WEST 180 STREET,HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 388869,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2021-07-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "56-58 WEST 180 ST HDFC,JOHN REILLY"
+  },
+  {
+   "litigationid": 456568,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-06-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "56-58 WEST 180 STREET HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 509019,
+   "bbl": "2032060022",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-03-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD HOUSING"
+  },
+  {
+   "litigationid": 141055,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-10-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASSOCIATES L P"
+  },
+  {
+   "litigationid": 225882,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2013-11-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE ASS L P"
+  },
+  {
+   "litigationid": 275383,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD BURNSIDE (HDFC)"
+  },
+  {
+   "litigationid": 276776,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-02-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HDFC,C/O FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 294470,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2016-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD (HDFC)"
+  },
+  {
+   "litigationid": 326011,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE (HDFC),FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 354146,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-04-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HDFC,FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 458233,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-07-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HDFC"
+  },
+  {
+   "litigationid": 458685,
+   "bbl": "2032090009",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-07-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BURNSIDE HDFC"
+  },
+  {
+   "litigationid": 6171,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-01-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JACQUELINE  BELLAMY"
+  },
+  {
+   "litigationid": 22754,
+   "bbl": "2032090045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-12-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2333 GRAND  AVENUE  HDFC,GORDON TRACEY,JACQUELINE BELLANY,JOSEPH B. FOBBS"
+  },
+  {
+   "litigationid": 22819,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-11-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "J. B. SLOAN INC.,JACQULINE BELLAMY"
+  },
+  {
+   "litigationid": 22820,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-11-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "J. B. SLOAN INC."
+  },
+  {
+   "litigationid": 34719,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-06-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JB SLOAN INCORPORATED"
+  },
+  {
+   "litigationid": 40054,
+   "bbl": "2032090045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-02-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2333 GRAND AVENUE, HDFC,JACQUELINE BELLAMY,JOSEPH FOBBS,TRACEY GORDON"
+  },
+  {
+   "litigationid": 44144,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-12-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JB SLOAN INCORPORATED"
+  },
+  {
+   "litigationid": 52011,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "J B SLOAN INCORPORATED,JACQUELINE BELLAMY"
+  },
+  {
+   "litigationid": 52012,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "J B SLOAN INCORPORATED,JACQUELINE BELLAMY"
+  },
+  {
+   "litigationid": 52013,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "J B SLOAN INCORPORATED,JACQUELINE BELLAMY"
+  },
+  {
+   "litigationid": 57523,
+   "bbl": "2032090045",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-09-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TRACEY GORDON"
+  },
+  {
+   "litigationid": 69185,
+   "bbl": "2032090045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-02-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2333 GRAND AVENUE, HDFC,JACQUELINE BELLAMY,JOSEPH FOBBS,TRACEY GORDON"
+  },
+  {
+   "litigationid": 310246,
+   "bbl": "2032090045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-05-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HEIGHTS LLC,JOHN REILLY"
+  },
+  {
+   "litigationid": 62205,
+   "bbl": "2032130014",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-12-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COMMUNITY PARTNERS HDFC,JOHN REILLY,PETER BOUBEAU"
+  },
+  {
+   "litigationid": 78123,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-07-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COMMUNITY PARTNERS HDFC"
+  },
+  {
+   "litigationid": 183379,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-05-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COMMUNITY PARTNERS H D F C"
+  },
+  {
+   "litigationid": 195775,
+   "bbl": "2032130014",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2013-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COMMUNITY PARTNERS HDFC,JOHN REILLY,PETER BOUBEAU"
+  },
+  {
+   "litigationid": 243211,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-08-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COMMUNITY PARTNERS H D F C"
+  },
+  {
+   "litigationid": 243962,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-08-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 243963,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 244595,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2014-08-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 244899,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-09-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 449808,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-03-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD,JOSEPHINE VEGA  ET AL"
+  },
+  {
+   "litigationid": 496622,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-11-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O FORDHAM-BEDFORD HOUSING CORP,MT SHARON LLC"
+  },
+  {
+   "litigationid": 511773,
+   "bbl": "2032130014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-04-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDAM BEDFORD"
+  },
+  {
+   "litigationid": 110117,
+   "bbl": "2032250007",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACHS,HENG LY,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 454817,
+   "bbl": "2032250007",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-05-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O DOUGERT MANAGEMENT CORPORATION,WEST SIDE BRONX LLC"
+  },
+  {
+   "litigationid": 466694,
+   "bbl": "2032250007",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,WEST SIDE BRONX"
+  },
+  {
+   "litigationid": 473800,
+   "bbl": "2032250007",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-01-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WEST SIDE BRONX FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 479365,
+   "bbl": "2032250007",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORDE HOUSING CORP,WEST SIDE BRONX"
+  },
+  {
+   "litigationid": 328753,
+   "bbl": "2032250022",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,HENG LY,JOHN REILLY,METRO PARK HDFC"
+  },
+  {
+   "litigationid": 39364,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SACHSON REALTY CORP"
+  },
+  {
+   "litigationid": 62688,
+   "bbl": "2032500046",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGLAS R. SACHS,JOHN REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 67845,
+   "bbl": "2032500046",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-02-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 81453,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-10-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 228595,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-01-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION   AS AGENT FOR,UPTOWN BRONX H D F C"
+  },
+  {
+   "litigationid": 233414,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-03-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACH,DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 417424,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-01-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 420865,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 442249,
+   "bbl": "2032500046",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-01-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACHS,HENG LY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 476398,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-02-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 489519,
+   "bbl": "2032500046",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 495406,
+   "bbl": "2032500046",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-05-11",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 297240,
+   "bbl": "2032610015",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-12-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN M. REILLY,MT SHARON LLC,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 249144,
+   "bbl": "2032610017",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN M. REILLY,MT SHARON LLC,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 465752,
+   "bbl": "2032610017",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-11-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ,MT SHARON"
+  },
+  {
+   "litigationid": 482522,
+   "bbl": "2032610017",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-05-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MT SHARON"
+  },
+  {
+   "litigationid": 28663,
+   "bbl": "2032730287",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-02-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HSNG CORP."
+  },
+  {
+   "litigationid": 173176,
+   "bbl": "2032760036",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-01-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL H D F C"
+  },
+  {
+   "litigationid": 228761,
+   "bbl": "2032770002",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2014-02-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "389 EAST 194 STREET, HDFC,JOHN REILLY"
+  },
+  {
+   "litigationid": 269033,
+   "bbl": "2032770002",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-11-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "389 EAST 194 STREET HDFC,JOHN REILLY,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 354154,
+   "bbl": "2032770002",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-05-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "389 EAST 194 STREET HDFC,HENG LY,JOHN REILLY,RAFAEL MENDEZ"
+  },
+  {
+   "litigationid": 438404,
+   "bbl": "2032770002",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "389 EAST 194 STREET HDFC,DAMION MCCATHY,HENG K LY"
+  },
+  {
+   "litigationid": 106297,
+   "bbl": "2032770014",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVENUE HDFC,EARTHA FERGUSON,JOHN REILLY"
+  },
+  {
+   "litigationid": 327909,
+   "bbl": "2032770014",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVENUE HDFC,HENG LY,IBSAM MARTINEZ,JOHN REILLY"
+  },
+  {
+   "litigationid": 393099,
+   "bbl": "2032770014",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2022-03-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVENUE HDFC,HENG LY,JOHN REILLY"
+  },
+  {
+   "litigationid": 422315,
+   "bbl": "2032770014",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-04-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVENUE HDFC,FORDHAM-BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 427812,
+   "bbl": "2032770014",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-08-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVENUE HDFC,DAMION MCCATHY,HENG K LY"
+  },
+  {
+   "litigationid": 455141,
+   "bbl": "2032770014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2656 DECATUR AVE HDFC"
+  },
+  {
+   "litigationid": 463083,
+   "bbl": "2032770014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 489263,
+   "bbl": "2032770020",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "DECATUR PARK LLC"
+  },
+  {
+   "litigationid": 23228,
+   "bbl": "2032870062",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-12-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GERARD WOLLWEBER,JOHN REILLY,PARK 196TH ST LP"
+  },
+  {
+   "litigationid": 430101,
+   "bbl": "2032910035",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-08-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 476200,
+   "bbl": "2032910035",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-02-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FBHC"
+  },
+  {
+   "litigationid": 492419,
+   "bbl": "2032910035",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-08-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SERVIAM HEIGHTS LLC"
+  },
+  {
+   "litigationid": 494518,
+   "bbl": "2032910035",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-09-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SERVIAM HEIGHTS LLC"
+  },
+  {
+   "litigationid": 449247,
+   "bbl": "2032917501",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BRONXVIEW LLC,FORDHAM BEDFORD"
+  },
+  {
+   "litigationid": 493879,
+   "bbl": "2032917501",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-10-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM-BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 36419,
+   "bbl": "2032930039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-07-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW BRIGGS AVENUE HDFC"
+  },
+  {
+   "litigationid": 93280,
+   "bbl": "2032930039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-02-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW BRIGGS AVENUE HDFC"
+  },
+  {
+   "litigationid": 124598,
+   "bbl": "2032930039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-03-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEW BRIGGS AVENUE H D F C"
+  },
+  {
+   "litigationid": 170879,
+   "bbl": "2032930039",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,HATTIE DECRESCENZO,NEW BRIGGS AVE HDFC,VIOLA MITCHELL"
+  },
+  {
+   "litigationid": 482192,
+   "bbl": "2032930039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-04-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HENG LY,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 65510,
+   "bbl": "2032930050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "260 EAST 194TH STREET HOUSING DEVELPMT F,EARTHA FERGUSON,FRANCES SULLIVAN,JOHN JENIK"
+  },
+  {
+   "litigationid": 107198,
+   "bbl": "2032930050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-11-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "260 EAST 194TH STREET HOUSING DEVELPMT F,EARTHA FERGUSON,FRANCES SULLIVAN,JOHN JENIK"
+  },
+  {
+   "litigationid": 142737,
+   "bbl": "2032930050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-11-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "260 EAST 194TH STREET HOUSING DEVELPMT F AKA 260 EAST 194 STREET HOUSING DEVELOPMENT FUND CORPORATION,EARTHA FERGUSON,FRANCES SULLIVAN,JOHN REILLY"
+  },
+  {
+   "litigationid": 170800,
+   "bbl": "2032930050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "260 EAST 194TH STREET HOUSING DEVELPMT F,EARTHA FERGUSON,FRANCES SULLIVAN,JOHN REILLY"
+  },
+  {
+   "litigationid": 256482,
+   "bbl": "2032930050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-03-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD"
+  },
+  {
+   "litigationid": 292395,
+   "bbl": "2032930050",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-09-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 302481,
+   "bbl": "2032930050",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-03-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "260 EAST 194 STREET HDFC,HENG LY,JOHN REILLY,PATRICK MCGARRY"
+  },
+  {
+   "litigationid": 249039,
+   "bbl": "2032930135",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-11-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "240 EAST 194 STREET,C/O FORDHAM BEDFORD HOUSING COMPANY"
+  },
+  {
+   "litigationid": 344786,
+   "bbl": "2032930135",
+   "casetype": "Comprehensive",
+   "caseopendate": "2018-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP.,HENG K. LY,JOHN M. REILLY,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 504040,
+   "bbl": "2032930135",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RENEWAL HDFC"
+  },
+  {
+   "litigationid": 511793,
+   "bbl": "2032930135",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-04-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DORDAM BEDFORD HOUSING  CORPORATION"
+  },
+  {
+   "litigationid": 233843,
+   "bbl": "2032940030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2690 BRIGGS AVE HDFC,CATHERINE BRADY,HATTIE DECRESCENZO"
+  },
+  {
+   "litigationid": 142910,
+   "bbl": "2033000011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-11-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 201735,
+   "bbl": "2033000011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-02-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 205861,
+   "bbl": "2033000011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2013-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,RENEWAL HDFC"
+  },
+  {
+   "litigationid": 417065,
+   "bbl": "2033000011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 431313,
+   "bbl": "2033000023",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-08-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RENEWAL HDFC"
+  },
+  {
+   "litigationid": 9821,
+   "bbl": "2033000027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL H D F C"
+  },
+  {
+   "litigationid": 65949,
+   "bbl": "2033000027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL H D F C"
+  },
+  {
+   "litigationid": 82847,
+   "bbl": "2033000027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL H D F C"
+  },
+  {
+   "litigationid": 108639,
+   "bbl": "2033000027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CATHERINE BRADY,JOHN REILLY,RENEWAL H D F C"
+  },
+  {
+   "litigationid": 474917,
+   "bbl": "2033000027",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "FORDHAM BEDFORD"
+  },
+  {
+   "litigationid": 14493,
+   "bbl": "2033040156",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-06-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LANGSAM PROPERTY SERVICES CORP"
+  },
+  {
+   "litigationid": 102916,
+   "bbl": "2033040156",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-08-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ZLATAN IBRAHIMCVIC"
+  },
+  {
+   "litigationid": 157677,
+   "bbl": "2033040156",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2011-11-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "220 E 197 RLTY LLC,CHARLES WERTMAN,MARC LEVINE"
+  },
+  {
+   "litigationid": 258054,
+   "bbl": "2033040156",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-05-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "220 E 197 REALTY LLC,NATE FOLLMAN"
+  },
+  {
+   "litigationid": 312358,
+   "bbl": "2033040156",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-06-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "220 EAST 197 REALTY LLC"
+  },
+  {
+   "litigationid": 336296,
+   "bbl": "2033040156",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-06-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "220 E 198 REALTY LLC,BRAULIO LOPEZ"
+  },
+  {
+   "litigationid": 103355,
+   "bbl": "2033040175",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-08-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2789 VALENTINE AVENUE HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 133371,
+   "bbl": "2033040175",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-07-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2789 VALENTINE AVENUE H D F C,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 348746,
+   "bbl": "2033040175",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-03-19",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "2789 VALENTINE AVENUE HOUSING DEVELOPMENT FUND CORPORATION,HENG LY"
+  },
+  {
+   "litigationid": 437543,
+   "bbl": "2033040175",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2789 VALENTINE AVE HDFC,DAMION MCCATHY,FORDHAM BEDFORD HOUSING CORP,HENG LY"
+  },
+  {
+   "litigationid": 145862,
+   "bbl": "2033090061",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGLAS SACHS,HENG LY,JOHN REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 256362,
+   "bbl": "2033090061",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-04-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN S. SACHS,HENG K. LY,JOHN M. REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 328116,
+   "bbl": "2033090061",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHRISTIAN SACHS,HENG LY,JOHN REILLY,UPTOWN BRONX HDFC"
+  },
+  {
+   "litigationid": 358590,
+   "bbl": "2033090061",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-07-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 406627,
+   "bbl": "2033240030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-07-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 425581,
+   "bbl": "2033240030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-05-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 430393,
+   "bbl": "2033240030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-07-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 448691,
+   "bbl": "2033240030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORPORATION,WEST MOSHOLU PARKWAY N LLC"
+  },
+  {
+   "litigationid": 3136,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2004-12-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "Joseph Santagelo"
+  },
+  {
+   "litigationid": 34690,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-06-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CPR MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 45439,
+   "bbl": "2033240099",
+   "casetype": "Comprehensive",
+   "caseopendate": "2007-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,CHARLES WERTMAN"
+  },
+  {
+   "litigationid": 50728,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-03-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC"
+  },
+  {
+   "litigationid": 55060,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-05-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC"
+  },
+  {
+   "litigationid": 55170,
+   "bbl": "2033240099",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-08-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ADINA RATNER"
+  },
+  {
+   "litigationid": 57644,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-08-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP, LLC"
+  },
+  {
+   "litigationid": 58823,
+   "bbl": "2033240099",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2007-10-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,ADINA RATNER"
+  },
+  {
+   "litigationid": 68301,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "15-19 MP LLC"
+  },
+  {
+   "litigationid": 73935,
+   "bbl": "2033240099",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2008-06-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ADINA RATNER"
+  },
+  {
+   "litigationid": 126131,
+   "bbl": "2033240099",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-04-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,MARC LEVINE"
+  },
+  {
+   "litigationid": 127192,
+   "bbl": "2033240099",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-06-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MARC LEVINE"
+  },
+  {
+   "litigationid": 134864,
+   "bbl": "2033240099",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-09-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MARC LEVINE,MARC LEVINE"
+  },
+  {
+   "litigationid": 219105,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-07-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MAMADOU MOUSTAPHA"
+  },
+  {
+   "litigationid": 241183,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-06-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 M P LLC"
+  },
+  {
+   "litigationid": 249269,
+   "bbl": "2033240099",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2015-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,JOHN WARREN"
+  },
+  {
+   "litigationid": 275771,
+   "bbl": "2033240099",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-03-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,NEYDA ROSARIO"
+  },
+  {
+   "litigationid": 279962,
+   "bbl": "2033240099",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-08-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC,JOHNNY ALEDO,ROBERT VILLATTA"
+  },
+  {
+   "litigationid": 314866,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-07-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC"
+  },
+  {
+   "litigationid": 316803,
+   "bbl": "2033240099",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-08-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1519 MP LLC"
+  },
+  {
+   "litigationid": 470179,
+   "bbl": "2033240099",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-02-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM BEDFORD HOUSING CORP.,HENG LY,IBSAM MARTINEZ,MOSHOLU CONCOURSE HDFC"
+  },
+  {
+   "litigationid": 403331,
+   "bbl": "2033550080",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2022-04-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O KERRY GRAZIOSA,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 410564,
+   "bbl": "2033550080",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2022-10-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "365 EAST 209 STREET HDFC,FORDHAM BEDFORD HOUSING CORPORATION"
+  },
+  {
+   "litigationid": 418800,
+   "bbl": "2033550080",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 E 209TH STREET HDFC,DAMION MCCATHY,HENG LY"
+  },
+  {
+   "litigationid": 433531,
+   "bbl": "2033550080",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-09-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 EAST 209 STREET HDFC,FORDHAM BEDFORD HOUISNG CORPORATION"
+  },
+  {
+   "litigationid": 435552,
+   "bbl": "2033550080",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 E 209TH STREET HDFC,DAMION MCCATHY,HENG LY"
+  },
+  {
+   "litigationid": 464481,
+   "bbl": "2033550080",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-10-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 E 209TH STREET HDFC,HENG LY,IBSAM MARTINEZ"
+  },
+  {
+   "litigationid": 467095,
+   "bbl": "2033550080",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-10-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 EAST 209 STREET HDFC,FORDHAM BEDFORD HOUSING CORP"
+  },
+  {
+   "litigationid": 467200,
+   "bbl": "2033550080",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-11-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "365 EAST 209 ST HDFC"
+  }
  ]
 }

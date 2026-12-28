@@ -68,6 +68,7 @@
 
   <h2>Link map</h2>
   <p class="small">People, owner companies and registered agents for the buildings in the district. A line means they share at least one building. Owner boxes and their lines are colored by deed group when the latest deeds split the buildings into groups. Point at an owner box to highlight its lines.</p>
+  {% if verdict.level %}<p class="small">All the district buildings of this portfolio are shown. Heavier outlines and lines touch the buildings this review is about (the cluster); the level applies to those buildings only.</p>{% endif %}
   {{ link_map|safe }}
 
   <h2>{% if context_buildings or verdict.level %}Buildings in this cluster{% else %}Buildings in the district{% endif %} ({{ buildings|length }})</h2>

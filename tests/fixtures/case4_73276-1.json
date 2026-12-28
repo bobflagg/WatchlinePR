@@ -792,5 +792,25 @@
    "processAddress": "SUITE 430",
    "processAddressEntities": 2
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 516474,
+   "bbl": "2028090017",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-08-13",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "NICOLAS BENHAMMOU"
+  },
+  {
+   "litigationid": 487488,
+   "bbl": "2033110068",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-07-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "3187 GRAND CONCOURSE AVE LLC"
+  }
  ]
 }

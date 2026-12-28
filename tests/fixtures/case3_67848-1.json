@@ -1716,5 +1716,808 @@
    "processAddress": "1393 NORTH JERUSALEM RD",
    "processAddressEntities": 2
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 46095,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-02-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JAMES PERROTTA,WDJ REALTY III CORP"
+  },
+  {
+   "litigationid": 59136,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-09-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SEAN OKEEFE"
+  },
+  {
+   "litigationid": 63002,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-12-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SEAN OKEEFE,WDJ REALTY III CORP"
+  },
+  {
+   "litigationid": 70098,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SEAN OKEEFE,WDJ REALTY III CORP"
+  },
+  {
+   "litigationid": 83120,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-03-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ARI SILVERMAN,WDJ REALTY III CORP"
+  },
+  {
+   "litigationid": 90608,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-01-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WDT REALTY III CORPORATION"
+  },
+  {
+   "litigationid": 134430,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-08-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "W D J REALTY CORP II"
+  },
+  {
+   "litigationid": 146905,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENT LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 161024,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-06-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC"
+  },
+  {
+   "litigationid": 201715,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENT, LLC AKA 1242 SUPERIOR APARTMENT I, LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 253009,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENT, LLC AKA 1242 SUPERIOR APARTMENT I, LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 265698,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-08-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APTS LLC"
+  },
+  {
+   "litigationid": 266227,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-09-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC"
+  },
+  {
+   "litigationid": 267629,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-10-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APTS LLC"
+  },
+  {
+   "litigationid": 267808,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-10-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 268067,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-10-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS, LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 286226,
+   "bbl": "2024390030",
+   "casetype": "Comprehensive",
+   "caseopendate": "2016-06-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS, LLC  AKA  1242 SUPERIOR APARTMENT 1,  LLC,ABDUL KHAN,ZESHAN KHAN"
+  },
+  {
+   "litigationid": 302638,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APTS LLC"
+  },
+  {
+   "litigationid": 304891,
+   "bbl": "2024390030",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APTS LLC,ABDUL KHAN   HEAD OFFICER"
+  },
+  {
+   "litigationid": 312169,
+   "bbl": "2024390030",
+   "casetype": "Comprehensive",
+   "caseopendate": "2017-06-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN,CHARITY CINTRON"
+  },
+  {
+   "litigationid": 326592,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 334351,
+   "bbl": "2024390030",
+   "casetype": "Comp Supplemental Cases",
+   "caseopendate": null,
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN,CHARITY CINTRON"
+  },
+  {
+   "litigationid": 342188,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-11-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 366439,
+   "bbl": "2024390030",
+   "casetype": "Comp Supplemental Cases",
+   "caseopendate": null,
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN,CHARITY CINTRON"
+  },
+  {
+   "litigationid": 388944,
+   "bbl": "2024390030",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2021-07-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS, LLC,CHARITY CINTRON"
+  },
+  {
+   "litigationid": 392517,
+   "bbl": "2024390030",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1242 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 145044,
+   "bbl": "2027990014",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-12-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GODFRED DARKWA"
+  },
+  {
+   "litigationid": 367060,
+   "bbl": "2027990014",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1756 MK REALTY GROUP, LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 77299,
+   "bbl": "2028050051",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2008-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOSH NEUSTEIN,TEN SEVENTY ONE HOME CORP"
+  },
+  {
+   "litigationid": 124720,
+   "bbl": "2028050051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KHAN ABDUL"
+  },
+  {
+   "litigationid": 130457,
+   "bbl": "2028050051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-06-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SUPERIOR APARTMENT LLC"
+  },
+  {
+   "litigationid": 130936,
+   "bbl": "2028050051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2010-06-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 130937,
+   "bbl": "2028050051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2010-06-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 136749,
+   "bbl": "2028050051",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2011-04-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 181426,
+   "bbl": "2028050051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2012-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR APARTMENT LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 185970,
+   "bbl": "2028050051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2012-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR.APARTMENT LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 201708,
+   "bbl": "2028050051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR.APARTMENTS LLC,ABDUL KHAN,ANGELA RODRIGUEZ"
+  },
+  {
+   "litigationid": 302763,
+   "bbl": "2028050051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-04-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR APARTMENTS, LLC,ABDUL KHAN,ZESHAN KHAN"
+  },
+  {
+   "litigationid": 328458,
+   "bbl": "2028050051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 365832,
+   "bbl": "2028050051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPEROR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 383831,
+   "bbl": "2028050051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-03-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1895 SUPERIOR APARTMENTS LLC"
+  },
+  {
+   "litigationid": 506856,
+   "bbl": "2028050051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-02-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "34 LYNCREST LLC"
+  },
+  {
+   "litigationid": 25498,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2006-02-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "Edwin Ramos,F J F MGMT CORP,JOSEPH MANGI,JOSEPH MANGI"
+  },
+  {
+   "litigationid": 31926,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2006-04-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "Edwin Ramos,F J F MGMT CORP,JOSEPH MANGI"
+  },
+  {
+   "litigationid": 60492,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-10-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FJF MANAGEMENT I CORPORATION"
+  },
+  {
+   "litigationid": 66205,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-01-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FJF MANAGEMENT I CORPORATION"
+  },
+  {
+   "litigationid": 85459,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AVI FEDER,FJF MANAGEMENT 1 CORP LLC"
+  },
+  {
+   "litigationid": 89423,
+   "bbl": "2028190051",
+   "casetype": "Heat Supplemental Cases",
+   "caseopendate": "2009-05-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AVI FEDER,FJF MANAGEMENT 1 CORP LLC"
+  },
+  {
+   "litigationid": 94073,
+   "bbl": "2028190051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2009-03-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AVI FEDER,FJF MANAGEMENT I CORP LLC,JOSEPH MANGI"
+  },
+  {
+   "litigationid": 95902,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2009-04-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FJF MANAGEMENT LLC,JOSH GOTTLIEB,YEHUDA JOFFRE"
+  },
+  {
+   "litigationid": 98698,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-06-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOSH GOTTLIEB"
+  },
+  {
+   "litigationid": 102419,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-09-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOSH GOTTLIEB"
+  },
+  {
+   "litigationid": 124721,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "F J F MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 152981,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-03-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 169214,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-10-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "M K REALTY GROUP,SUPERIOR APARTMENTS MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 174148,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-01-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 182900,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2012-05-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 184374,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ANGELA RODRIGUEZ,M K REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 184680,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2012-07-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RODRIGUEZ,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 190435,
+   "bbl": "2028190051",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2014-11-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL M. KHAN,ANGELA RODRIGUEZ,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 214902,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-05-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KHAN ABDUL"
+  },
+  {
+   "litigationid": 219411,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-07-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "M K REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 240326,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-06-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "M K REALTY GROUP"
+  },
+  {
+   "litigationid": 247069,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-10-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "M K REALTY GROUP"
+  },
+  {
+   "litigationid": 282471,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-04-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN  ET AL,MK REALTY GWUP LLC"
+  },
+  {
+   "litigationid": 295152,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-10-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 321532,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-11-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,CHARITY CINTRON,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 328515,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2018-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHARITY CINTRON,MK REALTY GROUP,  LLC"
+  },
+  {
+   "litigationid": 339460,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-08-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 340556,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-09-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,CHARITY CINTRON,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 343092,
+   "bbl": "2028190051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2018-11-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 345657,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2018-12-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 346973,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP LLC"
+  },
+  {
+   "litigationid": 348922,
+   "bbl": "2028190051",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2019-07-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 356581,
+   "bbl": "2028190051",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2020-03-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,CHARITY CINTRON,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 358960,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-08-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 360778,
+   "bbl": "2028190051",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 361665,
+   "bbl": "2028190051",
+   "casetype": "Comprehensive",
+   "caseopendate": "2019-10-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,CHARITY CINTRON,MK REALTY GROUP, LLC"
+  },
+  {
+   "litigationid": 409513,
+   "bbl": "2028190051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-09-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "34 LYNCREST LLC"
+  },
+  {
+   "litigationid": 472500,
+   "bbl": "2028190051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-04-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "34 LYNCREST LLC,MARC KATZ,MICHAEL GOLDSTEIN"
+  },
+  {
+   "litigationid": 46849,
+   "bbl": "2033550037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-02-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1071 HOME CORP,JOSE NEUSTEIN"
+  },
+  {
+   "litigationid": 75277,
+   "bbl": "2033550037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-05-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "374 SUPERIOR APARTMENT LLC"
+  },
+  {
+   "litigationid": 145468,
+   "bbl": "2033550037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN,ANGELA RADRIGUEZ"
+  },
+  {
+   "litigationid": 165639,
+   "bbl": "2033550037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-09-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABDUL KHAN"
+  },
+  {
+   "litigationid": 167594,
+   "bbl": "2033550037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-10-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SUPERIOR APARTMENT LLC"
+  },
+  {
+   "litigationid": 356078,
+   "bbl": "2033550037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-06-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "374 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 367489,
+   "bbl": "2033550037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "374 SUPERIOR APARTMENTS LLC,ABDUL KHAN"
+  },
+  {
+   "litigationid": 386390,
+   "bbl": "2033550037",
+   "casetype": "Comprehensive",
+   "caseopendate": "2021-06-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "374 SUPERIOR APARTMENTS LLC,ABDUL KHAN,CHARITY CINTRON"
+  },
+  {
+   "litigationid": 515157,
+   "bbl": "2033550037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-06-17",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "34 LYNCREST LLC"
+  }
  ]
 }

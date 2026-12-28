@@ -1434,5 +1434,43 @@
    "processAddress": "1899 CROTONA AVENUE",
    "processAddressEntities": 1
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 131681,
+   "bbl": "2031810042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-06-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CARLO BIZZOCO"
+  },
+  {
+   "litigationid": 308319,
+   "bbl": "2031810042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-04-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "litigationid": 500283,
+   "bbl": "2031810042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-05-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2183 M LLC,Eli Fisher,Mayer Kaufman"
+  },
+  {
+   "litigationid": 5847,
+   "bbl": "2033210065",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MOHAMMED AHMAD"
+  }
  ]
 }

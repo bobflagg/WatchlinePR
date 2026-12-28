@@ -14672,5 +14672,3436 @@
    "processAddress": "NOVICK, EDELSTEIN, ET AL",
    "processAddressEntities": 3
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 129350,
+   "bbl": "1004360044",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-04-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JESSCO HOLDINGS LLC  ET AL,LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 177187,
+   "bbl": "1004360044",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2012-03-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 59260,
+   "bbl": "1006190067",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-10-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GATSBY ENTERPRISES"
+  },
+  {
+   "litigationid": 188315,
+   "bbl": "1006190067",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-09-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "10TH STREET ASSOCIATES LLC"
+  },
+  {
+   "litigationid": 30061,
+   "bbl": "1010360010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GATSBY ENTERPRISES LLC  ET AL,SHERRINGTON HOLDINGS LLC"
+  },
+  {
+   "litigationid": 143307,
+   "bbl": "1010360010",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,NADER SHALOM,SHERRINGTON HOLDINGS LLC"
+  },
+  {
+   "litigationid": 326284,
+   "bbl": "1014360007",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-02-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LANDMARK ASSOCIATES 2"
+  },
+  {
+   "litigationid": 69139,
+   "bbl": "1014360047",
+   "casetype": "Comprehensive",
+   "caseopendate": "2008-03-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LANDMARK ASSOCIATES-3 LLC,LISA SHALOM,NADER SHALOM"
+  },
+  {
+   "litigationid": 378959,
+   "bbl": "1014360047",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2020-12-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": "After Trial",
+   "respondent": "LANDMARK ASSOCIATES ,LANDMARK ASSOCIATES 3"
+  },
+  {
+   "litigationid": 433456,
+   "bbl": "1014360047",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-09-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LANDMARK ASSOCIATES 3,NADER OHEB SHALOM  ET AL"
+  },
+  {
+   "litigationid": 104002,
+   "bbl": "1015210026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-09-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SAMCO ASSOCIATES"
+  },
+  {
+   "litigationid": 142419,
+   "bbl": "1015210029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-10-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 142932,
+   "bbl": "1015210029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-11-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 145897,
+   "bbl": "1015210029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2011-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 153334,
+   "bbl": "1015210029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2011-04-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 157818,
+   "bbl": "1015210029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-04-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 187776,
+   "bbl": "1015210029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2012-10-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 225229,
+   "bbl": "1015210029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-11-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 232670,
+   "bbl": "1015210029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-02-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 250464,
+   "bbl": "1015210029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-12-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GATSBY ENTERPRISES LLC   ET AL,LISCO HOLDINGS LLC"
+  },
+  {
+   "litigationid": 252193,
+   "bbl": "1015210029",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-02-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 257711,
+   "bbl": "1015210029",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2015-05-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,LISCO HOLDINGS, LLC,NADER SHALOM"
+  },
+  {
+   "litigationid": 275629,
+   "bbl": "1015210029",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-02-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISCO HOLDINGS, LLC,NADER OHEBSHALOM"
+  },
+  {
+   "litigationid": 305788,
+   "bbl": "1015210029",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-03-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,NADER OHEBSHALOM,SAMCO ASSOCIATES"
+  },
+  {
+   "litigationid": 324365,
+   "bbl": "1015210029",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-01-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALEX CRUZ,LISA SHALOM,NADER OHEBSHALOM,SAMCO ASSOCIATES"
+  },
+  {
+   "litigationid": 4306,
+   "bbl": "1020750061",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HALMON REALTY CORP,HO CHUNG KONG,PONG CHO KONG"
+  },
+  {
+   "litigationid": 240156,
+   "bbl": "1020750061",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2014-09-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HALMONI REALTY CORP,HO CHUNG KONG,PONG CHO KONG"
+  },
+  {
+   "litigationid": 411196,
+   "bbl": "1020750061",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2022-10-04",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HILDA CEDANO"
+  },
+  {
+   "litigationid": 481674,
+   "bbl": "1020750061",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-03-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HALMONI REALTY CORP"
+  },
+  {
+   "litigationid": 57049,
+   "bbl": "2022740039",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-03-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S D PROPERTIES LLC,SOHEIL DARVISH,SUSAN SAHIM"
+  },
+  {
+   "litigationid": 185856,
+   "bbl": "2022740039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-07-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S & S SHAKESPEARE LLC"
+  },
+  {
+   "litigationid": 298862,
+   "bbl": "2022740039",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,S & S SHAKESPEARE LLC"
+  },
+  {
+   "litigationid": 327628,
+   "bbl": "2022740039",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-02-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,S & S SHAKESPEARE, LLC"
+  },
+  {
+   "litigationid": 330942,
+   "bbl": "2022740039",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2018-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PEDRO GUILLERMO,ROBERT KHOMARI,S & S SHAKESPEARE LLC"
+  },
+  {
+   "litigationid": 362412,
+   "bbl": "2022740039",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-09-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S&S SHAKESPEARE LLC"
+  },
+  {
+   "litigationid": 477387,
+   "bbl": "2022740039",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-03-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DENNIS RIVERA,ISSAKA MAIGUZO,S & S SHAKESPEARE LLC"
+  },
+  {
+   "litigationid": 174386,
+   "bbl": "2025190026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O BALSAMO & ROSENBLATT,DAVIDSON HEIGHTS LLC"
+  },
+  {
+   "litigationid": 249508,
+   "bbl": "2025190026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-12-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUBLE SALT, LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 276566,
+   "bbl": "2025190026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUBLE SALT LLC,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 297363,
+   "bbl": "2025190026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-12-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUBLE SALT LLC,ILIAS BALLENELA"
+  },
+  {
+   "litigationid": 365683,
+   "bbl": "2025190026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DENNIS RIVERA,DOUBLE SALT LLC,ISSAKA MAIGUZZO"
+  },
+  {
+   "litigationid": 426115,
+   "bbl": "2025190026",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2023-06-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUBLE SALT LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 460690,
+   "bbl": "2026070003",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2024-10-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ANDI MUSTAFAJ,JEFF MUSTAFAJ,PROSPECT PLACE 26 LLC"
+  },
+  {
+   "litigationid": 42844,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-02-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "3206 THIRD AVE LLC,ALFREDO NIEVES"
+  },
+  {
+   "litigationid": 63914,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-12-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "3206 THIRD AVE LLC,ALFREDO NIEVES"
+  },
+  {
+   "litigationid": 249654,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-12-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS, LLC,ISSAKA MALGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 268190,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-10-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC"
+  },
+  {
+   "litigationid": 272141,
+   "bbl": "2026200008",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2016-09-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 325545,
+   "bbl": "2026200008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-12-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC"
+  },
+  {
+   "litigationid": 330316,
+   "bbl": "2026200008",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2018-09-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,RAMIN RODFAR"
+  },
+  {
+   "litigationid": 338537,
+   "bbl": "2026200008",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2018-08-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,RAMIN RODFAR"
+  },
+  {
+   "litigationid": 382206,
+   "bbl": "2026200008",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2021-04-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS, LLC,RAMIN RODFAR"
+  },
+  {
+   "litigationid": 417853,
+   "bbl": "2026200008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-02-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVE HILLS LLC"
+  },
+  {
+   "litigationid": 419439,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 437886,
+   "bbl": "2026200008",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,JEFF MUSTAFAJ,VINCENT JOHN"
+  },
+  {
+   "litigationid": 443333,
+   "bbl": "2026200008",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-04-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 445477,
+   "bbl": "2026200008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-01-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC"
+  },
+  {
+   "litigationid": 450835,
+   "bbl": "2026200008",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-03-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC"
+  },
+  {
+   "litigationid": 454740,
+   "bbl": "2026200008",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-10-24",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "FIFTH AVENUE HILLS LLC,JEFF MUSTAFAJ,SIMA ABDAVIES,VINCENT JOHN"
+  },
+  {
+   "litigationid": 9944,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ARAPA HOE REALTY PARTNERS LP"
+  },
+  {
+   "litigationid": 13338,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-05-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PARTNERS ARAPAHOE REALTY"
+  },
+  {
+   "litigationid": 19264,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-09-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "APACHE PROPERTIES INC"
+  },
+  {
+   "litigationid": 21598,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-11-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "APACHE PROPERTIES"
+  },
+  {
+   "litigationid": 22824,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-12-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 37053,
+   "bbl": "2028280011",
+   "casetype": "Comprehensive",
+   "caseopendate": "2006-08-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 40160,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-09-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NANCY FEIN"
+  },
+  {
+   "litigationid": 45404,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN"
+  },
+  {
+   "litigationid": 50063,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2007-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 50066,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2007-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 53625,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 62767,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-11-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "APACHE PROPERTIES INCORPORATED"
+  },
+  {
+   "litigationid": 62902,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2007-12-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 71340,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2008-04-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN"
+  },
+  {
+   "litigationid": 73948,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-04-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "APACHE PROPERTIES INCORPORATED"
+  },
+  {
+   "litigationid": 78998,
+   "bbl": "2028280011",
+   "casetype": "Comp Supplemental Cases",
+   "caseopendate": "2008-08-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 83858,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-02-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 98716,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-06-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN"
+  },
+  {
+   "litigationid": 100860,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2009-08-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN"
+  },
+  {
+   "litigationid": 109588,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 123173,
+   "bbl": "2028280011",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN FEIN,APACHE PROPERTIES INC,CARMEN IGLESIAS"
+  },
+  {
+   "litigationid": 141445,
+   "bbl": "2028280011",
+   "casetype": "Comprehensive",
+   "caseopendate": "2010-10-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "APACHE PROPERTIES INC,ORLANDO MORONTA"
+  },
+  {
+   "litigationid": 191352,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-10-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "MAIGUIZO  ISSAKA,S & L SILVER INCORPORATED"
+  },
+  {
+   "litigationid": 227680,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-02-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,S & L SILVER, LLC"
+  },
+  {
+   "litigationid": 235363,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S-L SILVER LLC"
+  },
+  {
+   "litigationid": 235568,
+   "bbl": "2028280011",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2015-09-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,S & L SILVER LLC"
+  },
+  {
+   "litigationid": 308339,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-04-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,S & L SILVER LLC"
+  },
+  {
+   "litigationid": 324212,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-12-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S & L SILVER LLC"
+  },
+  {
+   "litigationid": 413909,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,S & L SILVER LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 442918,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S AND L SILVER LLC"
+  },
+  {
+   "litigationid": 443668,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-05-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,S & L SILVER LLC,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 445448,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-02-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S AND L SILVER LLC"
+  },
+  {
+   "litigationid": 452287,
+   "bbl": "2028280011",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-05-31",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO A/K/A ISSAKA MALG,MARI-KHO INC. D/B/A EVAN ROBERTS,ROBERT  RODFAR KHOMARI ,S & L SILVER LLC,SANTOS NAJARO A/K/A SANTOS NAJAR,SIMA ARIELA ABDAVIES,TRIPLE 555 LLC D/B/A EVAN ROBERTS"
+  },
+  {
+   "litigationid": 465462,
+   "bbl": "2028280011",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-09-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "S&L SILVER LLC"
+  },
+  {
+   "litigationid": 495404,
+   "bbl": "2028280011",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-05-26",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "ROBERT RODFAR,S & L SILVER LLC,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 4241,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-01-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 University Ave LL"
+  },
+  {
+   "litigationid": 74484,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVENUE LLC"
+  },
+  {
+   "litigationid": 76336,
+   "bbl": "2028680123",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-09-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,SHAHRAM SEDAGHTFAR,SHAMRAM SEDAGHATFAR"
+  },
+  {
+   "litigationid": 84236,
+   "bbl": "2028680123",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2009-02-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,SHAHRAM SEDAGHTFAR"
+  },
+  {
+   "litigationid": 95036,
+   "bbl": "2028680123",
+   "casetype": "Comprehensive",
+   "caseopendate": "2009-04-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,SHAHRAM SEDAGHTFAR"
+  },
+  {
+   "litigationid": 132822,
+   "bbl": "2028680123",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-08-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 162928,
+   "bbl": "2028680123",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2013-06-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE,  LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 175304,
+   "bbl": "2028680123",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-02-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 178723,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,EVAN ROBERTS"
+  },
+  {
+   "litigationid": 228857,
+   "bbl": "2028680123",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-02-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 251005,
+   "bbl": "2028680123",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 265278,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-08-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC"
+  },
+  {
+   "litigationid": 303854,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC"
+  },
+  {
+   "litigationid": 314503,
+   "bbl": "2028680123",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2018-06-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,SANTON RUDEN NAJARRO"
+  },
+  {
+   "litigationid": 315375,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC ,EVAN ROBERTS"
+  },
+  {
+   "litigationid": 315537,
+   "bbl": "2028680123",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-05-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO,SANTON RUDEN NAJARRO"
+  },
+  {
+   "litigationid": 336619,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-06-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT EVANS"
+  },
+  {
+   "litigationid": 416048,
+   "bbl": "2028680123",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 452286,
+   "bbl": "2028680123",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-05-31",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ALEXANDER NELLISSEN,ISSAKA MAIGUZO A/K/A ISSAKA MALG,MARI-KHO INC. D/B/A EVAN ROBERTS,ROBERT RODFAR KHOMARI,SANTOS NAJARO A/K/A SANTOS NAJAR,SIMA ARIELA ABDAVIES,TRIPLE 555 LLC D/B/A EVAN ROBERTS"
+  },
+  {
+   "litigationid": 465467,
+   "bbl": "2028680123",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-10-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC"
+  },
+  {
+   "litigationid": 494779,
+   "bbl": "2028680123",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-12-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,BRIAN DULITZ,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 68033,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,ROBERT KOMARI,SHAHRAM SEDAGHATFAR"
+  },
+  {
+   "litigationid": 84025,
+   "bbl": "2028680125",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2008-12-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,SHAHRAM SEDAGHATFAR"
+  },
+  {
+   "litigationid": 102646,
+   "bbl": "2028680125",
+   "casetype": "Comprehensive",
+   "caseopendate": "2009-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,ROBERT KHOMARI,SHAHRAM SEDAGHATFAR"
+  },
+  {
+   "litigationid": 150274,
+   "bbl": "2028680125",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2011-03-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 192865,
+   "bbl": "2028680125",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2013-08-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 205710,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-03-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY AVE LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 226589,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-12-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 232610,
+   "bbl": "2028680125",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-02-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ROBERT EVAN"
+  },
+  {
+   "litigationid": 235818,
+   "bbl": "2028680125",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2014-05-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 259088,
+   "bbl": "2028680125",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2016-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 266653,
+   "bbl": "2028680125",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-09-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,C/O  EVAN ROBERT"
+  },
+  {
+   "litigationid": 270449,
+   "bbl": "2028680125",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2015-12-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 278968,
+   "bbl": "2028680125",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-03-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 280834,
+   "bbl": "2028680125",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2016-04-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 410732,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 421070,
+   "bbl": "2028680125",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2023-04-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ISSAKA MAIGUZO,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 427383,
+   "bbl": "2028680125",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-06-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 435649,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-12-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ALEXANDER NELLISSEN,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 452285,
+   "bbl": "2028680125",
+   "casetype": "Comprehensive",
+   "caseopendate": "2024-05-31",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ALEXANDER NELLISSEN,ISSAKA MAIGUZO A/K/A ISSAKA MALG,MARI-KHO INC. D/B/A EVAN ROBERTS,ROBERT RODFAR KHOMARI,SANTOS NAJARO A/K/A SANTOS NAJAR,SIMA ARIELA ABDAVIES,TRIPLE 555 LLC D/B/A EVAN ROBERTS"
+  },
+  {
+   "litigationid": 455771,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-10-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,ALEXANDER NELLISSEN,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 465866,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,BRIAN DULITZ,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 497553,
+   "bbl": "2028680125",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1970 UNIVERSITY LLC,BRIAN DULITZ,SANTOS NAJARO"
+  },
+  {
+   "litigationid": 36144,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-07-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CONCOURSE REALTY CORPORATION"
+  },
+  {
+   "litigationid": 73549,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-04-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 79629,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-08-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS"
+  },
+  {
+   "litigationid": 80258,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS,UNIVERSAL HEIGHT 18 LLC"
+  },
+  {
+   "litigationid": 81725,
+   "bbl": "2028790045",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2008-10-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 84778,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-11-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 87583,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 89878,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-01-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 90594,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-01-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O KHOMARI 18 LLC,UNIVERSA HEIGHTS"
+  },
+  {
+   "litigationid": 95361,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-03-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KOHMI,UNIVERSAL HEIGHTS LLC"
+  },
+  {
+   "litigationid": 96945,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-03-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O ROBERT KOMARI,UNIVERSAL HEIGHTS 18 LCC"
+  },
+  {
+   "litigationid": 99461,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-05-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERTS T,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 100446,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-05-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 103318,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-08-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 104168,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-09-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERTS,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 112810,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-02-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 131650,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-06-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 141642,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-10-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN  ROBERTS"
+  },
+  {
+   "litigationid": 145695,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-12-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS"
+  },
+  {
+   "litigationid": 150195,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-02-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 160479,
+   "bbl": "2028790045",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2011-07-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 161261,
+   "bbl": "2028790045",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2013-07-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 161660,
+   "bbl": "2028790045",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2012-06-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LORENZO  FERNANDEZ,ROBERT KHOMARI,RONA SWAIN,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 162725,
+   "bbl": "2028790045",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2011-08-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 175976,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-02-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 187158,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2012-08-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O F EVAN ROBERTS,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 188942,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2012-10-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 204227,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-04-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 224680,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-11-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 248063,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-12-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 267956,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-10-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 268674,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-10-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 286164,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-08-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,UNIVERSAL HEIGHTS 18, LLC"
+  },
+  {
+   "litigationid": 294773,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-11-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 301872,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 308844,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-04-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI  ET AL,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 323287,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18, LLC"
+  },
+  {
+   "litigationid": 351141,
+   "bbl": "2028790045",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-04-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PABLO GARCIA,UNIVERSAL HEIGHTS 18, LLC"
+  },
+  {
+   "litigationid": 367286,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-02-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 376964,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-11-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18, LLC"
+  },
+  {
+   "litigationid": 409523,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-09-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERTS,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 418024,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PABLO GARCIA,SIMA ABDAVIES,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 430024,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-08-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 437589,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-11-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 437888,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-02-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 455292,
+   "bbl": "2028790045",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-05-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 465353,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-11-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 492121,
+   "bbl": "2028790045",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-10-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,PABLO GARCIA,UNIVERSAL HEIGHTS 18 LLC"
+  },
+  {
+   "litigationid": 79731,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-09-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 87497,
+   "bbl": "2031460001",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2009-02-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 94704,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-02-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 220323,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-08-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERTS COMPANY,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 254174,
+   "bbl": "2031460001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2015-04-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMAM,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 280107,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-03-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O  EVAN ROBERTS    ET AL,VALENTINE HEIGHTS"
+  },
+  {
+   "litigationid": 310868,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-05-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS  ET AL,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 329534,
+   "bbl": "2031460001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,VALENTINE HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 345547,
+   "bbl": "2031460001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-01-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 359705,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-08-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS L"
+  },
+  {
+   "litigationid": 360966,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-09-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 368520,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-01-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 413836,
+   "bbl": "2031460001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-03-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIS NUNEZ,SIMA ABDAVIES,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 443300,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 470467,
+   "bbl": "2031460001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "LUIS NUNEZ,RAMIN RODFAR,VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 493730,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-10-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 509991,
+   "bbl": "2031460001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-03-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "VALENTINE HEIGHTS LLC"
+  },
+  {
+   "litigationid": 163128,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-07-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AMSTERDAM APARTMENTS LLC"
+  },
+  {
+   "litigationid": 231563,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-03-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 258829,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 264315,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-08-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 271164,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-11-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 277987,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-04-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 314502,
+   "bbl": "2031480025",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-10-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 321739,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-11-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 322710,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-11-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 336300,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-06-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 336658,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-08-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 338831,
+   "bbl": "2031480025",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2019-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 342104,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-11-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 344961,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-11-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 347003,
+   "bbl": "2031480025",
+   "casetype": "Comprehensive",
+   "caseopendate": "2019-01-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 351140,
+   "bbl": "2031480025",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-04-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 351285,
+   "bbl": "2031480025",
+   "casetype": "Heat Supplemental Cases",
+   "caseopendate": null,
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 353238,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RUSSELL PERMUTTER  ET AL,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 364385,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GUILLERMO TELLO,ISSAKA MAIGUZZO,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 403790,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-05-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 412680,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-02-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "SIMA ABDAVIES,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 436044,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-01-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BRYAN PAYANO,RAMIN RODFAR,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 461439,
+   "bbl": "2031480025",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-08-26",
+   "casestatus": "PENDING",
+   "findingofharassment": "No Harassment",
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 467318,
+   "bbl": "2031480025",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "OSCAR CASTRO,RAMIN RODFAR,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 269320,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-10-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O   EVAN ROBERTS,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 278457,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-03-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O  EVAN ROBERTS,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 286096,
+   "bbl": "2031480027",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-04-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 311123,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-05-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BARRY LEVY,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 326836,
+   "bbl": "2031480027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,ROBERT KHOMARI,TIEBOUT HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 345416,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-12-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 347002,
+   "bbl": "2031480027",
+   "casetype": "Comprehensive",
+   "caseopendate": "2019-01-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 353237,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RUSSELL PERMUTTER  ET AL,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 355597,
+   "bbl": "2031480027",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2019-06-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RUSSELL PERLMUTTER,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 380550,
+   "bbl": "2031480027",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2021-07-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GUILLERMO TELLO,RONA SWAIN,TIEBOUT HEIGHTS, LLC"
+  },
+  {
+   "litigationid": 415932,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-01-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 435246,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-10-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 449922,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 461440,
+   "bbl": "2031480027",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-08-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 471504,
+   "bbl": "2031480027",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-02-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RAMIN RODFAR,RAPHAEL KIKO,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 516451,
+   "bbl": "2031480027",
+   "casetype": "Comprehensive",
+   "caseopendate": "2026-10-15",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "RAMIN RODFAR,RAPHAEL KIKO,TIEBOUT HEIGHTS LLC"
+  },
+  {
+   "litigationid": 245134,
+   "bbl": "2031640001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-09-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,EVAN ROBERTS"
+  },
+  {
+   "litigationid": 282754,
+   "bbl": "2031640001",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-08-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 285821,
+   "bbl": "2031640001",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-08-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 294259,
+   "bbl": "2031640001",
+   "casetype": "Comprehensive",
+   "caseopendate": "2016-10-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 307438,
+   "bbl": "2031640001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2017-05-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 319851,
+   "bbl": "2031640001",
+   "casetype": "Comp Supplemental Cases",
+   "caseopendate": "2017-12-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 323277,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26, LLC,CRESTON HILLS PLACE 26, LLC,ISSAKA MAIGUZO,SIMION TREJO"
+  },
+  {
+   "litigationid": 342376,
+   "bbl": "2031640001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC"
+  },
+  {
+   "litigationid": 365495,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-12-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26, LLC,ISSAKA MAIGUZO,SIMIONE TREJO"
+  },
+  {
+   "litigationid": 377291,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2021-02-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS PLACE 26 LLC,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 391145,
+   "bbl": "2031640001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-08-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,EVAN  ROBERTS"
+  },
+  {
+   "litigationid": 413317,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-01-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 414072,
+   "bbl": "2031640001",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2023-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 432298,
+   "bbl": "2031640001",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2023-12-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 468464,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-02-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,VICTOR PAYANO"
+  },
+  {
+   "litigationid": 487366,
+   "bbl": "2031640001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-11-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CRESTON HILLS 26 LLC,RICARDO OVALLE"
+  },
+  {
+   "litigationid": 18211,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-09-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2 E 181 ST ASSOC LLC"
+  },
+  {
+   "litigationid": 44432,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-12-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AP AMSTERDAM 181,TOWNHOUSE MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 47804,
+   "bbl": "2031790031",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-03-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GREGORY MAIDMAN"
+  },
+  {
+   "litigationid": 103319,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-08-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AMSTERDAM APARTMENTS LLC,ELEIZER COHEN"
+  },
+  {
+   "litigationid": 106242,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-10-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A P AMSTERDAM 2 181 STREET L LC"
+  },
+  {
+   "litigationid": 237620,
+   "bbl": "2031790031",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2015-07-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,JEROME HEIGHTS LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 314281,
+   "bbl": "2031790031",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2017-08-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 344938,
+   "bbl": "2031790031",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2019-02-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC,RUSSELL PERLMUTTER"
+  },
+  {
+   "litigationid": 350928,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 350929,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 351761,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 351762,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 366123,
+   "bbl": "2031790031",
+   "casetype": "Comprehensive",
+   "caseopendate": "2019-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS, LLC,MANUEL MONTILLA,RAMIN GASSAB"
+  },
+  {
+   "litigationid": 427378,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-07-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 466219,
+   "bbl": "2031790031",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2024-12-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,JEROME HEIGHTS LLC,RAFAEL GONZALEZ"
+  },
+  {
+   "litigationid": 494351,
+   "bbl": "2031790031",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-11-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BENNI RODRIGUEZ,ISSAKA MAIGUZO,JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 497091,
+   "bbl": "2031790031",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-11-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JEROME HEIGHTS LLC"
+  },
+  {
+   "litigationid": 158929,
+   "bbl": "2032030042",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2011-06-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 207405,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-02-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS"
+  },
+  {
+   "litigationid": 231960,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVISON MGT LLC,ISSAKA MAIGUZO MAIGUZO,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 244157,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-08-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MANAGEMENT LLC,C/O  EVAN ROBERTS"
+  },
+  {
+   "litigationid": 300675,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2017-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT, LLC,ILIAS BALLENELA,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 325610,
+   "bbl": "2032030042",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-10-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT., LLC,ISSAKA MAIGUZO,RUSSELL PERLMUTTER"
+  },
+  {
+   "litigationid": 382884,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-02-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A&R DAVIDSON MGT LLC,RONA SWAIN  ET AL"
+  },
+  {
+   "litigationid": 384939,
+   "bbl": "2032030042",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2021-04-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT, LLC,GUILLERMO MALENA"
+  },
+  {
+   "litigationid": 392588,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-03-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,GUILLERMO MALENA,RONA SWAIN"
+  },
+  {
+   "litigationid": 400225,
+   "bbl": "2032030042",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2022-04-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,GUILLERMO MALENA,RONA SWAIN"
+  },
+  {
+   "litigationid": 407544,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-08-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ABR DAVIDSON MGT"
+  },
+  {
+   "litigationid": 408834,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-09-07",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "GUILLERMO MALENA,RONA SWAIN"
+  },
+  {
+   "litigationid": 411008,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-10-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A&R DAVIDSON MGMT LLC"
+  },
+  {
+   "litigationid": 418798,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-04-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,GUILLERMO MALENA,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 463568,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-09-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A&R DAVIDSON MGT"
+  },
+  {
+   "litigationid": 467499,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-01-02",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,BRIAN DULITZ,EDWARD BATISTA"
+  },
+  {
+   "litigationid": 493987,
+   "bbl": "2032030042",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-11-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC,EDWARD BATISTA,MOSHE STEIN"
+  },
+  {
+   "litigationid": 513077,
+   "bbl": "2032030042",
+   "casetype": "Tenant Action",
+   "caseopendate": "2026-05-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "A & R DAVIDSON MGT LLC"
+  },
+  {
+   "litigationid": 20097,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-10-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CITY REALTY INC"
+  },
+  {
+   "litigationid": 49711,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 50328,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2007-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 51554,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-06-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,MICHAEL SANDAJI,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 55981,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-06-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,MICHAEL SANDAJI,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 60388,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-02-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,MICHAEL SANDAJI,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 71679,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2008-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 75829,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-05-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 77957,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-07-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS CO"
+  },
+  {
+   "litigationid": 85208,
+   "bbl": "2032100059",
+   "casetype": "Comprehensive",
+   "caseopendate": "2008-12-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 87490,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2009-02-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,MICHAEL SANDAJI,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 127664,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2010-04-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 133382,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-08-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 135783,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-10-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 140651,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-02-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 158981,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2012-04-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,ISSAKA MAIGUIZO,LORENZO FERNANDEZ,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 188028,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-09-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "EVAN ROBERTS,HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 192557,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2014-02-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HORRISON HILL 55, LLC,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 207152,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-04-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,ISSAKA MAIGUIZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 212613,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-05-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERT'S COMPANY,HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 225943,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-11-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILL 55 LLC"
+  },
+  {
+   "litigationid": 226425,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HORRISON HILL 55 LLC,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 238400,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-05-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILL 55 LLC,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 241555,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-07-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HORRISON HILL 55 LLC,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 242126,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-07-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS LLC"
+  },
+  {
+   "litigationid": 247679,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-11-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HORRISON HILL 55,  LLC,ROBERT KHOMAN"
+  },
+  {
+   "litigationid": 271030,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2015-11-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 280067,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-02-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55, LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 320183,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-09-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 348699,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55, LLC,ISSAKA MAIGUZO,RUSSELL PERLMUTTER"
+  },
+  {
+   "litigationid": 351566,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2019-08-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55, LLC,ISSAKA MAIGUZO,RUSSELL PERLMUTTER"
+  },
+  {
+   "litigationid": 372918,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-03-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HECTOR TORIBIO"
+  },
+  {
+   "litigationid": 373055,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-04-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HECTOR TORIBIO,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 375016,
+   "bbl": "2032100059",
+   "casetype": "Comprehensive",
+   "caseopendate": "2020-08-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HARRISON HILLS 55 LLC,HECTOR TORIBIO,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 396764,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 401218,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2022-05-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,RONA SWAIN"
+  },
+  {
+   "litigationid": 403877,
+   "bbl": "2032100059",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2022-05-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,RONA SWAIN"
+  },
+  {
+   "litigationid": 412685,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-11-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JAMES REED"
+  },
+  {
+   "litigationid": 412761,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-02-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 414601,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-12-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JAMES REED"
+  },
+  {
+   "litigationid": 430099,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-08-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 470266,
+   "bbl": "2032100059",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2025-05-09",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 473153,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-01-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS"
+  },
+  {
+   "litigationid": 473544,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-03-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 477377,
+   "bbl": "2032100059",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-02-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "HARRISON HILLS 55 LLC"
+  },
+  {
+   "litigationid": 506056,
+   "bbl": "2032100059",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-04-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HARRISON HILLS 55 LLC,HECTOR TORIBIO,JEFF MUSTAFAJ"
+  },
+  {
+   "litigationid": 3658,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2004-12-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PALAZZOLA HOLDING CORP"
+  },
+  {
+   "litigationid": 10679,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-03-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "Leonard Froio"
+  },
+  {
+   "litigationid": 26055,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-01-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PALOZZOLO HOLDING CORP"
+  },
+  {
+   "litigationid": 40569,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-10-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "208 ASSOCIATES INC"
+  },
+  {
+   "litigationid": 42325,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-11-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "208 ASSOCIATES,TOMAS MONTALVO"
+  },
+  {
+   "litigationid": 86341,
+   "bbl": "2032340063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-12-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "208 ASSOCIATES INC,SIMON PABON,TOMAS MONTALVO"
+  },
+  {
+   "litigationid": 210281,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-04-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "208 FORDHAM ASSOCIATES LLC,MARK NEWMAN"
+  },
+  {
+   "litigationid": 258652,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-04-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERTS COMPANY,FORDHAM 26 LLC"
+  },
+  {
+   "litigationid": 272446,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-12-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O EVAN ROBERTS COMPANY,FORDHAM 26 LLC"
+  },
+  {
+   "litigationid": 288370,
+   "bbl": "2032340063",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-02-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26, LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 304382,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-02-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,ROBERT EVANS"
+  },
+  {
+   "litigationid": 304569,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-02-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC   ET AL,KHOMARI ROBERT"
+  },
+  {
+   "litigationid": 341560,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-09-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC"
+  },
+  {
+   "litigationid": 352988,
+   "bbl": "2032340063",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,ISSAKA MANGUZO"
+  },
+  {
+   "litigationid": 355892,
+   "bbl": "2032340063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-05-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC"
+  },
+  {
+   "litigationid": 358814,
+   "bbl": "2032340063",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-08-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26, LLC,RUSSELL PERLMUTTER"
+  },
+  {
+   "litigationid": 363569,
+   "bbl": "2032340063",
+   "casetype": "Comprehensive",
+   "caseopendate": "2019-11-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,ISSAKA MAIGUZO,RICKEY WILLIAMS"
+  },
+  {
+   "litigationid": 366229,
+   "bbl": "2032340063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2020-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,ISSAKA MAIGUZO,RICKEY WILLIAMS"
+  },
+  {
+   "litigationid": 370845,
+   "bbl": "2032340063",
+   "casetype": "Comp Supplemental Cases",
+   "caseopendate": "2020-03-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,ISSAKA MAIGUZO,RICKEY WILLIAMS"
+  },
+  {
+   "litigationid": 409892,
+   "bbl": "2032340063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-10-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "FORDHAM 26 LLC,RICKEY WILLIAMS,SIMA ABDAVIES"
+  },
+  {
+   "litigationid": 91909,
+   "bbl": "2038180026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-03-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "2250 HAVILAND CORPORATION,DAMARIS FLEISHACKER,GAETANA STAMOS"
+  },
+  {
+   "litigationid": 176418,
+   "bbl": "2038180026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-03-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMARIS FLEISHACKER,HAVILAND ESTATES, LLC"
+  },
+  {
+   "litigationid": 179667,
+   "bbl": "2038180026",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2012-04-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DAMARIS FLEISHACKER,GAETANA STAMOS,HAVILAND ESTATES, LLC"
+  },
+  {
+   "litigationid": 230871,
+   "bbl": "2038180026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-03-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "COURTLANDT HILLS LLC,ISSAKA MAIGUZO,ROBERT KHOMARI"
+  },
+  {
+   "litigationid": 262218,
+   "bbl": "2038180026",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2017-08-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18 LLC,ILIAS BALLENILLA,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 309562,
+   "bbl": "2038180026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-05-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18 LLC,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 330826,
+   "bbl": "2038180026",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-04-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18 LLC,ILIAS BALLENILLA,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 334611,
+   "bbl": "2038180026",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-09-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18, LLC,ILIAS BALLENILLA,ISSAKA MAIGUZO"
+  },
+  {
+   "litigationid": 367451,
+   "bbl": "2038180026",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2020-02-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18 LLC,SOKOL BUJAJ"
+  },
+  {
+   "litigationid": 386407,
+   "bbl": "2038180026",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-04-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "HAVILAND 18 LLC,ILLIAS BALLENILA  ET AL"
+  },
+  {
+   "litigationid": 24647,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-12-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "REALTY GROUP"
+  },
+  {
+   "litigationid": 51731,
+   "bbl": "2045700037",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2008-02-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "AP AMSTERDAM 3035 WALLACE LLC,GREGORY MAIDMAN,WILLIE MIRANDA"
+  },
+  {
+   "litigationid": 54738,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-05-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "TOWN HOUSE MANAGEMENT COMPANY"
+  },
+  {
+   "litigationid": 57107,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-07-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "3035 WALLACE LLC,AP AMSTERDAM"
+  },
+  {
+   "litigationid": 266207,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-09-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "WALLACE 18 LLC"
+  },
+  {
+   "litigationid": 322835,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-11-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O  EVAN  ROBERTS,WALLACE 18 LLC"
+  },
+  {
+   "litigationid": 333329,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-04-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ROBERT KHOMARI,WALLACE 18 LLC  ET AL"
+  },
+  {
+   "litigationid": 344931,
+   "bbl": "2045700037",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2018-12-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,RUSSELL PERLMUTTER,WALLACE 18 LLC"
+  },
+  {
+   "litigationid": 346893,
+   "bbl": "2045700037",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2019-01-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RUSSELL PERLMUTTER,WALLACE 18 LLC"
+  },
+  {
+   "litigationid": 465275,
+   "bbl": "2045700037",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2024-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ISSAKA MAIGUZO,WALLACE 18 LLC"
+  },
+  {
+   "litigationid": 474892,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-01-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "E ROBERTS"
+  },
+  {
+   "litigationid": 492575,
+   "bbl": "2045700037",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-09-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": "After Inquest",
+   "respondent": "WALLACE 18 LLC"
+  }
  ]
 }

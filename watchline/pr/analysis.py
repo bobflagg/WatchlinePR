@@ -17,6 +17,7 @@ from watchline.pr.collectors.compute_shares import Shares, compute_shares
 from watchline.pr.collectors.deed_groups import DeedGroups, collect_deed_groups
 from watchline.pr.collectors.deeds import DeedFindings, collect_deeds
 from watchline.pr.collectors.dos import collect_dos
+from watchline.pr.collectors.hpd_litigation import collect_litigation
 from watchline.pr.collectors.footprints import collect_footprints, collect_manager_footprints
 from watchline.pr.collectors.hpd_roles import HpdFindings, collect_hpd_roles
 from watchline.pr.collectors.load_portfolio import Portfolio, load_portfolio
@@ -117,7 +118,7 @@ class ClusterError(ValueError):
 
 
 def analyze(portfolio_id: str, ad: str | int, runners: Runners, decisions: Decisions = Decisions(),
-            cluster: tuple[str, ...] | None = None, leads: tuple[dict, ...] = ()) -> Analysis:
+            cluster: tuple[str, ...] | None = None, leads: tuple[dict, ...] = (), today: str | None = None) -> Analysis:
     ledger = Ledger()
     portfolio = load_portfolio(runners.cypher, portfolio_id)
     scope = scope_ad(runners.sql, portfolio, ad, ledger)
@@ -143,12 +144,13 @@ def analyze(portfolio_id: str, ad: str | int, runners: Runners, decisions: Decis
             raise ClusterError(f"core buildings must be 2 or more district lots of portfolio {portfolio_id}; not found in the district: {bad or core}")
         footprints = collect_footprints(runners.sql, hpd, ledger)
         manager_footprints = collect_manager_footprints(runners.sql, hpd, core, ledger)
+        litigation = collect_litigation(runners.sql, core, ledger, today)
         levels = assess_cluster(core, portfolio, shares, deeds, hpd, hubs, acris, prov, groups, resolved, footprints, ledger,
-                                manager_footprints)
+                                manager_footprints, litigation)
         collect_dos(runners.cypher, core, deeds, hpd, resolved, ledger)
         ledger.add(kind="check", role="context", tier="none", source="Not checked in this review", query_id="derived",
-                   claim=("Court records (receivership orders and dockets) were not checked, so a court-appointed receiver "
-                          "cannot be ruled in or out"),
+                   claim=("HPD housing litigation was checked. Supreme Court dockets and receivership orders were not, so a "
+                          "court-appointed receiver cannot be ruled in or out"),
                    outcome="not_checked")
         for lead in leads:   # claims from sources that are not a court order or an HPD record: leads, never evidence
             who = resolved.canonical.get(normalize_name(lead["entity"]), normalize_name(lead["entity"]))

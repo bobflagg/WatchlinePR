@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from watchline.pr.collectors.compute_shares import OUTSIDE_PAUSE_SHARE, Shares
 from watchline.pr.collectors.resolve_entities import ResolvedEntities
 from watchline.pr.ledger import Ledger, LedgerItem
-from watchline.pr.levels import LevelResult, level_of
+from watchline.pr.levels import LevelResult, level_of, relied_on
 from watchline.pr.rubric import CANT_TELL, NETWORK, NETWORK_SHARE, SEVERAL, Verdict
 
 MARGIN_POINTS = 10
@@ -94,9 +94,10 @@ def single_points(levels: LevelResult) -> list[str]:
     if levels.level >= 5:
         return []
     out: dict[str, str] = {}
-    for key in {l.key for l in levels.links if l.level <= levels.level}:
-        if level_of(levels.core, [l for l in levels.links if l.key != key]) > levels.level:
-            out[key] = next(l.text for l in levels.links if l.key == key)
+    basis = relied_on(levels.core, levels.links)
+    for key in {l.key for l in basis if l.level <= levels.level}:
+        if level_of(levels.core, [l for l in basis if l.key != key]) > levels.level:
+            out[key] = next(l.text for l in basis if l.key == key)
     return [out[k] for k in sorted(out)]
 
 

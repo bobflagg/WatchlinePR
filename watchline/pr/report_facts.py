@@ -202,8 +202,8 @@ def data_dates(ledger: Ledger) -> dict[str, tuple[str, str]]:
     """Earliest and latest record date per kind of source."""
     by: dict[str, list[str]] = {}
     for i in ledger.items:
-        if i.source_date and i.kind in ("deed", "hpd_role", "acris_link"):
-            by.setdefault({"deed": "Deeds (ACRIS)", "hpd_role": "HPD registrations", "acris_link": "Loans and agreements (ACRIS)"}[i.kind], []).append(i.source_date)
+        if i.source_date and i.kind in ("deed", "hpd_role", "acris_link", "litigation"):
+            by.setdefault({"deed": "Deeds (ACRIS)", "hpd_role": "HPD registrations", "acris_link": "Loans and agreements (ACRIS)", "litigation": "HPD litigation"}[i.kind], []).append(i.source_date)
     return {k: (min(v), max(v)) for k, v in sorted(by.items())}
 
 
@@ -225,7 +225,15 @@ def _group_owner(g) -> str:
 def link_map_svg(a: Analysis) -> str:
     """People (head officers or individual owners), owner entities and agents in the district, joined where they share a lot."""
     sh = a.shares
-    people, entities, agents = sh.principals[:MAP_PEOPLE], sh.entities[:MAP_ENTITIES], sh.agents[:MAP_AGENTS]
+    core = set(a.levels.core) if a.levels else set()
+
+    def touches(share) -> bool:
+        return bool(core & set(share.lots))
+
+    def first(shares, limit):   # boxes that touch the cluster come first, so the cap never hides them
+        return tuple(sorted(shares, key=lambda s: not touches(s))[:limit]) if core else tuple(shares[:limit])
+
+    people, entities, agents = first(sh.principals, MAP_PEOPLE), first(sh.entities, MAP_ENTITIES), first(sh.agents, MAP_AGENTS)
     colors = {"hdfc": "#0f766e", "nonprofit": "#1d4ed8", "public": "#52525b", "llc": "#b45309", "hdfc_plus_llc": "#9d174d",
               "company": "#7c3aed", "individual": "#7c3aed", "unknown": "#52525b"}
     # Color owner boxes by deed group when the deeds split the district lots into two or more groups.
@@ -272,15 +280,21 @@ def link_map_svg(a: Analysis) -> str:
         parts.append(f'<text x="{cols[key]}" y="26" font-size="13" font-weight="700" fill="#111">{html.escape(head)}</text>')
     def box(col: str, yy: int, share, color: str, tag: str, fill: str = "#fff") -> None:
         label = share.name if len(share.name) <= 30 else share.name[:29] + "…"
-        parts.append(f'<g><title>{html.escape(share.name)}: {share.count} of {sh.n} buildings</title>'
-                     f'<rect x="{cols[col]}" y="{yy}" width="{box_w}" height="{box_h}" rx="5" fill="{fill}" stroke="{color}" stroke-width="2"/>'
+        hit = len(core & set(share.lots))
+        extra = f" ({hit} in cluster)" if core and hit else ""
+        line2 = f"{tag}: {share.count} of {sh.n}{extra}".replace("deed group", "group")
+        fit = box_w - 16
+        squeeze = f' textLength="{fit}" lengthAdjust="spacingAndGlyphs"' if len(line2) * 10.5 * 0.55 > fit else ""   # keep the line inside the box
+        heavy = (4, 1) if hit else (2, 0.45) if core else (2, 1)
+        parts.append(f'<g opacity="{heavy[1] if heavy[1] < 1 else 1}"><title>{html.escape(share.name)}: {share.count} of {sh.n} buildings{extra}</title>'
+                     f'<rect x="{cols[col]}" y="{yy}" width="{box_w}" height="{box_h}" rx="5" fill="{fill}" stroke="{color}" stroke-width="{heavy[0]}"/>'
                      f'<text x="{cols[col] + 8}" y="{yy + 15}" font-size="11.5" fill="#111">{html.escape(label)}</text>'
-                     f'<text x="{cols[col] + 8}" y="{yy + 29}" font-size="10.5" fill="#444">{html.escape(tag)}: {share.count} of {sh.n}</text></g>')
+                     f'<text x="{cols[col] + 8}" y="{yy + 29}" font-size="10.5" fill="#444"{squeeze}>{html.escape(line2)}</text></g>')
 
-    def curve(x1: int, y1: int, x2: int, y2: int, color: str) -> str:
+    def curve(x1: int, y1: int, x2: int, y2: int, color: str, strong: bool = True) -> str:
         mid = (x1 + x2) // 2
-        return (f'<path d="M{x1},{y1} C{mid},{y1} {mid},{y2} {x2},{y2}" fill="none" stroke="{color}" stroke-width="1.6" '
-                f'stroke-opacity="0.75"/>')
+        return (f'<path d="M{x1},{y1} C{mid},{y1} {mid},{y2} {x2},{y2}" fill="none" stroke="{color}" stroke-width="{1.6 if strong else 1}" '
+                f'stroke-opacity="{0.75 if strong else 0.25}"/>')
 
     for s in people:
         box("people", pos_p[s.name], s, "#52525b", "buildings")
@@ -296,10 +310,10 @@ def link_map_svg(a: Analysis) -> str:
         parts.append("<g class='ent'>")
         for p in people:
             if set(p.lots) & set(s.lots):
-                parts.append(curve(cols["people"] + box_w, pos_p[p.name] + box_h // 2, cols["entities"], cy, stroke))
+                parts.append(curve(cols["people"] + box_w, pos_p[p.name] + box_h // 2, cols["entities"], cy, stroke, not core or (touches(p) and touches(s))))
         for g in agents:
             if set(s.lots) & set(g.lots):
-                parts.append(curve(cols["entities"] + box_w, cy, cols["agents"], pos_a[g.name] + box_h // 2, stroke))
+                parts.append(curve(cols["entities"] + box_w, cy, cols["agents"], pos_a[g.name] + box_h // 2, stroke, not core or (touches(g) and touches(s))))
         box("entities", pos_e[s.name], s, stroke, tag, bfill)
         parts.append("</g>")
     for s in agents:

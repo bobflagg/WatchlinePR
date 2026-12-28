@@ -1253,5 +1253,268 @@
    "processAddress": "2751 GRAND CONCOURSE",
    "processAddressEntities": 83
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 67817,
+   "bbl": "2028690034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD MT HOPE HDFC,DALMA DELA ROSA,ERIC VAZQUEZ,JOSEPH MURIANA"
+  },
+  {
+   "litigationid": 89175,
+   "bbl": "2028690034",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-01-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 172024,
+   "bbl": "2028690034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-02-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOSEPH MURIANA,RECLAIM ROULD II HDFC"
+  },
+  {
+   "litigationid": 364478,
+   "bbl": "2028690034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-12-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 378391,
+   "bbl": "2028690034",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2021-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOHN GARCIA,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 463234,
+   "bbl": "2028690034",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-09-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORP,ERIC VASQUEZ"
+  },
+  {
+   "litigationid": 490519,
+   "bbl": "2028690034",
+   "casetype": "Tenant Action",
+   "caseopendate": "2025-08-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 86117,
+   "bbl": "2028690040",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-12-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD MT HOPE HDFC"
+  },
+  {
+   "litigationid": 103809,
+   "bbl": "2028690040",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-08-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 109642,
+   "bbl": "2028690040",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2010-01-25",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD MT HOPE HDFC,ERIC VAZQUEZ,GREGORY JOSE,JOSEPH MURIANA"
+  },
+  {
+   "litigationid": 227682,
+   "bbl": "2028690040",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-01-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,RECLAIM ROUND II HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 251825,
+   "bbl": "2028690040",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-02-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH P. MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 301912,
+   "bbl": "2028690040",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,RECLAIM ROUND I HDFC"
+  },
+  {
+   "litigationid": 67920,
+   "bbl": "2028700016",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-01-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD MT HOPE HDFC,DALMA DE LA ROSA,ERIC VAZQUEZ,JOSEPH MURIANA"
+  },
+  {
+   "litigationid": 233993,
+   "bbl": "2028700016",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 438870,
+   "bbl": "2028700016",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-11-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGLAS MANAGER CORP"
+  },
+  {
+   "litigationid": 453207,
+   "bbl": "2028700016",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2024-04-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "DOUGERT MANAGEM ,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 32162,
+   "bbl": "2031000001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-04-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "793-797 GARDEN STREET HDFC"
+  },
+  {
+   "litigationid": 275387,
+   "bbl": "2031000001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-01-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PWB MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 336633,
+   "bbl": "2031000001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-06-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "793-797 GARDEN ST HDFC,C/O PWB MANAGEMENT"
+  },
+  {
+   "litigationid": 477918,
+   "bbl": "2031000001",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2025-02-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": "No Harassment",
+   "respondent": "PETER BOURBEAU ET AL"
+  },
+  {
+   "litigationid": 144120,
+   "bbl": "2031690051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-12-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD MT HOPE HDFC,ERIC VAZQUEZ,JOSEPH MURIANA"
+  },
+  {
+   "litigationid": 161806,
+   "bbl": "2031690051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-07-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KNICKERBOCKER MANAGEMENT"
+  },
+  {
+   "litigationid": 162758,
+   "bbl": "2031690051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-07-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NELDO ANDELES"
+  },
+  {
+   "litigationid": 165770,
+   "bbl": "2031690051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-09-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "NEIDO ANDELES"
+  },
+  {
+   "litigationid": 250797,
+   "bbl": "2031690051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2015-01-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 329099,
+   "bbl": "2031690051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOHN GARCIA,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 359318,
+   "bbl": "2031690051",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-08-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM ROUND II HDFC"
+  },
+  {
+   "litigationid": 412287,
+   "bbl": "2031690051",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2023-01-31",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOHN GARCIA,JOSEPH MURIANA,RECLAIM ROUND II HDFC"
+  }
  ]
 }

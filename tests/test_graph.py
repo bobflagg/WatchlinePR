@@ -175,7 +175,7 @@ def test_a_cluster_run_reports_a_level_with_party_dates_and_checks(tmp_path):
     v = state["verdict"]
     assert v["level"] == 2 and v["label"].startswith("Level 2") and v["party"]
     html = (out / "report.html").read_text()
-    assert "Level 2 of 4" in html and "Who the buildings share" in html and "Court records" in html and "not checked" in html
+    assert "Level 2 of 4" in html and "Who the buildings share" in html and "receivership orders" in html and "not checked" in html
     assert "unrelated" not in html.replace("does not show the buildings are unrelated", "")
     assert state["dropped"] == [] or all("level" not in p for d in state["dropped"] for p in d["problems"])
 
@@ -190,12 +190,14 @@ def test_a_cluster_report_is_about_the_core_buildings_only(tmp_path):
     assert not any("lots." in s["text"] and "citywide" not in s["text"] for s in reasons)   # no portfolio-wide agent-office counts
 
 
-def test_the_cluster_link_map_counts_only_core_buildings(tmp_path):
+def test_the_cluster_link_map_shows_all_district_lots_and_marks_the_cluster(tmp_path):
     from tests.test_levels import CORES
     _, out = drive_cluster("case9_10594-1", CORES["case9_10594-1"], [], tmp_path)
     html = (out / "report.html").read_text()
     svg = html[html.index("<svg"):html.index("</svg>")]
-    assert " of 3</text>" in svg and " of 9</text>" not in svg
+    assert " of 9" in svg and "in cluster)" in svg and 'stroke-width="4"' in svg
+    assert "the level applies to those buildings only" in html
+
 
 
 def test_the_model_sees_only_the_evidence_a_cluster_level_rests_on(tmp_path):

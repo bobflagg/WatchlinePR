@@ -180,7 +180,7 @@ def test_link_map_shades_owner_boxes_by_deed_group():
     a = analysis("case1_40068-1")
     assert len(a.deed_groups.groups) >= 2
     svg = link_map_svg(a)
-    assert "deed group 1" in svg and "Deed group 1:" in svg
+    assert ", group 1" in svg and "Deed group 1:" in svg
 
 
 def test_link_map_puts_each_agent_near_the_owners_it_serves():

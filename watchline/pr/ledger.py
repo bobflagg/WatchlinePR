@@ -11,7 +11,7 @@ from dataclasses import asdict, dataclass, replace
 
 KINDS = {
     "graph_edge", "hpd_role", "deed", "acris_link", "owner_type", "agent_office",
-    "address_hub", "ad_scope", "merge", "human_answer", "context", "share", "check", "lead", "dos",
+    "address_hub", "ad_scope", "merge", "human_answer", "context", "share", "check", "lead", "dos", "litigation",
 }
 ROLES = {"ownership", "operation", "owner_type", "scope", "context"}
 # "none" is for scope and context items, which are not evidence of a link.

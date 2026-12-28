@@ -85,6 +85,7 @@ def capture(
                        {normalize_name(r.get("corporationname") or "") for r in hpd if r["type"] in ("CorporateOwner", "Agent", "SiteManager")} - {""})
     dos_keys_ = sorted({k for n in dos_names for k in dos_keys(n)})
     dos = sorted(_clean(run_cypher(queries.DOS_BY_NAMEKEY, {"keys": dos_keys_})), key=lambda r: (r["nameKey"], r["dosId"] or "")) if dos_keys_ else []
+    litigation = sorted(_clean(run_sql(queries.HPD_LITIGATION, {"bbls": bbls})), key=lambda r: (r["bbl"], r["litigationid"]))
     in_ad = [r["bbl"] for r in pluto if r.get("assem_dist") not in (None, "") and int(r["assem_dist"]) == int(ad)]
     nodeids = sorted(r["nodeId"] for r in landlords)
     provenance = {}
@@ -112,11 +113,12 @@ def capture(
         "footprints": footprints,
         "manager_footprints": manager_footprints,
         "dos": dos,
+        "litigation": litigation,
         **provenance,
     }
 
 
-SECTIONS_ADDED_LATER = ("deeds", "hpd", "hubs", "acris_docs", "acris_parties", "doc_dates", "footprints", "manager_footprints", "dos", "prov_deeds", "prov_curated", "prov_company", "prov_splink")
+SECTIONS_ADDED_LATER = ("deeds", "hpd", "hubs", "acris_docs", "acris_parties", "doc_dates", "footprints", "manager_footprints", "dos", "litigation", "prov_deeds", "prov_curated", "prov_company", "prov_splink")
 
 
 def merge_missing(stored: dict[str, Any], captured: dict[str, Any]) -> list[str]:

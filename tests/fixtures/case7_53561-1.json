@@ -4338,5 +4338,349 @@
    "processAddress": "INC/ATTN: EXECUTIVE DIRECTOR",
    "processAddressEntities": 1
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 73281,
+   "bbl": "2027000001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-04-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOIUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 390875,
+   "bbl": "2027000001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-09-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 486139,
+   "bbl": "2027000001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2025-07-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD INC,JUMELIA ABRAHAMSON,MARK BOURBEAU"
+  },
+  {
+   "litigationid": 10647,
+   "bbl": "2028090037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2005-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DALMA DE LA ROSA,ERIC VAZQUEZ,JOSEPH MURIANA,TREMONT ANTHONY APARTMENTS LP"
+  },
+  {
+   "litigationid": 147700,
+   "bbl": "2028090037",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,TREMONT ANTHONY APARTMENTS LP"
+  },
+  {
+   "litigationid": 353276,
+   "bbl": "2028090037",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-05-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,THE WILTON HDFC"
+  },
+  {
+   "litigationid": 146388,
+   "bbl": "2028090039",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-01-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,TREMONT ANTHONY APARTMENTS L.P"
+  },
+  {
+   "litigationid": 357306,
+   "bbl": "2028790117",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-06-26",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM HDFC"
+  },
+  {
+   "litigationid": 357564,
+   "bbl": "2028790117",
+   "casetype": "Tenant Action",
+   "caseopendate": "2019-07-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM HDFC"
+  },
+  {
+   "litigationid": 274563,
+   "bbl": "2030470067",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-02-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOHN GARCIA,NAYDA C. ALEJANDRO,RECLAIM HDFC"
+  },
+  {
+   "litigationid": 49602,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2007-02-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD CROTONA ASSOCIATES"
+  },
+  {
+   "litigationid": 80097,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-09-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "BUILD CROTONA ASSOCIATES"
+  },
+  {
+   "litigationid": 150373,
+   "bbl": "2031110010",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2011-03-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "GREGORY JOST,RECLAIM HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "litigationid": 220353,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 234928,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-03-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 256937,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-03-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGER & MANAGEMENT"
+  },
+  {
+   "litigationid": 525226,
+   "bbl": "2031110010",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2026-11-13",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "RECLAIM HDFC,SYCAMORE BIRCH MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 84777,
+   "bbl": "2031190029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-11-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "C/O DOUGERT MANAGEMENT CORPORATION,REBUILD ASSOCIATES"
+  },
+  {
+   "litigationid": 110372,
+   "bbl": "2031190029",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2010-01-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOHN GARCIA,REBUILD ASSOCIATES L P"
+  },
+  {
+   "litigationid": 240623,
+   "bbl": "2031190029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-06-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 288438,
+   "bbl": "2031190029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-07-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOHN GARCIA,NAYDA AEJANDRO  ET AL"
+  },
+  {
+   "litigationid": 330335,
+   "bbl": "2031190029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-03-12",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM HDFC"
+  },
+  {
+   "litigationid": 408713,
+   "bbl": "2031190029",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-09-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGENT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 462656,
+   "bbl": "2031450012",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-08-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORP,RECLAIM HDFC"
+  },
+  {
+   "litigationid": 386622,
+   "bbl": "2031450024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-05-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 422864,
+   "bbl": "2031450024",
+   "casetype": "Tenant Action",
+   "caseopendate": "2023-04-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT"
+  },
+  {
+   "litigationid": 28045,
+   "bbl": "2031460063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2006-02-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,REBUILD ASSOCIATES"
+  },
+  {
+   "litigationid": 231491,
+   "bbl": "2031460063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOHN GARCIA,RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "litigationid": 242560,
+   "bbl": "2031460063",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2014-07-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM H D F C"
+  },
+  {
+   "litigationid": 385385,
+   "bbl": "2031460063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-04-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGRT MANAGMENT CORPORATION,RELAIM HDFC"
+  },
+  {
+   "litigationid": 386542,
+   "bbl": "2031460063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2021-05-10",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,RECLAI HDFC"
+  },
+  {
+   "litigationid": 397132,
+   "bbl": "2031460063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2022-02-14",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,JOHN GARCIA,NAYDA ALEJANDRO,RECLAIM HDFC"
+  },
+  {
+   "litigationid": 405789,
+   "bbl": "2031460063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-06-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION"
+  },
+  {
+   "litigationid": 464360,
+   "bbl": "2031460063",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-10-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "RECLAIM HDFC"
+  },
+  {
+   "litigationid": 506208,
+   "bbl": "2031460063",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2026-03-31",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "JUMELIA ABRAHAMSON,MARK BOURBEAU,RECLAIM HDFC,SYCAMORE BIRCH MANAGEMENT LLC"
+  },
+  {
+   "litigationid": 89944,
+   "bbl": "2031930001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-03-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,GREG JOST,JOSEPH MURIANA,REBUILD ASSOCIATES"
+  },
+  {
+   "litigationid": 233894,
+   "bbl": "2031930001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2014-05-08",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ERIC VAZQUEZ,RECLAIM HDFC"
+  },
+  {
+   "litigationid": 335901,
+   "bbl": "2031930001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-05-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "DOUGERT MANAGEMENT CORPORATION,RECLAIM HDFC"
+  }
  ]
 }

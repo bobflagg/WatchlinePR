@@ -806,5 +806,601 @@
    "processAddress": "21 HAYDEN AVENUE",
    "processAddressEntities": 2
   }
+ ],
+ "litigation": [
+  {
+   "litigationid": 24715,
+   "bbl": "2028790235",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2006-01-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "86 PHELAN CORP,FLAVIO SPORTELLI,LUCIANO VILLAR"
+  },
+  {
+   "litigationid": 88685,
+   "bbl": "2028790235",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-01-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHEALAN LLC,OMID COHEN"
+  },
+  {
+   "litigationid": 96379,
+   "bbl": "2028790235",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2009-04-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHEALAN LLC,OMID COHEN"
+  },
+  {
+   "litigationid": 115455,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2010-03-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHEALAN LLC,OMID COHEN"
+  },
+  {
+   "litigationid": 166748,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-56 PHELAN LLC"
+  },
+  {
+   "litigationid": 175088,
+   "bbl": "2028790235",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2012-03-01",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHEALAN, LLC AKA 1840-1850 PHELAN, LLC,OMID COHEN"
+  },
+  {
+   "litigationid": 192717,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2013-06-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHEALAN LLC,OMID COHEN"
+  },
+  {
+   "litigationid": 213550,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2014-10-29",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 222524,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2015-07-24",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 226720,
+   "bbl": "2028790235",
+   "casetype": "Access Warrant - lead",
+   "caseopendate": "2013-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 287952,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2016-10-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 290663,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2016-08-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 308904,
+   "bbl": "2028790235",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2017-09-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 321273,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-10-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 329653,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-02-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 332636,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2018-09-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 333895,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-05-07",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 349362,
+   "bbl": "2028790235",
+   "casetype": "False Certification Non-Lead",
+   "caseopendate": "2020-01-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC,KENNY NASAB"
+  },
+  {
+   "litigationid": 367480,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-01-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 400283,
+   "bbl": "2028790235",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-03-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN  LLC,REAL ESTATE MANAGEMENT"
+  },
+  {
+   "litigationid": 18588,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-09-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PHELAN REALTY LLC"
+  },
+  {
+   "litigationid": 19278,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2005-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "PHELAN REALTY LLC"
+  },
+  {
+   "litigationid": 83402,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2008-11-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 93272,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2009-02-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KEN NASA"
+  },
+  {
+   "litigationid": 123326,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2010-02-17",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 142054,
+   "bbl": "2028790240",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-11-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KEN NASA"
+  },
+  {
+   "litigationid": 166620,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2011-09-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC,KEN NASA"
+  },
+  {
+   "litigationid": 198307,
+   "bbl": "2028790240",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-02-21",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC,KEN NASA"
+  },
+  {
+   "litigationid": 208164,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-03-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN LLC"
+  },
+  {
+   "litigationid": 210719,
+   "bbl": "2028790240",
+   "casetype": "Heat Supplemental Cases",
+   "caseopendate": null,
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC,KEN NASA"
+  },
+  {
+   "litigationid": 217857,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-06-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 220114,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-08-02",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 232924,
+   "bbl": "2028790240",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2014-04-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN, LLC,JOSEPH YEGANEH,KENNY NASAB"
+  },
+  {
+   "litigationid": 234146,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-03-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 329358,
+   "bbl": "2028790240",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2018-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE,1840-1850 PHELAN, LLC,JOSE HERNANDEZ,KENNY NASAB"
+  },
+  {
+   "litigationid": 330035,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2018-03-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 345345,
+   "bbl": "2028790240",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2019-01-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JOSE HERNANDEZ,KENNY NASAB,PHELAN REALTY, LLC"
+  },
+  {
+   "litigationid": 375550,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2020-08-27",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB"
+  },
+  {
+   "litigationid": 414267,
+   "bbl": "2028790240",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-12-20",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "1840-1850 PHELAN PLACE LLC"
+  },
+  {
+   "litigationid": 38039,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2006-08-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "CHARLES H GREENTHAL MANAGEMENT"
+  },
+  {
+   "litigationid": 73325,
+   "bbl": "2032530001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2008-04-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "ALAN GROSS,BLANCA CORDERO,EMERICK GROSS REAL ESTATE LP,JONATHAN WEST"
+  },
+  {
+   "litigationid": 78174,
+   "bbl": "2032530001",
+   "casetype": "Lead False Certification",
+   "caseopendate": "2008-08-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "JONATHAN  WEST,KEN NASA,KINGSBRIDGE GROUP"
+  },
+  {
+   "litigationid": 130164,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2010-06-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB"
+  },
+  {
+   "litigationid": 180564,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2012-03-15",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROVE LLC"
+  },
+  {
+   "litigationid": 198324,
+   "bbl": "2032530001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2013-01-04",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 205491,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-01-28",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 220803,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2013-08-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 225842,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2013-12-19",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 226516,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2014-01-22",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 237018,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2014-05-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 240230,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-06-09",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 250553,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2014-12-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY WASAD"
+  },
+  {
+   "litigationid": 259538,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2015-05-13",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 296061,
+   "bbl": "2032530001",
+   "casetype": "Heat and Hot Water",
+   "caseopendate": "2016-12-06",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 302632,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-01-23",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 311359,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-05-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 320965,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2017-10-11",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 322596,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2017-12-05",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP, LLC"
+  },
+  {
+   "litigationid": 354266,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2019-05-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 386480,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2021-08-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 404423,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-05-18",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 411954,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2022-11-16",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 432299,
+   "bbl": "2032530001",
+   "casetype": "Access Warrant - Non-Lead",
+   "caseopendate": "2023-10-03",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KENNY NASAB,KINGSBRIDGE GROUP LLC,SHAN TORBI"
+  },
+  {
+   "litigationid": 442915,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action/Harrassment",
+   "caseopendate": "2023-12-08",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 459722,
+   "bbl": "2032530001",
+   "casetype": "Tenant Action",
+   "caseopendate": "2024-07-30",
+   "casestatus": "CLOSED",
+   "findingofharassment": null,
+   "respondent": "KNIGHTBRIDGE GROUP LLC"
+  },
+  {
+   "litigationid": 510266,
+   "bbl": "2032530001",
+   "casetype": "Comprehensive",
+   "caseopendate": "2026-04-08",
+   "casestatus": "PENDING",
+   "findingofharassment": null,
+   "respondent": "KINGSBRIDGE GROUP LLC,KOUROSH NASAB (Kenny Nasab),KOUROSH NASAB (a/k/a Kenny Nasab),KOUROSH NASAB (a/k/a Kenny Nasab),SHAN TORBI"
+  }
  ]
 }

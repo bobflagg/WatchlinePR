@@ -22,7 +22,7 @@ def test_no_records_is_one_none_found_check_and_a_court_check_stays_not_checked(
     a = run("case9_10594-1", [])
     checks = [i for i in a.ledger.items if i.kind == "check"]
     assert any(i.outcome == "none_found" and "DOS filing" in i.claim for i in checks)
-    assert any(i.outcome == "not_checked" and "Court records" in i.claim and "Department of State" not in i.claim for i in checks)
+    assert any(i.outcome == "not_checked" and "receivership orders" in i.claim and "Department of State" not in i.claim for i in checks)
     assert a.levels.level == 2
 
 

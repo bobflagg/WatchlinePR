@@ -40,6 +40,8 @@ def fake_sql(fixture: dict):
     def run(query, params):
         if query.id == queries.ACRIS_SHARED_DOCS.id:
             return fixture.get("acris_docs", [])
+        if query.id == queries.HPD_LITIGATION.id:
+            return [r for r in fixture.get("litigation", []) if r["bbl"] in set(params["bbls"])]
         if query.id == queries.HPD_PERSON_FOOTPRINT.id:
             wanted_names = set(params["names"])
             return [r for r in fixture.get("footprints", []) if r["name"] in wanted_names]
