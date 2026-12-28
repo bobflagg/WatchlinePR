@@ -140,8 +140,10 @@ def couldnt_confirm(a: Analysis, ledger: Ledger) -> list[dict]:
     for item in ledger.items:   # leads from sources that are not a court order or an HPD record
         if item.kind == "lead":
             add(f"A lead, not verified in a court order or an HPD record: {item.claim.rstrip('.')} ({item.source.removeprefix('Lead, not verified: ')}).", item.lots, item.in_ad)
-    for item in ledger.items:   # DOS name matches that are ambiguous or share a process agent
-        if item.kind == "dos" and ("share the name" in item.claim or "same process agent" in item.claim):
+    leads = [i for i in ledger.items if i.kind == "dos" and any(t in i.claim for t in ("share the name", "same process agent", "were all filed on"))]
+    leads.sort(key=lambda i: 0 if "were all filed on" in i.claim else 1 if "at the same address" in i.claim else 2)   # strongest hint first
+    for item in leads:   # DOS name matches that are ambiguous, share a process agent or were filed together
+        if True:
             add(item.claim.replace("we did not pick one.", "we did not pick one, so none is used."), item.lots, item.in_ad)
     for item in ledger.items:   # checks, each worded by what came back
         if item.kind == "check" and item.outcome in CHECK_SUFFIX and not item.claim.startswith("No deed found"):

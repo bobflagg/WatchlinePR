@@ -196,3 +196,20 @@ def test_the_cluster_link_map_counts_only_core_buildings(tmp_path):
     html = (out / "report.html").read_text()
     svg = html[html.index("<svg"):html.index("</svg>")]
     assert " of 3</text>" in svg and " of 9</text>" not in svg
+
+
+def test_the_model_sees_only_the_evidence_a_cluster_level_rests_on(tmp_path):
+    from tests.test_levels import CORES
+    seen = {}
+
+    def llm(system, user):
+        seen["user"] = user
+        return "[]"
+
+    fx, runners = runners_for("case9_10594-1")
+    nodes = build_nodes(runners, lambda s: 1, llm)
+    state = {"portfolio_id": fx["portfolio_id"], "ad": str(fx["ad"]), "run_id": "t", "out_dir": str(tmp_path / "o"), "answers": [],
+             "cluster": list(CORES["case9_10594-1"])}
+    nodes["write_report"](state)
+    assert "nearby buildings only" in seen["user"] and "owner companies hold the latest deeds" not in seen["user"]
+    assert "district lots in this portfolio" not in seen["user"]

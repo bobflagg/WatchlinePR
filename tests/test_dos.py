@@ -63,6 +63,39 @@ def test_a_process_agent_shared_at_a_hub_address_is_ignored():
                           "filingDate": "2015-01-01", "processName": "CT CORP", "processAddress": "HUB", "processAddressEntities": e}
                          for x in ("ESTATE REALTY GROUP INC", "CAP 41 W 184 PROPERTY OWNER LLC")]
     hub = run("case9_10594-1", rows(2, 64000))
-    assert not [i for i in hub.ledger.items if i.kind == "dos" and "same process agent" in i.claim]
+    assert not [i for i in hub.ledger.items if i.kind == "dos" and "at the same address" in i.claim]   # no alias support
+    assert [i for i in hub.ledger.items if i.kind == "dos" and "many other entities also use" in i.claim]   # only a weak lead
     small = run("case9_10594-1", rows(2, 3))
-    assert [i for i in small.ledger.items if i.kind == "dos" and "same process agent" in i.claim] and pairs is not None
+    assert [i for i in small.ledger.items if i.kind == "dos" and "at the same address" in i.claim] and pairs is not None
+
+
+def _rows(names, agent, day="2022-06-27", entities=(48, 40)):
+    return [{"nameKey": n, "dosId": n, "entityType": "DOMESTIC LIMITED LIABILITY COMPANY", "jurisdiction": "NEW YORK", "filingDate": day,
+             "processName": agent[i % len(agent)], "processAddress": f"ADDR {i}", "processAddressEntities": entities[i % len(entities)]}
+            for i, n in enumerate(names)]
+
+
+def test_same_day_filings_and_a_shared_attorney_at_hub_addresses_are_worded_as_weak_leads():
+    names = ["CAP 2291 UNIVERSE ST PROPERTY OWNER LLC", "CAP 2322 GRAND AVE PROPERTY OWNER LLC", "CAP 41 W 184 PROPERTY OWNER LLC"]
+    agents = ["michael bollag, esq. - goldfarb & fleece llp", "michael BOLLAG, ESQ.", "michael bollag, esq. - goldfarb & fleece llp"]
+    a = run("case9_10594-1", _rows(names, agents))
+    dos = [i.claim for i in a.ledger.items if i.kind == "dos"]
+    assert any("were all filed on 2022-06-27" in c and "not a link" in c for c in dos)
+    agent = next(c for c in dos if "same process agent" in c)
+    assert "an attorney" in agent and "BOLLAG" not in agent.upper() and "law firm or filing service" in agent
+    assert a.levels.level == 2 and all(i.level is None and i.tier == "none" for i in a.ledger.items if i.kind == "dos")
+
+
+def test_a_single_filing_day_or_agent_makes_no_lead():
+    a = run("case9_10594-1", _rows(["CAP 41 W 184 PROPERTY OWNER LLC"], ["x"]))
+    assert not [i for i in a.ledger.items if i.kind == "dos" and ("all filed" in i.claim or "same process agent" in i.claim)]
+
+
+def test_the_report_lists_the_same_day_filing_before_the_shared_attorney(tmp_path):
+    from watchline.pr.report_facts import couldnt_confirm
+    names = ["CAP 2291 UNIVERSE ST PROPERTY OWNER LLC", "CAP 2322 GRAND AVE PROPERTY OWNER LLC", "CAP 41 W 184 PROPERTY OWNER LLC"]
+    a = run("case9_10594-1", _rows(names, ["michael bollag, esq.", "michael bollag, esq. - goldfarb & fleece llp"]))
+    texts = [s["text"] for s in couldnt_confirm(a, a.ledger)]
+    day = next(i for i, t in enumerate(texts) if "were all filed on" in t)
+    agent = next(i for i, t in enumerate(texts) if "same process agent" in t)
+    assert day < agent

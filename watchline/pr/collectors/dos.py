@@ -35,6 +35,10 @@ class DosFindings:
     failed: bool = False
 
 
+def _names(names: list[str]) -> str:
+    return ", ".join(names[:-1]) + f" and {names[-1]}" if len(names) > 1 else names[0]
+
+
 def dos_keys(name: str) -> list[str]:
     """DOS spells street words and HDFC out in full; look up the name as we have it and in those forms."""
     keys = [name, abbreviation_key(name)]
@@ -55,6 +59,18 @@ def lookup_names(core: tuple[str, ...], deeds: DeedFindings, hpd: HpdFindings, r
 
 def _process_name(rec: dict[str, Any]) -> str:
     return normalize_name(rec.get("processName") or "")
+
+
+def _agent_key(rec: dict[str, Any]) -> str:
+    """The process agent without the firm after a dash ("MICHAEL BOLLAG, ESQ. - GOLDFARB & FLEECE LLP" -> "MICHAEL BOLLAG ESQ")."""
+    return normalize_name((rec.get("processName") or "").split(" - ")[0])
+
+
+def _agent_words(agent: str) -> str:
+    """How a shared process agent is described: an attorney or a person is never named; a business may be."""
+    if re.search(r"\bESQ\b|\bATTORNEY\b", agent):
+        return "an attorney"
+    return "an individual" if classify(agent) == "individual" else agent.title()
 
 
 def collect_dos(run_cypher: RunCypher, core: tuple[str, ...], deeds: DeedFindings, hpd: HpdFindings,
@@ -84,9 +100,10 @@ def collect_dos(run_cypher: RunCypher, core: tuple[str, ...], deeds: DeedFinding
         ledger.add(kind="dos", role="context", tier="none", source=SOURCE, query_id=queries.DOS_BY_NAMEKEY.id, entities=[name],
                    claim=claim, source_date=dates[-1] if dates else None, as_of=dates[-1] if dates else None)
     if missing:
-        shown = ", ".join(missing[:6]) + (f" and {len(missing) - 6} more" if len(missing) > 6 else "")
+        names_shown = sorted({resolved.canonical.get(n, n) for n in missing})   # one name per merged spelling
+        shown = ", ".join(names_shown[:6]) + (f" and {len(names_shown) - 6} more" if len(names_shown) > 6 else "")
         ledger.add(kind="check", role="context", tier="none", source=SOURCE, query_id=queries.DOS_BY_NAMEKEY.id, outcome="none_found",
-                   claim=f"No DOS filing was found under {len(missing)} {'name' if len(missing) == 1 else 'names'} ({shown})")
+                   claim=f"No DOS filing was found under {len(names_shown)} {'name' if len(names_shown) == 1 else 'names'} ({shown})")
     shared: list[tuple[str, str, str]] = []
     for a, b in combinations(sorted(records), 2):
         for ra in records[a]:
@@ -96,8 +113,28 @@ def collect_dos(run_cypher: RunCypher, core: tuple[str, ...], deeds: DeedFinding
             if hit:
                 who = _process_name(ra)
                 shared.append((a, b, who))
-                shown = f" ({who.title()})" if classify(who) != "individual" else " (an individual)"
+                shown = f" ({_agent_words(_agent_key(ra))})"
                 ledger.add(kind="dos", role="context", tier="none", source=SOURCE, query_id=queries.DOS_BY_NAMEKEY.id, entities=[a, b],
                            claim=f"DOS filings for {a} and {b} list the same process agent{shown} at the same address; a name-match lead, not a link.")
                 break
+    # Weaker leads, worded as such: the same process agent at addresses many entities share (often a law firm), and
+    # companies filed on the same day. Neither is a link, and neither changes a level.
+    strict = {frozenset((a, b)) for a, b, _ in shared}
+    by_agent: dict[str, set[str]] = {}
+    by_day: dict[tuple[str, str], set[str]] = {}
+    for name, recs in records.items():
+        for r in recs:
+            if _agent_key(r):
+                by_agent.setdefault(_agent_key(r), set()).add(name)
+            if r.get("filingDate") and r["filingDate"] != "None":
+                by_day.setdefault((str(r["filingDate"])[:10], str(r.get("jurisdiction") or "")), set()).add(name)
+    for agent, group in sorted(by_agent.items()):
+        if len(group) >= 2 and any(frozenset(p) not in strict for p in combinations(sorted(group), 2)):
+            ledger.add(kind="dos", role="context", tier="none", source=SOURCE, query_id=queries.DOS_BY_NAMEKEY.id, entities=sorted(group),
+                       claim=(f"DOS filings for {_names(sorted(group))} list the same process agent ({_agent_words(agent)}), at addresses "
+                              "many other entities also use, so it may be a law firm or filing service; a name-match lead, not a link."))
+    for (day, _), group in sorted(by_day.items()):
+        if len(group) >= 2:
+            ledger.add(kind="dos", role="context", tier="none", source=SOURCE, query_id=queries.DOS_BY_NAMEKEY.id, entities=sorted(group),
+                       claim=f"DOS filings for {_names(sorted(group))} were all filed on {day}; a name-match lead, not a link.", source_date=day, as_of=day)
     return DosFindings(records, missing, tuple(shared))

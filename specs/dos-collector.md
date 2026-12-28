@@ -28,6 +28,7 @@ Today the court-and-DOS line is one `not_checked` item. When this collector exis
 - The process address is **compared, not printed** when the process name is an individual (it is often a person's own address; the no-home-address rule stays). Business or lawyer addresses may be printed.
 
 ## How it is used
+0. **Weak leads (added 2026-12-28, after the first real runs):** (a) companies on the cluster whose DOS filings share a process agent at addresses 20 or more entities use (for example a law firm), and (b) companies filed on the same day. Both appear in "What we couldn't confirm" as name-match leads, never name an attorney or an individual, and change no level. The 10594-1 CAP companies show both (filed 2022-06-27; the same attorney as process agent).
 1. **Aliases:** two names that no HPD record connects but whose DOS filings share a process name or process address become a stronger proposal for the alias pause ("possibly the same", reason "DOS filings share a process agent"). Still a pause, never an automatic merge.
 2. **Who stands behind a managing company:** a DOS filing for a manager (for example Estate Realty Group Inc) can show a process name that is also on a core owner company. Reported in "What we couldn't confirm" as a lead, in the wording above.
 3. **Hub check:** a process address shared by many unrelated companies (a registered-agent office) is a hub, the same rule as for HPD agent offices. Reuse `address_hubs`.

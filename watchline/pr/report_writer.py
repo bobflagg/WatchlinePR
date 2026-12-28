@@ -37,7 +37,10 @@ Return only a JSON array: [{"text": "...", "cites": ["E041", "E043"]}]"""
 def candidate_items(ledger: Ledger, verdict: Verdict) -> list[LedgerItem]:
     first = [ledger.get(i) for i in verdict.reasons]
     core = set(verdict.core)
-    rest = [i for i in ledger.items if i.id not in set(verdict.reasons) and (not core or core & set(i.lots)) and i.kind in ("share", "acris_link", "graph_edge", "address_hub", "merge", "human_answer", "hpd_role", "owner_type")
+    if core:   # a cluster: only the evidence its level rests on, so nothing here describes the district or the whole portfolio
+        ids = list(dict.fromkeys([*verdict.reasons, *(i for _, ids in verdict.clauses for i in ids)]))
+        return [ledger.get(i) for i in ids][:MAX_ITEMS_SHOWN]
+    rest = [i for i in ledger.items if i.id not in set(verdict.reasons) and i.kind in ("share", "acris_link", "graph_edge", "address_hub", "merge", "human_answer", "hpd_role", "owner_type")
             and (i.tier in ("strong", "medium", "negative") or i.kind in ("share", "human_answer", "merge"))]
     return (first + rest)[:MAX_ITEMS_SHOWN]
 
@@ -73,7 +76,9 @@ def _json(text: str):
 
 
 def draft(llm: LLM, ledger: Ledger, verdict: Verdict) -> list[dict]:
-    user = (f"Verdict (shown separately; do not restate): {verdict.label}. {verdict.detail}\n\n"
+    scope = (f"This report is about {len(verdict.core)} nearby buildings only. Write about those buildings; never give district or "
+             f"portfolio totals, and do not mention other buildings.\n\n") if verdict.core else ""
+    user = (f"{scope}Verdict (shown separately; do not restate): {verdict.label}. {verdict.detail}\n\n"
             f"Evidence lines:\n{evidence_lines(candidate_items(ledger, verdict))}\n\nWrite the sentences now.")
     rows = _json(llm(SYSTEM, user))
     out = []
