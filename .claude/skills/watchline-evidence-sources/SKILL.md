@@ -23,12 +23,14 @@ description: Where evidence for a Watchline portfolio coherence report comes fro
 One edge per pair is used for the graph: curated, else deed, else name, else address, else Splink (company ranks after deed, before name). The KG keeps every type.
 
 ## Justfix Neo4j KG (direct connection; credentials in `.env`)
-Nodes: Landlord(nodeId,name,businessAddress,isMasked), Lot(bbl,address,unitsRes,buildingClass,assessedTotal,hpdRegistered,yearBuilt), Building(bin), Registration, Contact, Deed(documentId,docType,recordedDate,amount), Grantee/Grantor(name,nameKey,partyKey,mailingAddress,zip), DosEntity (no relationships yet: unusable), WoW_Portfolio, Watchline_Portfolio (portfolioId, origId, landlordNames, relatedPortfoliosBbls).
-Rels: COVERS (Landlord->Lot), IN_WOW_PORTFOLIO / IN_WATCHLINE_PORTFOLIO (Landlord and Lot -> portfolio), HAS_DEED, HAS_GRANTEE, HAS_GRANTOR, HAS_BUILDING, HAS_REGISTRATION, HAS_CONTACT, CONNECTED_BY_*.
+Nodes: Landlord(nodeId,name,businessAddress,isMasked), Lot(bbl,address,unitsRes,buildingClass,assessedTotal,hpdRegistered,yearBuilt), Building(bin), Registration, Contact, Deed(documentId,docType,recordedDate,amount), Grantee/Grantor(name,nameKey,partyKey,mailingAddress,zip), DosEntity (no relationships yet: unusable), Portfolio (renamed from Watchline_Portfolio on 2026-12-27; WoW portfolios and edges were dropped) (portfolioId, origId, landlordNames, relatedPortfoliosBbls).
+Rels: COVERS (Landlord->Lot), IN_PORTFOLIO (Landlord and Lot -> Portfolio; renamed from IN_WATCHLINE_PORTFOLIO on 2026-12-27), HAS_DEED, HAS_GRANTEE, HAS_GRANTOR, HAS_BUILDING, HAS_REGISTRATION, HAS_CONTACT, CONNECTED_BY_*.
 Gotchas:
 - `apoc.meta.schema` fails on this database; get the schema with `CALL db.schema.visualization()`.
 - `Deed.recordedDate` may be a date type: compare with `toString()`.
 - Lots have NO assembly district. Get AD from Postgres `pluto_latest_districts_25a.assem_dist` (text; bbl is text) and pass BBLs into Cypher.
+- Portfolio IDs belong to one build of the portfolio tables. After a rebuild (new masked-address list, new Splink run) the same ID can name a different group: `17790-1` was a 134-lot FBHC-network portfolio in planning and is a 1-lot portfolio now. Record the build date with every test case, and use `scripts/capture_fixtures.py --check` to detect drift.
+- Look up the AD of EVERY lot of the portfolio in PLUTO. Never pre-filter by unit count: new buildings can lack `unitsres` in PLUTO and drop out (this undercounted Case 5 at 2; the true count is 3).
 - Latest deed = order by `toString(recordedDate)` DESC; take head.
 
 ## Postgres (`JUSTFIX_DATABASE_URL`, nycdb)

@@ -1,0 +1,810 @@
+{
+ "portfolio_id": "55513-1",
+ "ad": 86,
+ "expect": {
+  "lots": 3,
+  "landlords": 1,
+  "edges": 0,
+  "in_ad": [
+   "2028790235",
+   "2028790240"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2028790235",
+   "address": "1840 PHELAN PLACE",
+   "unitsRes": 46,
+   "buildingClass": "C1",
+   "yearBuilt": 1926
+  },
+  {
+   "bbl": "2028790240",
+   "address": "1850 PHELAN PLACE",
+   "unitsRes": 46,
+   "buildingClass": "C1",
+   "yearBuilt": 1926
+  },
+  {
+   "bbl": "2032530001",
+   "address": "2707 SEDGWICK AVENUE",
+   "unitsRes": 69,
+   "buildingClass": "C7",
+   "yearBuilt": 1924
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 64684,
+   "name": "KENNY NASAB",
+   "businessAddress": "2707 SEDGWICK AVENUE 2E, BRONX NY",
+   "isMasked": false,
+   "bbls": [
+    "2028790235",
+    "2028790240",
+    "2032530001"
+   ]
+  }
+ ],
+ "edges": [],
+ "pluto": [
+  {
+   "bbl": "2028790235",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028790240",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2032530001",
+   "assem_dist": "78"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2028790235",
+   "documentId": "BK_7820036500393",
+   "docType": "DEED",
+   "recordedDate": "1978-07-03",
+   "amount": 0,
+   "grantees": [
+    "MALECO REALTY CORP"
+   ],
+   "grantors": [
+    "125 EAST 113TH STREET CORP"
+   ]
+  },
+  {
+   "bbl": "2028790235",
+   "documentId": "FT_2110000639711",
+   "docType": "DEED",
+   "recordedDate": "1986-04-21",
+   "amount": 0,
+   "grantees": [
+    "L.V.J. UNITED RLTY CORP."
+   ],
+   "grantors": [
+    "MALECO REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2028790235",
+   "documentId": "FT_2340000644034",
+   "docType": "DEED",
+   "recordedDate": "1986-06-02",
+   "amount": 0,
+   "grantees": [
+    "86 PHELAN CORP."
+   ],
+   "grantors": [
+    "L.V.J. UNITED RLTY CORP."
+   ]
+  },
+  {
+   "bbl": "2028790235",
+   "documentId": "2007061901888001",
+   "docType": "DEED",
+   "recordedDate": "2007-06-22",
+   "amount": 2875000,
+   "grantees": [
+    "1840-1850 PHELAN LLC"
+   ],
+   "grantors": [
+    "86 PHELAN CORP."
+   ]
+  },
+  {
+   "bbl": "2028790240",
+   "documentId": "BK_7820036500393",
+   "docType": "DEED",
+   "recordedDate": "1978-07-03",
+   "amount": 0,
+   "grantees": [
+    "MALECO REALTY CORP"
+   ],
+   "grantors": [
+    "125 EAST 113TH STREET CORP"
+   ]
+  },
+  {
+   "bbl": "2028790240",
+   "documentId": "FT_2110000639711",
+   "docType": "DEED",
+   "recordedDate": "1986-04-21",
+   "amount": 0,
+   "grantees": [
+    "L.V.J. UNITED RLTY CORP."
+   ],
+   "grantors": [
+    "MALECO REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2028790240",
+   "documentId": "FT_2340000644034",
+   "docType": "DEED",
+   "recordedDate": "1986-06-02",
+   "amount": 0,
+   "grantees": [
+    "86 PHELAN CORP."
+   ],
+   "grantors": [
+    "L.V.J. UNITED RLTY CORP."
+   ]
+  },
+  {
+   "bbl": "2028790240",
+   "documentId": "2004100602413001",
+   "docType": "DEED",
+   "recordedDate": "2004-10-19",
+   "amount": 499000,
+   "grantees": [
+    "PHELAN REALTY, LLC"
+   ],
+   "grantors": [
+    "86 PHELAN CORP"
+   ]
+  },
+  {
+   "bbl": "2028790240",
+   "documentId": "2007061901888002",
+   "docType": "DEED",
+   "recordedDate": "2007-06-22",
+   "amount": 3050000,
+   "grantees": [
+    "1840-1850 PHELAN LLC"
+   ],
+   "grantors": [
+    "PHELAN REALTY LLC"
+   ]
+  },
+  {
+   "bbl": "2032530001",
+   "documentId": "FT_2370005682237",
+   "docType": "DEED",
+   "recordedDate": "1997-07-11",
+   "amount": 0,
+   "grantees": [
+    "EMERICK GROSS REAL ESTATE L.P."
+   ],
+   "grantors": [
+    "EMERICK REALTY CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2032530001",
+   "documentId": "2007120600837001",
+   "docType": "DEED",
+   "recordedDate": "2007-12-13",
+   "amount": 7003150,
+   "grantees": [
+    "KINGSBRIDGE GROUP LLC"
+   ],
+   "grantors": [
+    "EMERICK GROSS REAL ESTATE, LP"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2028790235",
+   "registrationid": 205846,
+   "lastregistrationdate": "2025-09-05",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": "2707",
+   "businessstreetname": "SEDGWICK AVENUE",
+   "businessapartment": "2E",
+   "businesscity": "BRONX",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028790235",
+   "registrationid": 205846,
+   "lastregistrationdate": "2025-09-05",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1840-1850 PHELAN LLC",
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": "75",
+   "businessstreetname": "CUTTERMILL ROAD",
+   "businessapartment": null,
+   "businesscity": "Great Neck",
+   "businessstate": "NY",
+   "businesszip": "11021"
+  },
+  {
+   "bbl": "2028790235",
+   "registrationid": 205846,
+   "lastregistrationdate": "2025-09-05",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1840-1850 PHELAN LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "75",
+   "businessstreetname": "CUTTERMILL ROAD",
+   "businessapartment": null,
+   "businesscity": "Great Neck",
+   "businessstate": "NY",
+   "businesszip": "11021"
+  },
+  {
+   "bbl": "2028790235",
+   "registrationid": 205846,
+   "lastregistrationdate": "2025-09-05",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Rolendi",
+   "lastname": "Bencosme",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028790240",
+   "registrationid": 205845,
+   "lastregistrationdate": "2026-09-25",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": "2707",
+   "businessstreetname": "SEDGWICK AVENUE",
+   "businessapartment": "2E",
+   "businesscity": "BRONX",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028790240",
+   "registrationid": 205845,
+   "lastregistrationdate": "2026-09-25",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1840-1850 PHELAN PLACE LLC",
+   "firstname": "SHAN",
+   "lastname": "TORBI",
+   "businesshousenumber": "75",
+   "businessstreetname": "CUTTERMILL ROAD",
+   "businessapartment": null,
+   "businesscity": "Great Neck",
+   "businessstate": "NY",
+   "businesszip": "11021"
+  },
+  {
+   "bbl": "2028790240",
+   "registrationid": 205845,
+   "lastregistrationdate": "2026-09-25",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1840-1850 PHELAN PLACE",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "75",
+   "businessstreetname": "CUTTERMILL ROAD",
+   "businessapartment": null,
+   "businesscity": "Great Neck",
+   "businessstate": "NY",
+   "businesszip": "11021"
+  },
+  {
+   "bbl": "2028790240",
+   "registrationid": 205845,
+   "lastregistrationdate": "2026-09-25",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2032530001",
+   "registrationid": 211547,
+   "lastregistrationdate": "2026-06-11",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": "2707",
+   "businessstreetname": "SEDGWICK AVENUE",
+   "businessapartment": "2E",
+   "businesscity": "BRONX",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2032530001",
+   "registrationid": 211547,
+   "lastregistrationdate": "2026-06-11",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": "KINGSBRIDGE GROUP LLC",
+   "firstname": "SHAN",
+   "lastname": "TORBI",
+   "businesshousenumber": "20",
+   "businessstreetname": "WEST 38TH STREET",
+   "businessapartment": "400",
+   "businesscity": "New York",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2032530001",
+   "registrationid": 211547,
+   "lastregistrationdate": "2026-06-11",
+   "type": "Officer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": "PO BOX",
+   "businessstreetname": "580TH",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2032530001",
+   "registrationid": 211547,
+   "lastregistrationdate": "2026-06-11",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "KINGSBRIDGE GROUP LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "75",
+   "businessstreetname": "CUTTERMILL ROAD",
+   "businessapartment": null,
+   "businesscity": "Great Neck",
+   "businessstate": "NY",
+   "businesszip": "11021"
+  },
+  {
+   "bbl": "2032530001",
+   "registrationid": 211547,
+   "lastregistrationdate": "2026-06-11",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "KENNY",
+   "lastname": "NASAB",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "2707 SEDGWICK AVENUE",
+   "nodes": 1,
+   "names": 1,
+   "portfolios": 1,
+   "maskedRows": 0
+  }
+ ],
+ "acris_docs": [
+  {
+   "documentid": "2007052000057001",
+   "doctype": "SAT",
+   "docdate": "2007-04-03",
+   "docamount": 0,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2007061901888004",
+   "doctype": "MTGE",
+   "docdate": "2007-06-14",
+   "docamount": 4262437,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2007061901888005",
+   "doctype": "AGMT",
+   "docdate": "2007-06-14",
+   "docamount": 4740000,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2007061901888006",
+   "doctype": "AL&R",
+   "docdate": "2007-06-14",
+   "docamount": 4740000,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2011081600802002",
+   "doctype": "MTGE",
+   "docdate": "2011-08-04",
+   "docamount": 644579,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2011081600802003",
+   "doctype": "AGMT",
+   "docdate": "2011-08-04",
+   "docamount": 5325000,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2015011500110001",
+   "doctype": "ASST",
+   "docdate": "2015-01-06",
+   "docamount": 0,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2015011500110002",
+   "doctype": "MTGE",
+   "docdate": "2015-01-08",
+   "docamount": 1418256,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2015011500110003",
+   "doctype": "AGMT",
+   "docdate": "2015-01-08",
+   "docamount": 6450000,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2015011500110004",
+   "doctype": "AL&R",
+   "docdate": "2015-01-08",
+   "docamount": 6450000,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2018070600050002",
+   "doctype": "ASST",
+   "docdate": "2018-07-02",
+   "docamount": 0,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "2018070600050003",
+   "doctype": "AGMT",
+   "docdate": "2018-07-02",
+   "docamount": 6269573,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  },
+  {
+   "documentid": "FT_2160000668916",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 214870,
+   "bbls": [
+    "2028790235",
+    "2028790240"
+   ]
+  }
+ ],
+ "acris_parties": [
+  {
+   "documentid": "2007052000057001",
+   "partytype": 1,
+   "name": "86 PHELAN CORP."
+  },
+  {
+   "documentid": "2007052000057001",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2007061901888004",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2007061901888004",
+   "partytype": 2,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2007061901888005",
+   "partytype": 1,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2007061901888005",
+   "partytype": 2,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2007061901888006",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2007061901888006",
+   "partytype": 2,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2011081600802002",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2011081600802002",
+   "partytype": 2,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2011081600802003",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2011081600802003",
+   "partytype": 2,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2015011500110001",
+   "partytype": 1,
+   "name": "SANTANDER BANK NA"
+  },
+  {
+   "documentid": "2015011500110001",
+   "partytype": 1,
+   "name": "SOVEREIGN BANK"
+  },
+  {
+   "documentid": "2015011500110001",
+   "partytype": 1,
+   "name": "SOVEREIGN BANK NA"
+  },
+  {
+   "documentid": "2015011500110001",
+   "partytype": 2,
+   "name": "NEW YORK COMMUNITY BANK"
+  },
+  {
+   "documentid": "2015011500110002",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2015011500110002",
+   "partytype": 2,
+   "name": "NEW YORK COMMUNITY BANK"
+  },
+  {
+   "documentid": "2015011500110003",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2015011500110003",
+   "partytype": 2,
+   "name": "NEW YORK COMMUNITY BANK"
+  },
+  {
+   "documentid": "2015011500110004",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2015011500110004",
+   "partytype": 2,
+   "name": "NEW YORK COMMUNITY BANK"
+  },
+  {
+   "documentid": "2018070600050002",
+   "partytype": 1,
+   "name": "NEW YORK COMMERCIAL BANK"
+  },
+  {
+   "documentid": "2018070600050002",
+   "partytype": 2,
+   "name": "ARBOR AGENCY LENDING, LLC"
+  },
+  {
+   "documentid": "2018070600050003",
+   "partytype": 1,
+   "name": "1840-1850 PHELAN LLC"
+  },
+  {
+   "documentid": "2018070600050003",
+   "partytype": 2,
+   "name": "ARBOR AGENCY LENDING, LLC"
+  },
+  {
+   "documentid": "FT_2160000668916",
+   "partytype": 1,
+   "name": "86 PHELAN CORP"
+  },
+  {
+   "documentid": "FT_2160000668916",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK"
+  }
+ ],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2004100602413001",
+   "docdate": "2004-09-23"
+  },
+  {
+   "documentid": "2007061901888001",
+   "docdate": "2007-06-14"
+  },
+  {
+   "documentid": "2007061901888002",
+   "docdate": "2007-06-14"
+  },
+  {
+   "documentid": "2007120600837001",
+   "docdate": "2007-11-26"
+  },
+  {
+   "documentid": "BK_7820036500393",
+   "docdate": "1978-07-03"
+  },
+  {
+   "documentid": "FT_2110000639711",
+   "docdate": "1986-03-14"
+  },
+  {
+   "documentid": "FT_2340000644034",
+   "docdate": "1986-04-17"
+  },
+  {
+   "documentid": "FT_2370005682237",
+   "docdate": "1995-08-10"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "KENNY NASAB",
+   "lots": 7
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "1840-1850 PHELAN LLC",
+   "lots": 1
+  },
+  {
+   "name": "1840-1850 PHELAN PLACE LLC",
+   "lots": 1
+  },
+  {
+   "name": "KENNY NASAB",
+   "lots": 9
+  },
+  {
+   "name": "KINGSBRIDGE GROUP LLC",
+   "lots": 1
+  },
+  {
+   "name": "ROLENDI BENCOSME",
+   "lots": 6
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "1840-1850 PHELAN LLC",
+   "dosId": 3460136,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2007-01-10",
+   "processName": "KENNY NASAB",
+   "processAddress": "POBOX 580",
+   "processAddressEntities": 3
+  },
+  {
+   "nameKey": "EMERICK GROSS REAL ESTATE LP",
+   "dosId": 1958504,
+   "entityType": "FOREIGN LIMITED PARTNERSHIP",
+   "jurisdiction": "Georgia",
+   "filingDate": "1995-09-21",
+   "processName": "EMERICK GROSS REAL ESTATE L.P.",
+   "processAddress": "C/O ALAN B GROSS",
+   "processAddressEntities": 1
+  },
+  {
+   "nameKey": "KINGSBRIDGE GROUP LLC",
+   "dosId": 3532453,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2007-06-18",
+   "processName": "KINGSBRIDGE GROUP LLC",
+   "processAddress": "PO BOX 580",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "PHELAN REALTY LLC",
+   "dosId": 3095120,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2004-08-26",
+   "processName": "PHELAN REALTY, LLC",
+   "processAddress": "21 HAYDEN AVENUE",
+   "processAddressEntities": 2
+  }
+ ]
+}

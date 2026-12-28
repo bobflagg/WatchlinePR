@@ -5,13 +5,17 @@ description: Rubric for judging whether a Watchline portfolio is coherent (run a
 
 # Coherence rubric
 
+**Update 2026-12-28:** for a map cluster the reviewer reports a **level**, not the verdicts below: 1 one recorded owner, 2 one operator, 3 linked by deals, 4 linked by record matching, 5 nothing found (not shown). The cluster's level is the best level at which every core building is connected; a person link counts as owner (level 1) only when the person is HPD head officer or individual owner on 20 or fewer lots citywide. Splink and company links are strength markers, never their own level. Unresolved is never written as a negative. Source of truth: `specs/rubric-thresholds.md`. The verdict labels below still describe the whole-portfolio path (no `--cluster`).
+
 Status: thresholds agreed 2026-12-21 and kept in `specs/rubric-thresholds.md`. Use those numbers; do not invent others. Changes go through Bob.
 
 ## Verdict labels (plain, hedged)
 1. "Appears to be run as one operation": common management/operator evidence.
 2. "Appears to have one owner": common ownership evidence (rarer, needs a deed or officer source).
 3. "A network of separate owners": separate entities, no shared control (for example HDFCs run from one office).
-4. "Can't tell": mixed or thin evidence. Always allowed, never penalized.
+4. "Held by one HDFC": one HDFC holds every district lot (3 or more). "Predominantly held by one HDFC": one HDFC holds at least 80% and others hold the rest. Both keep the word HDFC, name the district count, and say that shared officers and managers show shared leadership and management, not personal ownership. A single owner is checked before the 80% rule. (Bob, Cases 7 and 8, 2026-12-22.)
+5. "Several separate owner groups with shared management": the deeds split the district lots into groups (different latest owners, not recorded together) but one officer or agent covers at least 80%. A person who is head officer of dozens of unrelated companies may be a receiver or professional manager, not an owner. (Bob, 10594-1, 2026-12-22.)
+6. "Can't tell": mixed or thin evidence. Always allowed, never penalized.
 Operator and owner are separate questions. Report both when they differ, for example "appears run as one operation; ownership unconfirmed". Only lots in the report's Assembly District count toward the verdict; other lots may be noted as outside the district. (Bob, Cases 1 and 2.)
 
 ## Evidence tiers
@@ -36,13 +40,15 @@ Weak:
 - Commercial property-data profiles (for example Pincus Co) and other secondary sources are leads, not evidence. Never repeat their claims in a report without a primary record. An alias they supply (for example Kenny and Kourosh) is a pause, not an automatic merge. (Case 6.)
 
 ## Entity merging
+HDFCs whose names share a stem but differ in wording (Reclaim HDFC and Reclaim Round II HDFC) are different legal entities: never merge them on name alone. (Bob, Cases 7 and 8.)
+
 Merge automatically when names differ only by spelling and the HPD business address matches (for example Benhammou/Benhammov). Loose company-name matches (for example 2180 W LLC / 2180 Walton LLC) also merge automatically when the HPD address and officer match. (Bob, Case 5.) Do not pause. Record every automatic merge in the report appendix. Pause when names are only similar, or the address is a postal-address hub. (Bob, Case 4.)
 
 ## Wording by strength
 When strong evidence agrees across independent sources (as in Case 3), state the verdict plainly, link the records, and give the district count (for example "owner is coherent; 2 of 5 buildings are in AD 86"). Hedge in proportion to the evidence, not by habit. (Bob, Case 3.)
 
 ## Negative flags (lower confidence or change the verdict)
-- HDFC, nonprofit, supportive-housing or City/lender owner: pushes toward "network of separate owners".
+- HDFC, nonprofit, supportive-housing or City/lender owner: pushes toward "network of separate owners", or toward the two HDFC verdicts when one HDFC holds every or at least 80% of the district lots.
 - HDFC + LLC co-grantee: unclear structure, so pause for a human.
 - Latest deed contradicts the landlord grouping.
 - Postal-address hub: an address that several possible landlord groups use (for example 66 Mineola Ave, 2751 Grand Concourse). It is not evidence of one owner on its own; treat it as weak unless other sources agree. (Bob, Case 2.)

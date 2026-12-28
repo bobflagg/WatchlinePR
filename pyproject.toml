@@ -1,7 +1,25 @@
 [project]
 name = "watchlinepr"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reviews one Watchline portfolio in an Assembly District and writes an HTML coherence report."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "anthropic",
+    "jinja2",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "neo4j",
+    "psycopg[binary]",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120

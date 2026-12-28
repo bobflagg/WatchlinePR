@@ -1,0 +1,796 @@
+{
+ "portfolio_id": "73276-1",
+ "ad": 86,
+ "expect": {
+  "lots": 3,
+  "landlords": 2,
+  "edges": 1,
+  "in_ad": [
+   "2027910050",
+   "2028090017"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2027910050",
+   "address": "1699 TOPPING AVENUE",
+   "unitsRes": 23,
+   "buildingClass": "D7",
+   "yearBuilt": 2021
+  },
+  {
+   "bbl": "2028090017",
+   "address": "222 ECHO PLACE",
+   "unitsRes": 44,
+   "buildingClass": "D1",
+   "yearBuilt": 2018
+  },
+  {
+   "bbl": "2033110068",
+   "address": "GRAND CONCOURSE",
+   "unitsRes": 32,
+   "buildingClass": "D1",
+   "yearBuilt": 2021
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 86568,
+   "name": "NICOLAS BENHAMMOU",
+   "businessAddress": "262 WEST 38 STREET 307, MANHATTAN NY",
+   "isMasked": false,
+   "bbls": [
+    "2028090017",
+    "2033110068"
+   ]
+  },
+  {
+   "nodeId": 86569,
+   "name": "NICOLAS BENHAMMOV",
+   "businessAddress": "262 WEST 38 STREET 307, MANHATTAN NY",
+   "isMasked": false,
+   "bbls": [
+    "2027910050"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": 86568,
+   "target": 86569,
+   "edgeType": "CONNECTED_BY_ADDRESS",
+   "weight": 2.8,
+   "inWow": true,
+   "inWatchline": true
+  }
+ ],
+ "pluto": [
+  {
+   "bbl": "2027910050",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028090017",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2033110068",
+   "assem_dist": "78"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2027910050",
+   "documentId": "BK_6820036800147",
+   "docType": "DEED",
+   "recordedDate": "1968-06-21",
+   "amount": 0,
+   "grantees": [
+    "AGNES COX",
+    "THEODORE D COX"
+   ],
+   "grantors": [
+    "SANTIAGO LUIS",
+    "SANTIAGO VICTORIA"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "FT_2470005536047",
+   "docType": "DEED",
+   "recordedDate": "1997-03-19",
+   "amount": 0,
+   "grantees": [
+    "FRANK, KEN"
+   ],
+   "grantors": [
+    "COX, THEODORE"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "FT_2260005545026",
+   "docType": "DEED",
+   "recordedDate": "1997-03-26",
+   "amount": 0,
+   "grantees": [
+    "SHETH, SARALA"
+   ],
+   "grantors": [
+    "FRANK, KEN"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "FT_2130007390813",
+   "docType": "DEED",
+   "recordedDate": "2000-11-01",
+   "amount": 0,
+   "grantees": [
+    "CHASE MANHATTAN BANK/AS TRUSTEE OF",
+    "IMC HOME EQUITY LOANTRUST"
+   ],
+   "grantors": [
+    "BASSO, GARY /ESQ/REF.",
+    "CARTER, EFRIM/DEF.",
+    "DONAVIN, ERICK/DEF.",
+    "DOWARD, EMILY/DEF.",
+    "FLAMING, JEROME/DEF.",
+    "JAMISON, LISA/DEF.",
+    "JOHNSON, CERTIS/DEF.",
+    "KARP, JAYSON/DEF.",
+    "NYC ENVIRONMENTAL CONTROL BOARD/DEF.",
+    "NYC ENVIRONMENTAL CONTROL FIRE SAFETY/DEF.",
+    "ROCKSON, DAVID/DEF.",
+    "SHETH, SARALA/DEF.",
+    "STEVENS, PAUL/DEF."
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "FT_2820007596382",
+   "docType": "DEED",
+   "recordedDate": "2001-04-06",
+   "amount": 0,
+   "grantees": [
+    "OVANDO, JOSE",
+    "OVANDO, PATRICIO"
+   ],
+   "grantors": [
+    "WE MANAGEMENT, LLC"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "2004011800223001",
+   "docType": "DEED",
+   "recordedDate": "2004-03-20",
+   "amount": 0,
+   "grantees": [
+    "OVANDO, PATRICIO"
+   ],
+   "grantors": [
+    "OVANDO, JOSE",
+    "OVANDO, PATRICIO"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "2008082601156001",
+   "docType": "DEED",
+   "recordedDate": "2008-09-05",
+   "amount": 149000,
+   "grantees": [
+    "WE MANAGEMENT, LLC"
+   ],
+   "grantors": [
+    "IMC HOME EQUITY LOAN TRUST 1997-3",
+    "THE CHASE MANHATTAN BANK, AS TRUSTEE"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "2008091000467001",
+   "docType": "DEED",
+   "recordedDate": "2008-09-22",
+   "amount": 560000,
+   "grantees": [
+    "OVANDO, JOSE",
+    "OVANDO, MARGARITA",
+    "OVANDO, SANDRA"
+   ],
+   "grantors": [
+    "OVANDO, PATRICIO"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "2017051500393001",
+   "docType": "DEED",
+   "recordedDate": "2017-05-16",
+   "amount": 493000,
+   "grantees": [
+    "MARKET HOLDINGS OF NASSAU, CORP."
+   ],
+   "grantors": [
+    "OVANDO, JOSE",
+    "OVANDO, MARGARITA",
+    "OVANDO, SANDRA"
+   ]
+  },
+  {
+   "bbl": "2027910050",
+   "documentId": "2018032800602001",
+   "docType": "DEED",
+   "recordedDate": "2018-03-30",
+   "amount": 750000,
+   "grantees": [
+    "1699 TOPPING AVENUE LLC"
+   ],
+   "grantors": [
+    "MARKET HOLDINGS OF NASSAU CORP."
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "BK_7220017400565",
+   "docType": "DEED",
+   "recordedDate": "1972-01-20",
+   "amount": 0,
+   "grantees": [
+    "ANNESA CHADENJIAN",
+    "HARRY CHADENJIAN"
+   ],
+   "grantors": [
+    "CHADENJIAN ANNESA"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "BK_7520028800211",
+   "docType": "DEED",
+   "recordedDate": "1975-10-01",
+   "amount": 0,
+   "grantees": [
+    "ALFREDO B VILLACORTA",
+    "BELLA A D H VILLACORTA"
+   ],
+   "grantors": [
+    "CHADIRJIAN ANNESA",
+    "CHADIRJIAN HARRY"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "FT_2790000617579",
+   "docType": "DEED",
+   "recordedDate": "1985-05-22",
+   "amount": 0,
+   "grantees": [
+    "HOLLAND, EDWARD",
+    "JIMENEZ, DANIEL"
+   ],
+   "grantors": [
+    "VILLACORTA, ALFREDOB.",
+    "VILLACORTA, BELLA D.H."
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "FT_2530000741153",
+   "docType": "DEED",
+   "recordedDate": "1989-02-07",
+   "amount": 0,
+   "grantees": [
+    "BERNARD, MARTINO",
+    "ETIENNE, NOLES"
+   ],
+   "grantors": [
+    "HOLLAND, EDWARD",
+    "JIMENEZ, DANIEL"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "FT_2120000876312",
+   "docType": "DEED",
+   "recordedDate": "1993-11-26",
+   "amount": 0,
+   "grantees": [
+    "BERNARD, MARIE JULIEN."
+   ],
+   "grantors": [
+    "BERNARD, MARIE JULIEN.",
+    "BERNARD, MARTINO DR."
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2014031800165001",
+   "docType": "DEED",
+   "recordedDate": "2014-03-21",
+   "amount": 65000,
+   "grantees": [
+    "BERNARD, ADLER CHARLES"
+   ],
+   "grantors": [
+    "ANNEMARIE ETIENNE, SUCCESSOR ADMINISTRATOR"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2014031800165002",
+   "docType": "DEED",
+   "recordedDate": "2014-03-21",
+   "amount": 0,
+   "grantees": [
+    "BERNARD, ADLER CHARLES"
+   ],
+   "grantors": [
+    "BERNARD, MARIE JULIE N"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2014040300411001",
+   "docType": "DEED",
+   "recordedDate": "2014-04-09",
+   "amount": 0,
+   "grantees": [
+    "246 ECHO PLACE, L.L.C."
+   ],
+   "grantors": [
+    "BERNARD, ADLER CHARLES"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2016051300112001",
+   "docType": "DEED",
+   "recordedDate": "2016-05-17",
+   "amount": 620000,
+   "grantees": [
+    "222 ECHO LLC"
+   ],
+   "grantors": [
+    "246 ECHO PLACE LLC"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2016112100396001",
+   "docType": "DEED",
+   "recordedDate": "2016-11-21",
+   "amount": 0,
+   "grantees": [
+    "222 ECHO LLC"
+   ],
+   "grantors": [
+    "222 ECHO LLC"
+   ]
+  },
+  {
+   "bbl": "2028090017",
+   "documentId": "2017090700872001",
+   "docType": "DEED",
+   "recordedDate": "2017-09-12",
+   "amount": 2350000,
+   "grantees": [
+    "222 - 226 ECHO PLACE, LLC"
+   ],
+   "grantors": [
+    "222 ECHO LLC"
+   ]
+  },
+  {
+   "bbl": "2033110068",
+   "documentId": "BK_7120015601579",
+   "docType": "DEED",
+   "recordedDate": "1971-05-28",
+   "amount": 0,
+   "grantees": [
+    "CHARLES V CASTALDO"
+   ],
+   "grantors": [
+    "ANDREA LASALA & SONS INC"
+   ]
+  },
+  {
+   "bbl": "2033110068",
+   "documentId": "BK_8120045400317",
+   "docType": "DEED",
+   "recordedDate": "1981-09-24",
+   "amount": 0,
+   "grantees": [
+    "ANTHONY REALTY CORP",
+    "ASSUMPTION ST"
+   ],
+   "grantors": [
+    "CASTALDO CHARLES",
+    "CASTALDO CHARLES V"
+   ]
+  },
+  {
+   "bbl": "2033110068",
+   "documentId": "FT_2050000629405",
+   "docType": "DEED",
+   "recordedDate": "1985-12-03",
+   "amount": 0,
+   "grantees": [
+    "SORANO, ALBERT M."
+   ],
+   "grantors": [
+    "ASSUMPTION-ST.ANTHONY RL"
+   ]
+  },
+  {
+   "bbl": "2033110068",
+   "documentId": "2016042200777001",
+   "docType": "DEED",
+   "recordedDate": "2016-05-02",
+   "amount": 275000,
+   "grantees": [
+    "3187 GRAND CONCOURSE LLC"
+   ],
+   "grantors": [
+    "SORANO, ALBERT M"
+   ]
+  },
+  {
+   "bbl": "2033110068",
+   "documentId": "2017091800293001",
+   "docType": "DEED",
+   "recordedDate": "2017-09-21",
+   "amount": 900000,
+   "grantees": [
+    "3187 GRAND CONCOURSE AVENUE, LLC"
+   ],
+   "grantors": [
+    "3187 GRAND CONCOURSE LLC"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2027910050",
+   "registrationid": 228676,
+   "lastregistrationdate": "2026-09-02",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1699 TOPPING AVE LLc",
+   "firstname": "NICOLAs",
+   "lastname": "BENHAMMOv",
+   "businesshousenumber": "262",
+   "businessstreetname": "WEST 38TH STREET",
+   "businessapartment": "307",
+   "businesscity": "NEW YORk",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2027910050",
+   "registrationid": 228676,
+   "lastregistrationdate": "2026-09-02",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "1699 TOPPING AVE LLc",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "262",
+   "businessstreetname": "WEST 38TH STREET",
+   "businessapartment": "307",
+   "businesscity": "NEW YORk",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2027910050",
+   "registrationid": 228676,
+   "lastregistrationdate": "2026-09-02",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "NICOLAs",
+   "lastname": "BENHAMMOv",
+   "businesshousenumber": "262",
+   "businessstreetname": "WEST 38TH STREET",
+   "businessapartment": "307",
+   "businesscity": "NEW YORk",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2027910050",
+   "registrationid": 228676,
+   "lastregistrationdate": "2026-09-02",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "JOSe",
+   "lastname": "GIROn",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028090017",
+   "registrationid": 229101,
+   "lastregistrationdate": "2026-09-03",
+   "type": "IndividualOwner",
+   "contactdescription": "INDIV",
+   "corporationname": null,
+   "firstname": "NICOLAS",
+   "lastname": "BENHAMMOU",
+   "businesshousenumber": "262",
+   "businessstreetname": "WEST 38TH",
+   "businessapartment": "307",
+   "businesscity": "New York",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2028090017",
+   "registrationid": 229101,
+   "lastregistrationdate": "2026-09-03",
+   "type": "SiteManager",
+   "contactdescription": "INDIV",
+   "corporationname": null,
+   "firstname": "JOSE",
+   "lastname": "GIRON",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2033110068",
+   "registrationid": 229076,
+   "lastregistrationdate": "2026-09-03",
+   "type": "IndividualOwner",
+   "contactdescription": "INDIV",
+   "corporationname": null,
+   "firstname": "NICOLAS",
+   "lastname": "BENHAMMOU",
+   "businesshousenumber": "262",
+   "businessstreetname": "WEST 38TH",
+   "businessapartment": "307",
+   "businesscity": "New York",
+   "businessstate": "NY",
+   "businesszip": "10018"
+  },
+  {
+   "bbl": "2033110068",
+   "registrationid": 229076,
+   "lastregistrationdate": "2026-09-03",
+   "type": "SiteManager",
+   "contactdescription": "INDIV",
+   "corporationname": null,
+   "firstname": "JOSE",
+   "lastname": "GIRON",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "262 WEST 38 STREET",
+   "nodes": 2,
+   "names": 2,
+   "portfolios": 1,
+   "maskedRows": 0
+  }
+ ],
+ "acris_docs": [],
+ "acris_parties": [],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2004011800223001",
+   "docdate": "2003-10-08"
+  },
+  {
+   "documentid": "2008082601156001",
+   "docdate": "2000-09-13"
+  },
+  {
+   "documentid": "2008091000467001",
+   "docdate": "2008-08-22"
+  },
+  {
+   "documentid": "2014031800165001",
+   "docdate": "2014-03-11"
+  },
+  {
+   "documentid": "2014031800165002",
+   "docdate": "2014-03-11"
+  },
+  {
+   "documentid": "2014040300411001",
+   "docdate": "2014-04-02"
+  },
+  {
+   "documentid": "2016042200777001",
+   "docdate": "2016-04-19"
+  },
+  {
+   "documentid": "2016051300112001",
+   "docdate": "2016-05-04"
+  },
+  {
+   "documentid": "2016112100396001",
+   "docdate": "2016-11-10"
+  },
+  {
+   "documentid": "2017051500393001",
+   "docdate": "2017-05-05"
+  },
+  {
+   "documentid": "2017090700872001",
+   "docdate": "2017-08-30"
+  },
+  {
+   "documentid": "2017091800293001",
+   "docdate": "2017-09-13"
+  },
+  {
+   "documentid": "2018032800602001",
+   "docdate": "2018-03-21"
+  },
+  {
+   "documentid": "BK_6820036800147",
+   "docdate": "1968-06-21"
+  },
+  {
+   "documentid": "BK_7120015601579",
+   "docdate": "1971-05-28"
+  },
+  {
+   "documentid": "BK_7220017400565",
+   "docdate": "1972-01-20"
+  },
+  {
+   "documentid": "BK_7520028800211",
+   "docdate": "1975-10-01"
+  },
+  {
+   "documentid": "BK_8120045400317",
+   "docdate": "1981-09-24"
+  },
+  {
+   "documentid": "FT_2050000629405",
+   "docdate": "1985-11-01"
+  },
+  {
+   "documentid": "FT_2120000876312",
+   "docdate": "1993-05-10"
+  },
+  {
+   "documentid": "FT_2130007390813",
+   "docdate": "2000-09-11"
+  },
+  {
+   "documentid": "FT_2260005545026",
+   "docdate": "1997-02-12"
+  },
+  {
+   "documentid": "FT_2470005536047",
+   "docdate": "1997-01-23"
+  },
+  {
+   "documentid": "FT_2530000741153",
+   "docdate": "1989-01-09"
+  },
+  {
+   "documentid": "FT_2790000617579",
+   "docdate": "1985-05-10"
+  },
+  {
+   "documentid": "FT_2820007596382",
+   "docdate": "2001-03-16"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "NICOLAS BENHAMMOU",
+   "lots": 2
+  },
+  {
+   "name": "NICOLAS BENHAMMOV",
+   "lots": 1
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "1699 TOPPING AVE LLC",
+   "lots": 1
+  },
+  {
+   "name": "JOSE GIRON",
+   "lots": 3
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "1699 TOPPING AVENUE LLC",
+   "dosId": 5860507,
+   "entityType": "FOREIGN LIMITED LIABILITY COMPANY",
+   "jurisdiction": "Delaware",
+   "filingDate": "2020-10-20",
+   "processName": "1699 TOPPING AVENUE, LLC",
+   "processAddress": "3333 HENRY HUDSON PARKWAY",
+   "processAddressEntities": 71
+  },
+  {
+   "nameKey": "222 - 226 ECHO PLACE LLC",
+   "dosId": 5354013,
+   "entityType": "FOREIGN LIMITED LIABILITY COMPANY",
+   "jurisdiction": "Delaware",
+   "filingDate": "2018-06-06",
+   "processName": "222 - 226 ECHO PLACE, LLC",
+   "processAddress": "157 Columbus Avenue",
+   "processAddressEntities": 30
+  },
+  {
+   "nameKey": "222 ECHO LLC",
+   "dosId": 4936140,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2016-04-25",
+   "processName": "BORIS BABAKHANOV",
+   "processAddress": "185-08 UNION TPKE",
+   "processAddressEntities": 14
+  },
+  {
+   "nameKey": "246 ECHO PLACE LLC",
+   "dosId": 3211144,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2005-05-27",
+   "processName": "246 ECHO PLACE, L.L.C.",
+   "processAddress": "363 GATES AVENUE",
+   "processAddressEntities": 1
+  },
+  {
+   "nameKey": "3187 GRAND CONCOURSE AVENUE LLC",
+   "dosId": 5772591,
+   "entityType": "FOREIGN LIMITED LIABILITY COMPANY",
+   "jurisdiction": "Delaware",
+   "filingDate": "2020-06-23",
+   "processName": "3187 GRAND CONCOURSE AVENUE, LLC",
+   "processAddress": "3333 HENRY HUDSON PARKWAY",
+   "processAddressEntities": 71
+  },
+  {
+   "nameKey": "3187 GRAND CONCOURSE LLC",
+   "dosId": 4915463,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2016-03-18",
+   "processName": "3187 GRAND CONCROUSE LLC",
+   "processAddress": "21 WEST 39TH, 5TH FLOOR",
+   "processAddressEntities": 2
+  },
+  {
+   "nameKey": "WE MANAGEMENT LLC",
+   "dosId": 2450453,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "1999-12-16",
+   "processName": "LEONARD M. RIDINI, JR., ESQ.",
+   "processAddress": "SUITE 430",
+   "processAddressEntities": 2
+  }
+ ]
+}

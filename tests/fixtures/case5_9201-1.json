@@ -1,0 +1,1438 @@
+{
+ "portfolio_id": "9201-1",
+ "ad": 86,
+ "expect": {
+  "lots": 5,
+  "landlords": 1,
+  "edges": 0,
+  "in_ad": [
+   "2031560049",
+   "2031810008",
+   "2031810042"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2031560049",
+   "address": "2072 ANTHONY AVE",
+   "unitsRes": 111,
+   "buildingClass": "D1",
+   "yearBuilt": 2022
+  },
+  {
+   "bbl": "2031810008",
+   "address": "WALTON AVENUE",
+   "unitsRes": 94,
+   "buildingClass": "D1",
+   "yearBuilt": 2022
+  },
+  {
+   "bbl": "2031810042",
+   "address": "2183 MORRIS AVENUE",
+   "unitsRes": 60,
+   "buildingClass": "D1",
+   "yearBuilt": 2022
+  },
+  {
+   "bbl": "2033100074",
+   "address": "3001 GRAND CONCOURSE",
+   "unitsRes": 44,
+   "buildingClass": "D3",
+   "yearBuilt": 2022
+  },
+  {
+   "bbl": "2033210065",
+   "address": "3053 VILLA AVENUE",
+   "unitsRes": 43,
+   "buildingClass": "D7",
+   "yearBuilt": 2018
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 10186,
+   "name": "ARBEN MITAJ",
+   "businessAddress": "1245 51 STREET, BROOKLYN NY",
+   "isMasked": true,
+   "bbls": [
+    "2031560049",
+    "2031810008",
+    "2031810042",
+    "2033100074",
+    "2033210065"
+   ]
+  }
+ ],
+ "edges": [],
+ "pluto": [
+  {
+   "bbl": "2031560049",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031810008",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031810042",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2033100074",
+   "assem_dist": "78"
+  },
+  {
+   "bbl": "2033210065",
+   "assem_dist": "78"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2031560049",
+   "documentId": "BK_7020014501273",
+   "docType": "DEED",
+   "recordedDate": "1970-12-09",
+   "amount": 0,
+   "grantees": [
+    "FIRST MET REALTY CORP"
+   ],
+   "grantors": [
+    "RUDY DAVID",
+    "RUDY ZELDA"
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "BK_7120015001766",
+   "docType": "DEED",
+   "recordedDate": "1971-02-26",
+   "amount": 0,
+   "grantees": [
+    "CARMEN STELLA",
+    "JOSE R STELLA"
+   ],
+   "grantors": [
+    "FIRST MET REALTY CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "FT_2900004334090",
+   "docType": "DEED",
+   "recordedDate": "1994-07-06",
+   "amount": 0,
+   "grantees": [
+    "STELLA, JOSE R"
+   ],
+   "grantors": [
+    "STELLA, CARMEN",
+    "STELLA, JOSE"
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "2006061502955001",
+   "docType": "DEED",
+   "recordedDate": "2006-07-01",
+   "amount": 445200,
+   "grantees": [
+    "GUILLERMO, JORGE"
+   ],
+   "grantors": [
+    "STELLA, JOSE R"
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "2008120400569001",
+   "docType": "DEED",
+   "recordedDate": "2008-12-15",
+   "amount": 245000,
+   "grantees": [
+    "NY REALTY PRO INC."
+   ],
+   "grantors": [
+    "GUILLERMO, JORGE"
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "2009081000237002",
+   "docType": "DEED",
+   "recordedDate": "2009-08-12",
+   "amount": 430000,
+   "grantees": [
+    "MATOS, HECTOR"
+   ],
+   "grantors": [
+    "NY REALTY PRO INC."
+   ]
+  },
+  {
+   "bbl": "2031560049",
+   "documentId": "2020091400788001",
+   "docType": "DEED",
+   "recordedDate": "2020-09-18",
+   "amount": 1150000,
+   "grantees": [
+    "2072 ANTHONY LLC"
+   ],
+   "grantors": [
+    "MATOS, HECTOR"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "BK_7220019000736",
+   "docType": "DEED",
+   "recordedDate": "1972-08-30",
+   "amount": 0,
+   "grantees": [
+    "LAWRENCE STRAUSS",
+    "M SOPHER & CO",
+    "MICHAEL SCHMELZER"
+   ],
+   "grantors": [
+    "CHIAPPE EMILIA ADM OF"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "BK_7220019000738",
+   "docType": "DEED",
+   "recordedDate": "1972-08-30",
+   "amount": 0,
+   "grantees": [
+    "LAWRENCE STRAUSS",
+    "M SOPHER & CO",
+    "MICHAEL SCHMELZER"
+   ],
+   "grantors": [
+    "CHIAPPE PHILLIP"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "BK_7320021300063",
+   "docType": "DEED",
+   "recordedDate": "1973-06-28",
+   "amount": 0,
+   "grantees": [
+    "TULINDA REALTY CORP"
+   ],
+   "grantors": [
+    "M SOPHUR & CO",
+    "SCHMELZER MICHAEL",
+    "STRAUSS LAWRENCE"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "BK_7620029501767",
+   "docType": "DEED",
+   "recordedDate": "1976-01-05",
+   "amount": 0,
+   "grantees": [
+    "EDWARD ATLAS"
+   ],
+   "grantors": [
+    "TULINDA REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "FT_2540000659054",
+   "docType": "DEED",
+   "recordedDate": "1986-10-31",
+   "amount": 0,
+   "grantees": [
+    "2180 WALTON AVE INC."
+   ],
+   "grantors": [
+    "ATLAS, EDWARD"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "FT_2450006691345",
+   "docType": "DEED",
+   "recordedDate": "1999-07-23",
+   "amount": 0,
+   "grantees": [
+    "MORRIS WALTON OWNERSLLC"
+   ],
+   "grantors": [
+    "2181 MORRIS AVENUE INC."
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "2023072800491001",
+   "docType": "DEED",
+   "recordedDate": "2023-08-16",
+   "amount": 7000000,
+   "grantees": [
+    "2180 WALTON LLC"
+   ],
+   "grantors": [
+    "MORRIS WALTON OWNERS LLC"
+   ]
+  },
+  {
+   "bbl": "2031810008",
+   "documentId": "2023072800491003",
+   "docType": "DEED",
+   "recordedDate": "2023-08-16",
+   "amount": 0,
+   "grantees": [
+    "2180 W LLC"
+   ],
+   "grantors": [
+    "2180 WALTON LLC"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_6620001000225",
+   "docType": "DEED",
+   "recordedDate": "1966-01-24",
+   "amount": 0,
+   "grantees": [
+    "EMILIA CHIAPPE"
+   ],
+   "grantors": [
+    "WOOLSTON ROSINA B"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_7220019000748",
+   "docType": "DEED",
+   "recordedDate": "1972-08-30",
+   "amount": 0,
+   "grantees": [
+    "LAWRENCE STRAUSS",
+    "M SOPHER & CO",
+    "MICHAEL SCHMELZER"
+   ],
+   "grantors": [
+    "CHIAPPE EMILIA ADM OF"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_7220019000750",
+   "docType": "DEED",
+   "recordedDate": "1972-08-30",
+   "amount": 0,
+   "grantees": [
+    "LAWRENCE STRAUSS",
+    "M SOPHER & CO",
+    "MICHAEL SCHMELZER"
+   ],
+   "grantors": [
+    "CHIAPPE PHILLIP"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_7320021300093",
+   "docType": "DEED",
+   "recordedDate": "1973-06-28",
+   "amount": 0,
+   "grantees": [
+    "TULINDA REALTY CORP"
+   ],
+   "grantors": [
+    "M SOPHER & CO",
+    "SCHMELZER MICHAEL",
+    "STRAUSS LAWRENCE"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_7320021900523",
+   "docType": "DEED",
+   "recordedDate": "1973-08-17",
+   "amount": 0,
+   "grantees": [
+    "JOSE M BURGOS"
+   ],
+   "grantors": [
+    "TULINDA REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "BK_7520029301222",
+   "docType": "DEED",
+   "recordedDate": "1975-12-04",
+   "amount": 0,
+   "grantees": [
+    "EDWARD ATLAS"
+   ],
+   "grantors": [
+    "BURGOS JOSE M"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "FT_2550000659055",
+   "docType": "DEED",
+   "recordedDate": "1986-10-31",
+   "amount": 0,
+   "grantees": [
+    "2183 MORRIS AVE INC."
+   ],
+   "grantors": [
+    "ATLAS, EDWARD"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "FT_2460006115046",
+   "docType": "DEED",
+   "recordedDate": "1998-06-30",
+   "amount": 0,
+   "grantees": [
+    "PENA, MANUEL"
+   ],
+   "grantors": [
+    "2183 MORRIS AVENUE INC."
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "2006120500904002",
+   "docType": "DEED",
+   "recordedDate": "2006-12-11",
+   "amount": 219000,
+   "grantees": [
+    "MORRIS WALTON OWNERS, LLC"
+   ],
+   "grantors": [
+    "PENA, JOSELIN",
+    "PENA, MANUEL"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "2023072800491001",
+   "docType": "DEED",
+   "recordedDate": "2023-08-16",
+   "amount": 7000000,
+   "grantees": [
+    "2180 WALTON LLC"
+   ],
+   "grantors": [
+    "MORRIS WALTON OWNERS LLC"
+   ]
+  },
+  {
+   "bbl": "2031810042",
+   "documentId": "2023072800491004",
+   "docType": "DEED",
+   "recordedDate": "2023-08-16",
+   "amount": 0,
+   "grantees": [
+    "2183 M LLC"
+   ],
+   "grantors": [
+    "2180 WALTON LLC"
+   ]
+  },
+  {
+   "bbl": "2033100074",
+   "documentId": "2014072901350001",
+   "docType": "DEED",
+   "recordedDate": "2014-08-08",
+   "amount": 600000,
+   "grantees": [
+    "3003 GRAND CONCOURSE REALTY LLC"
+   ],
+   "grantors": [
+    "DAVID L. LAVAN, AS EXECUTOR",
+    "ESTATE OF MARY F. REILLY"
+   ]
+  },
+  {
+   "bbl": "2033100074",
+   "documentId": "2021032200119001",
+   "docType": "DEED",
+   "recordedDate": "2021-03-24",
+   "amount": 1200000,
+   "grantees": [
+    "3001 LLC"
+   ],
+   "grantors": [
+    "3003 GRAND CONCOURSE REALTY LLC"
+   ]
+  },
+  {
+   "bbl": "2033100074",
+   "documentId": "2025020600695001",
+   "docType": "DEED",
+   "recordedDate": "2025-02-07",
+   "amount": 0,
+   "grantees": [
+    "3001 A LLC"
+   ],
+   "grantors": [
+    "3001 LLC"
+   ]
+  },
+  {
+   "bbl": "2033210065",
+   "documentId": "FT_2330000591633",
+   "docType": "DEED",
+   "recordedDate": "1984-03-12",
+   "amount": 0,
+   "grantees": [
+    "TUFFY, ANTHONY",
+    "TUFFY, DYMPNA"
+   ],
+   "grantors": [
+    "MASTROLIA, ARTHUR"
+   ]
+  },
+  {
+   "bbl": "2033210065",
+   "documentId": "FT_2820000672682",
+   "docType": "DEED",
+   "recordedDate": "1987-03-11",
+   "amount": 0,
+   "grantees": [
+    "MASSA, JANIS"
+   ],
+   "grantors": [
+    "TUFFY, ANTHONY",
+    "TUFFY, DYMPNA"
+   ]
+  },
+  {
+   "bbl": "2033210065",
+   "documentId": "FT_2900006667390",
+   "docType": "DEED",
+   "recordedDate": "1999-07-06",
+   "amount": 0,
+   "grantees": [
+    "WASHINGTON, AVA"
+   ],
+   "grantors": [
+    "MASSA, JANIS"
+   ]
+  },
+  {
+   "bbl": "2033210065",
+   "documentId": "2015060400226001",
+   "docType": "DEED",
+   "recordedDate": "2015-06-09",
+   "amount": 162000,
+   "grantees": [
+    "4259 CARPENTER AVENUE, LLC"
+   ],
+   "grantors": [
+    "WASHINGTON, AVA"
+   ]
+  },
+  {
+   "bbl": "2033210065",
+   "documentId": "2015100800553001",
+   "docType": "DEED",
+   "recordedDate": "2015-11-16",
+   "amount": 335000,
+   "grantees": [
+    "EURO-TECH DEVELOPERS LLC"
+   ],
+   "grantors": [
+    "4259 CARPENTER AVENUE,LLC"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2031560049",
+   "registrationid": 229004,
+   "lastregistrationdate": "2026-08-29",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "2072 Anthony LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031560049",
+   "registrationid": 229004,
+   "lastregistrationdate": "2026-08-29",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Arben",
+   "lastname": "Mitaj",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031560049",
+   "registrationid": 229004,
+   "lastregistrationdate": "2026-08-29",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Eli",
+   "lastname": "Fisher",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810008",
+   "registrationid": 229300,
+   "lastregistrationdate": "2026-08-29",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "2180 W LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810008",
+   "registrationid": 229300,
+   "lastregistrationdate": "2026-08-29",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Arben",
+   "lastname": "Mitaj",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810008",
+   "registrationid": 229300,
+   "lastregistrationdate": "2026-08-29",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Eli",
+   "lastname": "Fisher",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810042",
+   "registrationid": 229137,
+   "lastregistrationdate": "2026-08-29",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "2183 M LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810042",
+   "registrationid": 229137,
+   "lastregistrationdate": "2026-08-29",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Arben",
+   "lastname": "Mitaj",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2031810042",
+   "registrationid": 229137,
+   "lastregistrationdate": "2026-08-29",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Mayer",
+   "lastname": "Kaufman",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033100074",
+   "registrationid": 229071,
+   "lastregistrationdate": "2026-08-29",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "3001 LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033100074",
+   "registrationid": 229071,
+   "lastregistrationdate": "2026-08-29",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Mayer",
+   "lastname": "Kaufman",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033100074",
+   "registrationid": 229071,
+   "lastregistrationdate": "2026-08-29",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Arben",
+   "lastname": "Mitaj",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033210065",
+   "registrationid": 228288,
+   "lastregistrationdate": "2026-08-29",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "EURO-TECH DEVELOPERS, LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033210065",
+   "registrationid": 228288,
+   "lastregistrationdate": "2026-08-29",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Arben",
+   "lastname": "Mitaj",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  },
+  {
+   "bbl": "2033210065",
+   "registrationid": 228288,
+   "lastregistrationdate": "2026-08-29",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "Mayer",
+   "lastname": "Kaufman",
+   "businesshousenumber": "1245",
+   "businessstreetname": "51ST STREET",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11219"
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "1245 51 STREET",
+   "nodes": 42,
+   "names": 38,
+   "portfolios": 36,
+   "maskedRows": 38
+  }
+ ],
+ "acris_docs": [
+  {
+   "documentid": "2014050200566003",
+   "doctype": "MTGE",
+   "docdate": "2014-04-09",
+   "docamount": 608279,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2014050200566004",
+   "doctype": "AGMT",
+   "docdate": "2014-04-09",
+   "docamount": 1200000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2014050200566005",
+   "doctype": "AL&R",
+   "docdate": "2014-04-09",
+   "docamount": 1200000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2014050200566006",
+   "doctype": "SPRD",
+   "docdate": "2014-04-09",
+   "docamount": 1200000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2015050500558001",
+   "doctype": "ASST",
+   "docdate": "2015-03-31",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2015050500622001",
+   "doctype": "AALR",
+   "docdate": "2015-03-31",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2019042400853001",
+   "doctype": "MTGE",
+   "docdate": "2019-04-19",
+   "docamount": 3000000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2019042400853003",
+   "doctype": "SAT",
+   "docdate": "2019-04-18",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2020083100077001",
+   "doctype": "MTGE",
+   "docdate": "2020-08-20",
+   "docamount": 300000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2021040800921003",
+   "doctype": "AGMT",
+   "docdate": "2021-03-23",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2021040800921004",
+   "doctype": "AGMT",
+   "docdate": "2021-03-23",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2022012600461001",
+   "doctype": "ASST",
+   "docdate": "2021-12-27",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2022012600461002",
+   "doctype": "ASST",
+   "docdate": "2021-12-27",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2022012600461003",
+   "doctype": "MTGE",
+   "docdate": "2021-12-28",
+   "docamount": 500000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2022012600461004",
+   "doctype": "AGMT",
+   "docdate": "2021-12-28",
+   "docamount": 3800000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2022012600461005",
+   "doctype": "AGMT",
+   "docdate": "2021-12-28",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2023072800491005",
+   "doctype": "ASST",
+   "docdate": "2023-07-27",
+   "docamount": 0,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  },
+  {
+   "documentid": "2023072800491006",
+   "doctype": "AGMT",
+   "docdate": "2023-07-27",
+   "docamount": 3800000,
+   "bbls": [
+    "2031810008",
+    "2031810042"
+   ]
+  }
+ ],
+ "acris_parties": [
+  {
+   "documentid": "2014050200566003",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2014050200566003",
+   "partytype": 2,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2014050200566004",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2014050200566004",
+   "partytype": 2,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2014050200566005",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2014050200566005",
+   "partytype": 2,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2014050200566006",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2014050200566006",
+   "partytype": 2,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2015050500558001",
+   "partytype": 1,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2015050500558001",
+   "partytype": 2,
+   "name": "ESQUIRE BANK"
+  },
+  {
+   "documentid": "2015050500622001",
+   "partytype": 1,
+   "name": "CROSS RIVER BANK"
+  },
+  {
+   "documentid": "2015050500622001",
+   "partytype": 2,
+   "name": "ESQUIRE BANK"
+  },
+  {
+   "documentid": "2019042400853001",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2019042400853001",
+   "partytype": 2,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2019042400853003",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2019042400853003",
+   "partytype": 2,
+   "name": "ESQUIRE BANK"
+  },
+  {
+   "documentid": "2020083100077001",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2020083100077001",
+   "partytype": 2,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2021040800921003",
+   "partytype": 1,
+   "name": "2180 WALTON LLC"
+  },
+  {
+   "documentid": "2021040800921003",
+   "partytype": 2,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2021040800921004",
+   "partytype": 1,
+   "name": "2180 WALTON LLC"
+  },
+  {
+   "documentid": "2021040800921004",
+   "partytype": 2,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2022012600461001",
+   "partytype": 1,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2022012600461001",
+   "partytype": 2,
+   "name": "STEARN BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2022012600461002",
+   "partytype": 1,
+   "name": "GRANDE PREZZO LLC"
+  },
+  {
+   "documentid": "2022012600461002",
+   "partytype": 2,
+   "name": "STEARN BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2022012600461003",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2022012600461003",
+   "partytype": 2,
+   "name": "STEARN BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2022012600461004",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2022012600461004",
+   "partytype": 2,
+   "name": "STEARN BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2022012600461005",
+   "partytype": 1,
+   "name": "MORRIS WALTON OWNERS LLC"
+  },
+  {
+   "documentid": "2022012600461005",
+   "partytype": 2,
+   "name": "STEARN BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2023072800491005",
+   "partytype": 1,
+   "name": "STEARNS BANK NATIONAL ASSOCIATION"
+  },
+  {
+   "documentid": "2023072800491005",
+   "partytype": 2,
+   "name": "PONCE BANK"
+  },
+  {
+   "documentid": "2023072800491006",
+   "partytype": 1,
+   "name": "2180 W LLC"
+  },
+  {
+   "documentid": "2023072800491006",
+   "partytype": 1,
+   "name": "2183 M LLC"
+  },
+  {
+   "documentid": "2023072800491006",
+   "partytype": 2,
+   "name": "PONCE BANK"
+  }
+ ],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2006061502955001",
+   "docdate": "2006-06-13"
+  },
+  {
+   "documentid": "2006120500904002",
+   "docdate": "2006-11-30"
+  },
+  {
+   "documentid": "2008120400569001",
+   "docdate": "2008-11-13"
+  },
+  {
+   "documentid": "2009081000237002",
+   "docdate": "2009-08-04"
+  },
+  {
+   "documentid": "2014072901350001",
+   "docdate": "2014-07-24"
+  },
+  {
+   "documentid": "2015060400226001",
+   "docdate": "2015-05-28"
+  },
+  {
+   "documentid": "2015100800553001",
+   "docdate": "2015-09-28"
+  },
+  {
+   "documentid": "2020091400788001",
+   "docdate": "2020-09-03"
+  },
+  {
+   "documentid": "2021032200119001",
+   "docdate": "2021-03-10"
+  },
+  {
+   "documentid": "2023072800491001",
+   "docdate": "2023-07-27"
+  },
+  {
+   "documentid": "2023072800491003",
+   "docdate": "2023-07-27"
+  },
+  {
+   "documentid": "2023072800491004",
+   "docdate": "2023-07-27"
+  },
+  {
+   "documentid": "2025020600695001",
+   "docdate": "2025-01-23"
+  },
+  {
+   "documentid": "BK_6620001000225",
+   "docdate": "1966-01-24"
+  },
+  {
+   "documentid": "BK_7020014501273",
+   "docdate": "1970-12-09"
+  },
+  {
+   "documentid": "BK_7120015001766",
+   "docdate": "1971-02-26"
+  },
+  {
+   "documentid": "BK_7220019000736",
+   "docdate": "1972-08-30"
+  },
+  {
+   "documentid": "BK_7220019000738",
+   "docdate": "1972-08-30"
+  },
+  {
+   "documentid": "BK_7220019000748",
+   "docdate": "1972-08-30"
+  },
+  {
+   "documentid": "BK_7220019000750",
+   "docdate": "1972-08-30"
+  },
+  {
+   "documentid": "BK_7320021300063",
+   "docdate": "1973-06-28"
+  },
+  {
+   "documentid": "BK_7320021300093",
+   "docdate": "1973-06-28"
+  },
+  {
+   "documentid": "BK_7320021900523",
+   "docdate": "1973-08-17"
+  },
+  {
+   "documentid": "BK_7520029301222",
+   "docdate": "1975-12-04"
+  },
+  {
+   "documentid": "BK_7620029501767",
+   "docdate": "1976-01-05"
+  },
+  {
+   "documentid": "FT_2330000591633",
+   "docdate": "1984-02-13"
+  },
+  {
+   "documentid": "FT_2450006691345",
+   "docdate": "1999-06-10"
+  },
+  {
+   "documentid": "FT_2460006115046",
+   "docdate": "1998-04-09"
+  },
+  {
+   "documentid": "FT_2540000659054",
+   "docdate": "1986-09-18"
+  },
+  {
+   "documentid": "FT_2550000659055",
+   "docdate": "1986-09-18"
+  },
+  {
+   "documentid": "FT_2820000672682",
+   "docdate": "1986-12-23"
+  },
+  {
+   "documentid": "FT_2900004334090",
+   "docdate": "1994-04-06"
+  },
+  {
+   "documentid": "FT_2900006667390",
+   "docdate": "1999-03-23"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "ARBEN MITAJ",
+   "lots": 6
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "ELI FISHER",
+   "lots": 90
+  },
+  {
+   "name": "MAYER KAUFMAN",
+   "lots": 23
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "2072 ANTHONY LLC",
+   "dosId": 5508393,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2019-03-07",
+   "processName": "2072 ANTHONY LLC",
+   "processAddress": "1516 HAWTHORNE STREET",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "2180 W LLC",
+   "dosId": 6512227,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2022-06-15",
+   "processName": "2180 W LLC",
+   "processAddress": "1516 Hawthorne Street",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "2180 WALTON LLC",
+   "dosId": 5952944,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2021-03-02",
+   "processName": "2180 WALTON LLC",
+   "processAddress": "1516 HAWTHORNE STREET",
+   "processAddressEntities": 1
+  },
+  {
+   "nameKey": "2183 M LLC",
+   "dosId": 6512228,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2022-06-15",
+   "processName": "2183 M LLC",
+   "processAddress": "1516 Hawthorne Street",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "3001 A LLC",
+   "dosId": 7405068,
+   "entityType": "FOREIGN LIMITED LIABILITY COMPANY",
+   "jurisdiction": "Delaware",
+   "filingDate": "2024-08-23",
+   "processName": "3001 A LLC",
+   "processAddress": "1516 hawthorne street",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "3001 LLC",
+   "dosId": 5715067,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2020-02-25",
+   "processName": "3001 LLC",
+   "processAddress": "1516 Hawthorne Street",
+   "processAddressEntities": 8
+  },
+  {
+   "nameKey": "3003 GRAND CONCOURSE REALTY LLC",
+   "dosId": 4523554,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2014-02-03",
+   "processName": "C/O RAYMOND IRYAMI LAW FIRM",
+   "processAddress": "305 Madison Ave",
+   "processAddressEntities": 63
+  },
+  {
+   "nameKey": "4259 CARPENTER AVENUE LLC",
+   "dosId": 4663490,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2014-11-07",
+   "processName": "CRISTINE NORDQUIST",
+   "processAddress": "229 WINDING BROOK ROAD",
+   "processAddressEntities": 3
+  },
+  {
+   "nameKey": "EURO-TECH DEVELOPERS LLC",
+   "dosId": 4794094,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2015-07-23",
+   "processName": "EURO-TECH DEVELOPERS LLC",
+   "processAddress": "1516 HAWTHORNE ST. PH",
+   "processAddressEntities": 1
+  },
+  {
+   "nameKey": "MORRIS WALTON OWNERS LLC",
+   "dosId": 2384858,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "1999-06-03",
+   "processName": "C/O BARRY LEON",
+   "processAddress": "326 LINDEN PLACE",
+   "processAddressEntities": 11
+  },
+  {
+   "nameKey": "NY REALTY PRO INC",
+   "dosId": 3737197,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "2008-10-29",
+   "processName": "NY REALTY PRO INC.",
+   "processAddress": "1899 CROTONA AVENUE",
+   "processAddressEntities": 1
+  }
+ ]
+}

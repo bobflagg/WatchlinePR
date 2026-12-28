@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio review {{ portfolio_id }}, Assembly District {{ ad }}</title>
+<style>
+  :root { --ink:#18181b; --muted:#52525b; --line:#d4d4d8; --soft:#f4f4f5; --accent:#0f766e; --warn:#92400e; --warnbg:#fffbeb; }
+  * { box-sizing: border-box; }
+  body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); margin: 0; background: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; border-bottom: 2px solid var(--line); padding-bottom: 4px; }
+  .sub { color: var(--muted); margin: 0; }
+  .verdict { border: 2px solid var(--accent); border-radius: 10px; padding: 14px 16px; margin-top: 18px; }
+  .verdict .label { font-size: 1.35rem; font-weight: 700; margin: 0; }
+  .verdict .conf { display: inline-block; background: var(--soft); border-radius: 999px; padding: 2px 10px; font-size: .85rem; margin: 6px 0; }
+  .verdict p { margin: 8px 0 0; }
+  ul.reasons { padding-left: 20px; } ul.reasons li { margin: 6px 0; }
+  a.cite { font-size: .75rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; white-space: nowrap; }
+  .box { background: var(--warnbg); border: 1px solid #f59e0b; border-radius: 10px; padding: 8px 16px 8px 8px; }
+  .box ul { padding-left: 24px; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--soft); position: sticky; top: 0; }
+  td.n { text-align: right; }
+  .small { font-size: .85rem; color: var(--muted); }
+  details { margin: 10px 0; } summary { cursor: pointer; font-weight: 600; }
+  pre { background: var(--soft); padding: 8px; overflow-x: auto; font-size: .78rem; white-space: pre-wrap; }
+  .notice { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 32px; padding-top: 10px; }
+  @media print { details { display: block; } details > summary { display: none; } a.cite { border: 0; } main { padding: 0; } th { position: static; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Portfolio review: {{ portfolio_id }} in Assembly District {{ ad }}</h1>
+  <p class="sub">{{ scope_sentence }} Prepared {{ date }}.</p>
+
+  <section class="verdict" aria-labelledby="verdict">
+    <p class="label" id="verdict">{{ verdict.label }}</p>
+    <span class="conf">{{ confidence }}</span>
+    {% if verdict.level %}<span class="conf">Level {{ verdict.level }} of 4 (5 = nothing found)</span>{% endif %}
+    {% if verdict.party %}<p class="small">Who the buildings share: {{ verdict.party }}</p>{% endif %}
+    {% if verdict.timing %}<p class="small">{{ verdict.timing }}</p>{% endif %}
+    <p>{{ verdict.detail }}</p>
+    {% if verdict.level %}<details><summary>The scale</summary>
+      <ol class="small">{% for n, name in level_scale %}<li{% if n == verdict.level %}><strong>{{ name }}</strong> (this review){% else %}>{{ name }}{% endif %}</li>{% endfor %}</ol>
+    </details>{% endif %}
+  </section>
+
+  {% if flags %}
+  <h2>Listed separately</h2>
+  {% for kind, rows in flags %}
+    <p><strong>{{ kind }}</strong> ({{ rows|length }}):
+      {% for r in rows %}{{ r.address }}{% if r.owner %} ({{ r.owner }}){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}</p>
+  {% endfor %}
+  {% endif %}
+
+  <h2>Why</h2>
+  {% if reasons %}
+  <ul class="reasons">
+    {% for s in reasons %}<li>{{ s.text }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
+  </ul>
+  {% else %}
+  <p class="small">No supported reasons could be written for this report. See the evidence list in the appendix.</p>
+  {% endif %}
+
+  <h2>Link map</h2>
+  <p class="small">People, owner companies and registered agents for the buildings in the district. A line means they share at least one building. Owner boxes and their lines are colored by deed group when the latest deeds split the buildings into groups. Point at an owner box to highlight its lines.</p>
+  {{ link_map|safe }}
+
+  <h2>{% if context_buildings or verdict.level %}Buildings in this cluster{% else %}Buildings in the district{% endif %} ({{ buildings|length }})</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Address</th><th>Units</th><th>Latest deed owner</th><th>Deed signed</th><th>Deed recorded</th><th>Owner type</th><th>Owner listed by HPD</th></tr></thead>
+    <tbody>
+    {% for b in buildings %}
+      <tr><td>{{ b.address }}</td><td class="n">{{ b.units }}</td><td>{{ b.owner }}</td><td>{{ b.signed }}</td><td>{{ b.owner_date }}</td><td>{{ b.owner_type }}</td><td>{{ b.hpd_owner }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+
+  {% if context_buildings %}
+  <details><summary>Other district buildings in this portfolio, shown as context ({{ context_buildings|length }})</summary>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Address</th><th>Units</th><th>Latest deed owner</th><th>Deed signed</th><th>Deed recorded</th><th>Owner type</th><th>Owner listed by HPD</th></tr></thead>
+    <tbody>{% for b in context_buildings %}
+      <tr><td>{{ b.address }}</td><td class="n">{{ b.units }}</td><td>{{ b.owner }}</td><td>{{ b.signed }}</td><td>{{ b.owner_date }}</td><td>{{ b.owner_type }}</td><td>{{ b.hpd_owner }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  </details>
+  {% endif %}
+
+  <h2>What we couldn't confirm</h2>
+  <div class="box">
+    <ul>
+    {% for s in unconfirmed %}<li>{{ s.text }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
+    </ul>
+  </div>
+
+  <h2>Appendix</h2>
+  {% if answers %}
+  <h3>Choices a person made</h3>
+  <ul>{% for a in answers %}<li>{{ a.claim }}<a class="cite" href="#{{ a.id }}">{{ a.id }}</a></li>{% endfor %}</ul>
+  {% endif %}
+  {% if merges %}
+  <h3>Names treated as the same</h3>
+  <ul>{% for m in merges %}<li>{{ m.claim }}<a class="cite" href="#{{ m.id }}">{{ m.id }}</a></li>{% endfor %}</ul>
+  {% endif %}
+  <h3>Data dates</h3>
+  <ul>{% for name, (first, last) in dates %}<li>{{ name }}: records from {{ first }} to {{ last }}</li>{% endfor %}</ul>
+  <h3>Sources</h3>
+  <ul>{% for s in sources %}<li>{{ s }}</li>{% endfor %}</ul>
+  {% if dropped %}
+  <details><summary>Sentences removed by the checker ({{ dropped|length }})</summary>
+    <ul>{% for d in dropped %}<li>{{ d.text }} <span class="small">({{ d.problems|join('; ') }})</span></li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+  <details><summary>Evidence list ({{ evidence|length }} items)</summary>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Id</th><th>Kind</th><th>Strength</th><th>What it says</th><th>Source</th><th>Date</th></tr></thead>
+      <tbody>{% for i in evidence %}
+        <tr id="{{ i.id }}"><td>{{ i.id }}</td><td>{{ i.kind }}</td><td>{{ i.tier }}</td><td>{{ i.claim }}</td><td>{{ i.source }}</td><td>{{ i.source_date or '' }}</td></tr>
+      {% endfor %}</tbody>
+    </table></div>
+  </details>
+  <details><summary>Queries ({{ queries|length }})</summary>
+    {% for qid, text in queries %}<p class="small">{{ qid }}</p><pre>{{ text }}</pre>{% endfor %}
+  </details>
+
+  <p class="notice">This review points to leads; it does not prove who owns or controls a building. It uses public records (HPD registrations, ACRIS deeds and loans, PLUTO) and an automated grouping of landlord records. Records can be out of date or wrong. Verify before acting.</p>
+</main>
+</body>
+</html>

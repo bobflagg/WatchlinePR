@@ -11,3 +11,8 @@ wheels/
 
 # Credentials
 .env
+
+# Run output
+*.sqlite
+*.sqlite3
+runs/

@@ -1,0 +1,1720 @@
+{
+ "portfolio_id": "67848-1",
+ "ad": 86,
+ "expect": {
+  "lots": 5,
+  "landlords": 1,
+  "edges": 0,
+  "in_ad": [
+   "2027990014",
+   "2028050051"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2024390030",
+   "address": "1242 MORRIS AVENUE",
+   "unitsRes": 12,
+   "buildingClass": "C1",
+   "yearBuilt": 1916
+  },
+  {
+   "bbl": "2027990014",
+   "address": "1756 TOPPING AVENUE",
+   "unitsRes": 6,
+   "buildingClass": "C2",
+   "yearBuilt": 1907
+  },
+  {
+   "bbl": "2028050051",
+   "address": "1895 GRAND CONCOURSE",
+   "unitsRes": 21,
+   "buildingClass": "C1",
+   "yearBuilt": 1916
+  },
+  {
+   "bbl": "2028190051",
+   "address": "1515 SELWYN AVENUE",
+   "unitsRes": 48,
+   "buildingClass": "C1",
+   "yearBuilt": 1928
+  },
+  {
+   "bbl": "2033550037",
+   "address": "374 EAST 209 STREET",
+   "unitsRes": 27,
+   "buildingClass": "C1",
+   "yearBuilt": 1926
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 79608,
+   "name": "MICHAEL GOLDSTEIN",
+   "businessAddress": "3900 12 AVENUE, BROOKLYN NY",
+   "isMasked": true,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2028050051",
+    "2028190051",
+    "2033550037"
+   ]
+  }
+ ],
+ "edges": [],
+ "pluto": [
+  {
+   "bbl": "2024390030",
+   "assem_dist": "77"
+  },
+  {
+   "bbl": "2027990014",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028050051",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028190051",
+   "assem_dist": "77"
+  },
+  {
+   "bbl": "2033550037",
+   "assem_dist": "80"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2024390030",
+   "documentId": "BK_7520027801026",
+   "docType": "DEED",
+   "recordedDate": "1975-05-30",
+   "amount": 0,
+   "grantees": [
+    "FRANCISCO BERRIOS"
+   ],
+   "grantors": [
+    "CAROL PROPERTIES INC"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "BK_8020043300680",
+   "docType": "DEED",
+   "recordedDate": "1980-12-23",
+   "amount": 0,
+   "grantees": [
+    "GREGORIA RAMOS",
+    "SIMON RAMOS"
+   ],
+   "grantors": [
+    "BENIOS FRANCISCO"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "FT_2580000643658",
+   "docType": "DEED",
+   "recordedDate": "1986-05-29",
+   "amount": 0,
+   "grantees": [
+    "1242 MORRIS REALTY CORP."
+   ],
+   "grantors": [
+    "RAMOS, GREGORIA",
+    "RAMOS, SIMON/IND&A-I-F"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "FT_2380000714538",
+   "docType": "DEED",
+   "recordedDate": "1988-04-13",
+   "amount": 0,
+   "grantees": [
+    "COLUMBUS, JOSE"
+   ],
+   "grantors": [
+    "1242 MORRIS REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "FT_2090000724009",
+   "docType": "DEED",
+   "recordedDate": "1988-07-29",
+   "amount": 0,
+   "grantees": [
+    "J. COLUMBUS REALTY CORP"
+   ],
+   "grantors": [
+    "COLUMBUS, JOSE"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "FT_2230000789023",
+   "docType": "DEED",
+   "recordedDate": "1990-09-06",
+   "amount": 0,
+   "grantees": [
+    "ASCOT HOLDING CORP/NY"
+   ],
+   "grantors": [
+    "BURNS, KATHERINE/REF",
+    "J. COLUMBUS RLTY CP/DFT"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "FT_2960006671596",
+   "docType": "DEED",
+   "recordedDate": "1999-07-08",
+   "amount": 0,
+   "grantees": [
+    "WDJ RELATY III CORP."
+   ],
+   "grantors": [
+    "ASCOT HOLDING CORP"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "2010090900873001",
+   "docType": "DEED",
+   "recordedDate": "2010-09-15",
+   "amount": 405000,
+   "grantees": [
+    "1242 MORRIS TOWERS LLC"
+   ],
+   "grantors": [
+    "WDJ REALTY III CORP."
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "2010092300691001",
+   "docType": "DEED",
+   "recordedDate": "2010-09-29",
+   "amount": 620000,
+   "grantees": [
+    "1242 SUPERIOR APARTMENT I LLC",
+    "1242 SUPERIOR APARTMENT II LLC"
+   ],
+   "grantors": [
+    "1242 MORRIS TOWERS LLC"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "2013052200195006",
+   "docType": "DEED",
+   "recordedDate": "2013-07-05",
+   "amount": 0,
+   "grantees": [
+    "1242 SUPERIOR APARTMENT I LLC"
+   ],
+   "grantors": [
+    "1242 SUPERIOR APARTMENT I, LLC",
+    "1242 SUPERIOR APARTMENT II, LLC"
+   ]
+  },
+  {
+   "bbl": "2024390030",
+   "documentId": "2022070701348001",
+   "docType": "DEED",
+   "recordedDate": "2022-07-12",
+   "amount": 0,
+   "grantees": [
+    "34 LYNCREST LLC"
+   ],
+   "grantors": [
+    "1242 SUPERIOR APARTMENTS 1, LLC"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "BK_7320019901727",
+   "docType": "DEED",
+   "recordedDate": "1973-01-05",
+   "amount": 0,
+   "grantees": [
+    "LEOPOLD KIRVEN"
+   ],
+   "grantors": [
+    "COSTAS ARETE",
+    "COSTAS ARETY"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "FT_2450005329945",
+   "docType": "DEED",
+   "recordedDate": "1996-09-19",
+   "amount": 0,
+   "grantees": [
+    "KIRVEN, AMELIA",
+    "KIRVEN, LEOPOLD"
+   ],
+   "grantors": [
+    "KIRVEN, LEOPOLD"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "FT_2740005764574",
+   "docType": "DEED",
+   "recordedDate": "1997-09-18",
+   "amount": 0,
+   "grantees": [
+    "LAMAK, INC."
+   ],
+   "grantors": [
+    "KIRVEN, AMELIA",
+    "KIRVEN, LEOPOLD"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "2005050400872001",
+   "docType": "DEED",
+   "recordedDate": "2005-05-10",
+   "amount": 300000,
+   "grantees": [
+    "DARKWA, GODFRED A",
+    "DARKWA, NANAADWOA"
+   ],
+   "grantors": [
+    "LAMAK, INC."
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "2005072601176001",
+   "docType": "DEED",
+   "recordedDate": "2005-07-29",
+   "amount": 0,
+   "grantees": [
+    "GADNAD, LLC BY GODFRED A. DARKWA, PRESIDENT"
+   ],
+   "grantors": [
+    "DARKWA, GODFRED A",
+    "DARKWA, NANAADWOA"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "2015110400078001",
+   "docType": "DEED",
+   "recordedDate": "2015-12-22",
+   "amount": 620000,
+   "grantees": [
+    "1756 MK REALTY GROUP LLC"
+   ],
+   "grantors": [
+    "GADNAD, LLC"
+   ]
+  },
+  {
+   "bbl": "2027990014",
+   "documentId": "2022070701020001",
+   "docType": "DEED",
+   "recordedDate": "2022-07-22",
+   "amount": 0,
+   "grantees": [
+    "34 LYNCREST LLC"
+   ],
+   "grantors": [
+    "1756 MK REALTY GROUP LLC"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "FT_2910000612091",
+   "docType": "DEED",
+   "recordedDate": "1985-02-21",
+   "amount": 0,
+   "grantees": [
+    "RAGKASWAR, DAVE",
+    "RAJKESHWAR, NANDRAM",
+    "RAJKESHWAR, SOMWATTIE"
+   ],
+   "grantors": [
+    "FAIRVIEW REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "FT_2750000735675",
+   "docType": "DEED",
+   "recordedDate": "1988-12-12",
+   "amount": 0,
+   "grantees": [
+    "1895 CONCOURSE ASSOC."
+   ],
+   "grantors": [
+    "RAGKASWAR, DAVE",
+    "RAJKESHWAR, NANDRAM",
+    "RAJKESHWAR, SOMWATTIE"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "FT_2360000741736",
+   "docType": "DEED",
+   "recordedDate": "1989-02-15",
+   "amount": 0,
+   "grantees": [
+    "1895 CONCOURSE ASSOCIATE"
+   ],
+   "grantors": [
+    "RAGKASWAR, DAVE",
+    "RAJKESHWAR, NANDRAM",
+    "RAJKESHWAR, SOMWATTIE"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "FT_2610007422661",
+   "docType": "DEED",
+   "recordedDate": "2000-11-30",
+   "amount": 0,
+   "grantees": [
+    "TEN SEVENTY ONE HOMECORP"
+   ],
+   "grantors": [
+    "1895 CONCOURSE ASSOCIATES",
+    "1895 CONCOURSE ASSOCIATES, LLC"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "2007071300684002",
+   "docType": "DEED",
+   "recordedDate": "2007-08-31",
+   "amount": 1525000,
+   "grantees": [
+    "KHAN, ABDUL",
+    "KHAN, FARHAT"
+   ],
+   "grantors": [
+    "TEN SEVENTY ONE HOME CORP"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "2012031300555001",
+   "docType": "DEED",
+   "recordedDate": "2012-03-21",
+   "amount": 0,
+   "grantees": [
+    "1895 SUPERIOR APARTMENT LLC"
+   ],
+   "grantors": [
+    "KHAN, ABDUL",
+    "KHAN, FARHAT"
+   ]
+  },
+  {
+   "bbl": "2028050051",
+   "documentId": "2022070701386001",
+   "docType": "DEED",
+   "recordedDate": "2022-07-14",
+   "amount": 0,
+   "grantees": [
+    "34 LYNCREST LLC"
+   ],
+   "grantors": [
+    "1895 SUPERIOR APARTMENT LLC"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "FT_2430000636643",
+   "docType": "DEED",
+   "recordedDate": "1986-03-20",
+   "amount": 0,
+   "grantees": [
+    "KIVA REALTY CO. INC."
+   ],
+   "grantors": [
+    "1515 REALTY CORP.",
+    "WILSOPH REALTY CO./NKA"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "FT_2110000645211",
+   "docType": "DEED",
+   "recordedDate": "1986-06-17",
+   "amount": 0,
+   "grantees": [
+    "1515 SELWYN ASSOCIATES"
+   ],
+   "grantors": [
+    "KIVA REALTY CO. INC."
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "FT_2080000728908",
+   "docType": "DEED",
+   "recordedDate": "1988-09-27",
+   "amount": 0,
+   "grantees": [
+    "O'KEEFE, DONALD",
+    "TUFFY, ANTHONY"
+   ],
+   "grantors": [
+    "1515 SELWYN ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "FT_2100005845510",
+   "docType": "DEED",
+   "recordedDate": "1997-11-25",
+   "amount": 0,
+   "grantees": [
+    "15 MOSHOLU FOUR, LLC."
+   ],
+   "grantors": [
+    "O'KEEFE, DONALD",
+    "TUFFY, ANTHONY"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "FT_2790006177879",
+   "docType": "DEED",
+   "recordedDate": "1998-07-28",
+   "amount": 0,
+   "grantees": [
+    "QUEST PROPERTY MANAGEMENT VI CORP."
+   ],
+   "grantors": [
+    "15 MOSHOLU FOUR, LLC"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "2010090900688001",
+   "docType": "DEED",
+   "recordedDate": "2010-09-14",
+   "amount": 2575000,
+   "grantees": [
+    "1515 SELWYN TOWERS LLC"
+   ],
+   "grantors": [
+    "FJF MANAGEMENT I CORP."
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "2010092300753002",
+   "docType": "DEED",
+   "recordedDate": "2010-09-29",
+   "amount": 2450000,
+   "grantees": [
+    "MK REALTY GROUP  LLC",
+    "MK REALTY GROUP II LLC"
+   ],
+   "grantors": [
+    "1515 SELWYN TOWERS LLC"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "2013052200195005",
+   "docType": "DEED",
+   "recordedDate": "2013-07-05",
+   "amount": 0,
+   "grantees": [
+    "MK REALTY GROUP, LLC"
+   ],
+   "grantors": [
+    "MK REALTY GROUP II LLC",
+    "MK REALTY GROUP, LLC"
+   ]
+  },
+  {
+   "bbl": "2028190051",
+   "documentId": "2022070701234001",
+   "docType": "DEED",
+   "recordedDate": "2022-07-12",
+   "amount": 0,
+   "grantees": [
+    "34 LYNCREST LLC"
+   ],
+   "grantors": [
+    "MK REALTY GROUP LLC"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "BK_6920012000898",
+   "docType": "DEED",
+   "recordedDate": "1969-11-13",
+   "amount": 0,
+   "grantees": [
+    "EMMA WOLFSIE",
+    "LOUIS WOLFSIE"
+   ],
+   "grantors": [
+    "AMERICAN AND FOREIGN REALTY CORP ETAL DEFDTS",
+    "PERRY DONALD P REF"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "BK_6920012000902",
+   "docType": "DEED",
+   "recordedDate": "1969-11-13",
+   "amount": 0,
+   "grantees": [
+    "RC MELI PROPERTIES INC"
+   ],
+   "grantors": [
+    "WOLFSIE EMMA",
+    "WOLFSIE LOUIS"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "BK_7320021001234",
+   "docType": "DEED",
+   "recordedDate": "1973-06-04",
+   "amount": 0,
+   "grantees": [
+    "HYBLOCK REALTY CORP"
+   ],
+   "grantors": [
+    "RC MELI PROPERTIES INC"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "BK_7320021001791",
+   "docType": "DEED",
+   "recordedDate": "1973-06-06",
+   "amount": 0,
+   "grantees": [
+    "HOWARD SCHNEIDER",
+    "SHARON SCHNEIDER"
+   ],
+   "grantors": [
+    "HYBEACH REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "BK_8020041801784",
+   "docType": "DEED",
+   "recordedDate": "1980-05-21",
+   "amount": 0,
+   "grantees": [
+    "HOWARD SCHNEIDER"
+   ],
+   "grantors": [
+    "SCHEIDER HOWARD",
+    "SCHEIDER SHARON"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "FT_2250006802825",
+   "docType": "DEED",
+   "recordedDate": "1999-10-04",
+   "amount": 0,
+   "grantees": [
+    "TEN SEVENTY ONE HOMECORP."
+   ],
+   "grantors": [
+    "SCHNEIDER, HOWARD"
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "2008042801049001",
+   "docType": "DEED",
+   "recordedDate": "2008-05-01",
+   "amount": 2350000,
+   "grantees": [
+    "374 SUPERIOR APARTMENT LLC"
+   ],
+   "grantors": [
+    "TEN SEVENTY ONE HOME CORP."
+   ]
+  },
+  {
+   "bbl": "2033550037",
+   "documentId": "2022070701374001",
+   "docType": "DEED",
+   "recordedDate": "2022-07-12",
+   "amount": 0,
+   "grantees": [
+    "34 LYNCREST LLC"
+   ],
+   "grantors": [
+    "1242 SUPERIOR APARTMENT 1, LLC"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2024390030",
+   "registrationid": 200377,
+   "lastregistrationdate": "2026-09-21",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "34 LYNCREST LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2024390030",
+   "registrationid": 200377,
+   "lastregistrationdate": "2026-09-21",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2024390030",
+   "registrationid": 200377,
+   "lastregistrationdate": "2026-09-21",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MICHAEL",
+   "lastname": "GOLDSTEIN",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2024390030",
+   "registrationid": 200377,
+   "lastregistrationdate": "2026-09-21",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2027990014",
+   "registrationid": 212097,
+   "lastregistrationdate": "2026-08-19",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "34 LYNCREST LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2027990014",
+   "registrationid": 212097,
+   "lastregistrationdate": "2026-08-19",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2027990014",
+   "registrationid": 212097,
+   "lastregistrationdate": "2026-08-19",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MICHAEL",
+   "lastname": "GOLDSTEIN",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2027990014",
+   "registrationid": 212097,
+   "lastregistrationdate": "2026-08-19",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028050051",
+   "registrationid": 209128,
+   "lastregistrationdate": "2026-09-01",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "34 LYNCREST LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028050051",
+   "registrationid": 209128,
+   "lastregistrationdate": "2026-09-01",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028050051",
+   "registrationid": 209128,
+   "lastregistrationdate": "2026-09-01",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MICHAEL",
+   "lastname": "GOLDSTEIN",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028050051",
+   "registrationid": 209128,
+   "lastregistrationdate": "2026-09-01",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028190051",
+   "registrationid": 206286,
+   "lastregistrationdate": "2026-08-31",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "34 LYNCREST LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028190051",
+   "registrationid": 206286,
+   "lastregistrationdate": "2026-08-31",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028190051",
+   "registrationid": 206286,
+   "lastregistrationdate": "2026-08-31",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MICHAEL",
+   "lastname": "GOLDSTEIN",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2028190051",
+   "registrationid": 206286,
+   "lastregistrationdate": "2026-08-31",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2033550037",
+   "registrationid": 207971,
+   "lastregistrationdate": "2026-08-19",
+   "type": "CorporateOwner",
+   "contactdescription": "GEN.PART",
+   "corporationname": "34 LYNCREST LLC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2033550037",
+   "registrationid": 207971,
+   "lastregistrationdate": "2026-08-19",
+   "type": "Agent",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2033550037",
+   "registrationid": 207971,
+   "lastregistrationdate": "2026-08-19",
+   "type": "HeadOfficer",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MICHAEL",
+   "lastname": "GOLDSTEIN",
+   "businesshousenumber": "3900",
+   "businessstreetname": "12TH AVENUE",
+   "businessapartment": null,
+   "businesscity": "Brooklyn",
+   "businessstate": "NY",
+   "businesszip": "11218"
+  },
+  {
+   "bbl": "2033550037",
+   "registrationid": 207971,
+   "lastregistrationdate": "2026-08-19",
+   "type": "SiteManager",
+   "contactdescription": "GEN.PART",
+   "corporationname": null,
+   "firstname": "MARC",
+   "lastname": "KATZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "3900 12 AVENUE",
+   "nodes": 30,
+   "names": 30,
+   "portfolios": 30,
+   "maskedRows": 30
+  }
+ ],
+ "acris_docs": [
+  {
+   "documentid": "2013052200195007",
+   "doctype": "MTGE",
+   "docdate": "2013-05-20",
+   "docamount": 1394583,
+   "bbls": [
+    "2024390030",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2013052200195008",
+   "doctype": "AGMT",
+   "docdate": "2013-05-20",
+   "docamount": 4300000,
+   "bbls": [
+    "2024390030",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2015110400078004",
+   "doctype": "ASST",
+   "docdate": "2015-10-29",
+   "docamount": 0,
+   "bbls": [
+    "2024390030",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2015110400078005",
+   "doctype": "AGMT",
+   "docdate": "2015-10-29",
+   "docamount": 4177732,
+   "bbls": [
+    "2024390030",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2015110400078007",
+   "doctype": "MTGE",
+   "docdate": "2015-10-29",
+   "docamount": 1769775,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2015110400078008",
+   "doctype": "AGMT",
+   "docdate": "2015-10-29",
+   "docamount": 5250000,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2015110400078009",
+   "doctype": "AL&R",
+   "docdate": "2015-10-29",
+   "docamount": 5250000,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2015110400078010",
+   "doctype": "MTGE",
+   "docdate": "2015-10-29",
+   "docamount": 4036281,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2015110400078011",
+   "doctype": "AGMT",
+   "docdate": "2015-10-29",
+   "docamount": 8850000,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2015110400078012",
+   "doctype": "AL&R",
+   "docdate": "2015-10-29",
+   "docamount": 8850000,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2021061400702001",
+   "doctype": "ASST",
+   "docdate": "2021-06-10",
+   "docamount": 0,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2021061400724001",
+   "doctype": "ASST",
+   "docdate": "2021-06-10",
+   "docamount": 0,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2021110200972001",
+   "doctype": "AALR",
+   "docdate": "2021-10-26",
+   "docamount": 0,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2021110200972002",
+   "doctype": "AALR",
+   "docdate": "2021-10-12",
+   "docamount": 0,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2026042700722001",
+   "doctype": "ASST",
+   "docdate": "2026-04-21",
+   "docamount": 0,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2026042700722002",
+   "doctype": "AALR",
+   "docdate": "2026-04-21",
+   "docamount": 0,
+   "bbls": [
+    "2028050051",
+    "2028190051"
+   ]
+  },
+  {
+   "documentid": "2026042700722003",
+   "doctype": "ASST",
+   "docdate": "2026-04-21",
+   "docamount": 0,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  },
+  {
+   "documentid": "2026042700722004",
+   "doctype": "AALR",
+   "docdate": "2026-04-21",
+   "docamount": 0,
+   "bbls": [
+    "2024390030",
+    "2027990014",
+    "2033550037"
+   ]
+  }
+ ],
+ "acris_parties": [
+  {
+   "documentid": "2013052200195007",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I LLC"
+  },
+  {
+   "documentid": "2013052200195007",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2013052200195007",
+   "partytype": 2,
+   "name": "ASTORIA FEDERAL SAVINGS AND LOAN ASSOCIATION"
+  },
+  {
+   "documentid": "2013052200195008",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I LLC"
+  },
+  {
+   "documentid": "2013052200195008",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2013052200195008",
+   "partytype": 2,
+   "name": "ASTORIA FEDERAL SAVINGS AND LOAN ASSOCIATION"
+  },
+  {
+   "documentid": "2015110400078004",
+   "partytype": 1,
+   "name": "ASTORIA BANK"
+  },
+  {
+   "documentid": "2015110400078004",
+   "partytype": 1,
+   "name": "ASTORIA FEDERAL SAVINGS AND LOAN ASSOCIATION"
+  },
+  {
+   "documentid": "2015110400078004",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078005",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I, LLC"
+  },
+  {
+   "documentid": "2015110400078005",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2015110400078005",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078007",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I, LLC"
+  },
+  {
+   "documentid": "2015110400078007",
+   "partytype": 1,
+   "name": "1756 MK REALTY GROUP LLC"
+  },
+  {
+   "documentid": "2015110400078007",
+   "partytype": 1,
+   "name": "374 SUPERIOR APARTMENT, LLC"
+  },
+  {
+   "documentid": "2015110400078007",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078008",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I, LLC"
+  },
+  {
+   "documentid": "2015110400078008",
+   "partytype": 1,
+   "name": "1756 MK REALTY GROUP LLC"
+  },
+  {
+   "documentid": "2015110400078008",
+   "partytype": 1,
+   "name": "374 SUPERIOR APARTMENT, LLC"
+  },
+  {
+   "documentid": "2015110400078008",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078009",
+   "partytype": 1,
+   "name": "1242 SUPERIOR APARTMENT I, LLC"
+  },
+  {
+   "documentid": "2015110400078009",
+   "partytype": 1,
+   "name": "1756 MK REALTY GROUP LLC"
+  },
+  {
+   "documentid": "2015110400078009",
+   "partytype": 1,
+   "name": "374 SUPERIOR APARTMENT, LLC"
+  },
+  {
+   "documentid": "2015110400078009",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078010",
+   "partytype": 1,
+   "name": "1895 SUPERIOR APARTMENT LLC"
+  },
+  {
+   "documentid": "2015110400078010",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2015110400078010",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078011",
+   "partytype": 1,
+   "name": "1895 SUPERIOR APARTMENT LLC"
+  },
+  {
+   "documentid": "2015110400078011",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2015110400078011",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2015110400078012",
+   "partytype": 1,
+   "name": "1895 SUPERIOR APARTMENT LLC"
+  },
+  {
+   "documentid": "2015110400078012",
+   "partytype": 1,
+   "name": "MK REALTY GROUP, LLC"
+  },
+  {
+   "documentid": "2015110400078012",
+   "partytype": 2,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2021061400702001",
+   "partytype": 1,
+   "name": "BANK UNITED NA"
+  },
+  {
+   "documentid": "2021061400702001",
+   "partytype": 2,
+   "name": "JG FUNDING CORP"
+  },
+  {
+   "documentid": "2021061400724001",
+   "partytype": 1,
+   "name": "BANK UNITED NA"
+  },
+  {
+   "documentid": "2021061400724001",
+   "partytype": 2,
+   "name": "JG FUNDING CORP"
+  },
+  {
+   "documentid": "2021110200972001",
+   "partytype": 1,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2021110200972001",
+   "partytype": 2,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2021110200972002",
+   "partytype": 1,
+   "name": "BANKUNITED, N.A."
+  },
+  {
+   "documentid": "2021110200972002",
+   "partytype": 2,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2026042700722001",
+   "partytype": 1,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2026042700722001",
+   "partytype": 2,
+   "name": "REVIVAL HEALTH SERVICES LLC"
+  },
+  {
+   "documentid": "2026042700722002",
+   "partytype": 1,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2026042700722002",
+   "partytype": 2,
+   "name": "REVIVAL HEALTH SERVICES LLC"
+  },
+  {
+   "documentid": "2026042700722003",
+   "partytype": 1,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2026042700722003",
+   "partytype": 2,
+   "name": "REVIVAL HEALTH SERVICES LLC"
+  },
+  {
+   "documentid": "2026042700722004",
+   "partytype": 1,
+   "name": "JG FUNDING CORP."
+  },
+  {
+   "documentid": "2026042700722004",
+   "partytype": 2,
+   "name": "REVIVAL HEALTH SERVICES LLC"
+  }
+ ],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2005050400872001",
+   "docdate": "2005-04-28"
+  },
+  {
+   "documentid": "2005072601176001",
+   "docdate": "2005-06-27"
+  },
+  {
+   "documentid": "2007071300684002",
+   "docdate": "2007-07-11"
+  },
+  {
+   "documentid": "2008042801049001",
+   "docdate": "2008-04-24"
+  },
+  {
+   "documentid": "2010090900688001",
+   "docdate": "2010-09-02"
+  },
+  {
+   "documentid": "2010090900873001",
+   "docdate": "2010-09-02"
+  },
+  {
+   "documentid": "2010092300691001",
+   "docdate": "2010-09-21"
+  },
+  {
+   "documentid": "2010092300753002",
+   "docdate": "2010-09-21"
+  },
+  {
+   "documentid": "2012031300555001",
+   "docdate": "2012-03-09"
+  },
+  {
+   "documentid": "2013052200195005",
+   "docdate": "2013-05-20"
+  },
+  {
+   "documentid": "2013052200195006",
+   "docdate": "2013-05-20"
+  },
+  {
+   "documentid": "2015110400078001",
+   "docdate": "2015-10-29"
+  },
+  {
+   "documentid": "2022070701020001",
+   "docdate": "2022-04-08"
+  },
+  {
+   "documentid": "2022070701234001",
+   "docdate": "2022-04-08"
+  },
+  {
+   "documentid": "2022070701348001",
+   "docdate": "2022-04-08"
+  },
+  {
+   "documentid": "2022070701374001",
+   "docdate": "2022-04-08"
+  },
+  {
+   "documentid": "2022070701386001",
+   "docdate": "2022-04-08"
+  },
+  {
+   "documentid": "BK_6920012000898",
+   "docdate": "1969-11-13"
+  },
+  {
+   "documentid": "BK_6920012000902",
+   "docdate": "1969-11-13"
+  },
+  {
+   "documentid": "BK_7320019901727",
+   "docdate": "1973-01-05"
+  },
+  {
+   "documentid": "BK_7320021001234",
+   "docdate": "1973-06-04"
+  },
+  {
+   "documentid": "BK_7320021001791",
+   "docdate": "1973-06-06"
+  },
+  {
+   "documentid": "BK_7520027801026",
+   "docdate": "1975-05-30"
+  },
+  {
+   "documentid": "BK_8020041801784",
+   "docdate": "1980-05-21"
+  },
+  {
+   "documentid": "BK_8020043300680",
+   "docdate": "1980-12-23"
+  },
+  {
+   "documentid": "FT_2080000728908",
+   "docdate": "1988-09-19"
+  },
+  {
+   "documentid": "FT_2090000724009",
+   "docdate": "1988-07-13"
+  },
+  {
+   "documentid": "FT_2100005845510",
+   "docdate": "1997-09-10"
+  },
+  {
+   "documentid": "FT_2110000645211",
+   "docdate": "1986-06-10"
+  },
+  {
+   "documentid": "FT_2230000789023",
+   "docdate": "1990-08-24"
+  },
+  {
+   "documentid": "FT_2250006802825",
+   "docdate": "1999-06-08"
+  },
+  {
+   "documentid": "FT_2360000741736",
+   "docdate": "1989-01-19"
+  },
+  {
+   "documentid": "FT_2380000714538",
+   "docdate": "1988-02-26"
+  },
+  {
+   "documentid": "FT_2430000636643",
+   "docdate": "1986-03-05"
+  },
+  {
+   "documentid": "FT_2450005329945",
+   "docdate": "1996-04-30"
+  },
+  {
+   "documentid": "FT_2580000643658",
+   "docdate": "1986-03-10"
+  },
+  {
+   "documentid": "FT_2610007422661",
+   "docdate": "2000-08-14"
+  },
+  {
+   "documentid": "FT_2740005764574",
+   "docdate": "1997-09-17"
+  },
+  {
+   "documentid": "FT_2750000735675",
+   "docdate": "1988-11-30"
+  },
+  {
+   "documentid": "FT_2790006177879",
+   "docdate": "1998-02-19"
+  },
+  {
+   "documentid": "FT_2910000612091",
+   "docdate": "1985-02-15"
+  },
+  {
+   "documentid": "FT_2960006671596",
+   "docdate": "1999-05-26"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "MICHAEL GOLDSTEIN",
+   "lots": 15
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "MARC KATZ",
+   "lots": 46
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "1242 SUPERIOR APARTMENT I LLC",
+   "dosId": 3997916,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2010-09-21",
+   "processName": "1242 SUPERIOR APARTMENT I LLC",
+   "processAddress": "1393 N JERUSALEM RD",
+   "processAddressEntities": 6
+  },
+  {
+   "nameKey": "1242 SUPERIOR APARTMENT II LLC",
+   "dosId": 3997911,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2010-09-21",
+   "processName": "1242 SUPERIOR APARTMENT II LLC",
+   "processAddress": "1393 N JERUSALEM RD",
+   "processAddressEntities": 6
+  },
+  {
+   "nameKey": "15 MOSHOLU FOUR LLC",
+   "dosId": 2166489,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "1997-07-29",
+   "processName": "C/O REAL ESTATE SERVICING INC.",
+   "processAddress": "455 CENTRAL PARK AVENUE",
+   "processAddressEntities": 138
+  },
+  {
+   "nameKey": "1756 MK REALTY GROUP LLC",
+   "dosId": 4815866,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2015-09-04",
+   "processName": "1756 MK REALTY GROUP LLC",
+   "processAddress": "2250 GRAND CONCOURSE",
+   "processAddressEntities": 6
+  },
+  {
+   "nameKey": "1895 SUPERIOR APARTMENT LLC",
+   "dosId": 3539724,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2007-07-05",
+   "processName": "ABDUL M. KHAN",
+   "processAddress": "1393 NORTH JERUSALEM ROAD",
+   "processAddressEntities": 5
+  },
+  {
+   "nameKey": "34 LYNCREST LLC",
+   "dosId": 5927657,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2021-01-27",
+   "processName": "34 LYNCREST LLC",
+   "processAddress": "41 MARINER WAY",
+   "processAddressEntities": 23
+  },
+  {
+   "nameKey": "374 SUPERIOR APARTMENT LLC",
+   "dosId": 3639157,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2008-03-03",
+   "processName": "ABDUL KHAN",
+   "processAddress": "2250 GRAND CONCOURSE",
+   "processAddressEntities": 4
+  },
+  {
+   "nameKey": "KIVA REALTY CO INC",
+   "dosId": 1061536,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "1986-02-28",
+   "processName": "BARRY KIRSHENBAUM",
+   "processAddress": "C/O LEOR MAGT. CORP.",
+   "processAddressEntities": 1
+  },
+  {
+   "nameKey": "MK REALTY GROUP II LLC",
+   "dosId": 3997914,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2010-09-21",
+   "processName": "MK REALTY GROUP II LLC",
+   "processAddress": "1393 N JERUSALEM RD",
+   "processAddressEntities": 6
+  },
+  {
+   "nameKey": "MK REALTY GROUP LLC",
+   "dosId": 3223394,
+   "entityType": "DOMESTIC LIMITED LIABILITY COMPANY",
+   "jurisdiction": "New York",
+   "filingDate": "2005-06-24",
+   "processName": "MK REALTY GROUP, LLC",
+   "processAddress": "1393 NORTH JERUSALEM RD",
+   "processAddressEntities": 2
+  }
+ ]
+}

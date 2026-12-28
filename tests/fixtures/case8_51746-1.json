@@ -1,0 +1,1257 @@
+{
+ "portfolio_id": "51746-1",
+ "ad": 86,
+ "expect": {
+  "lots": 5,
+  "landlords": 1,
+  "edges": 0,
+  "in_ad": [
+   "2028690034",
+   "2028690040",
+   "2028700016",
+   "2031690051"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2028690034",
+   "address": "45 WEST TREMONT AVENUE",
+   "unitsRes": 50,
+   "buildingClass": "D7",
+   "yearBuilt": 1926
+  },
+  {
+   "bbl": "2028690040",
+   "address": "67 WEST TREMONT AVENUE",
+   "unitsRes": 38,
+   "buildingClass": "C7",
+   "yearBuilt": 1925
+  },
+  {
+   "bbl": "2028700016",
+   "address": "2010 GRAND AVENUE",
+   "unitsRes": 48,
+   "buildingClass": "D1",
+   "yearBuilt": 1924
+  },
+  {
+   "bbl": "2031000001",
+   "address": "795 GARDEN STREET",
+   "unitsRes": 87,
+   "buildingClass": "D1",
+   "yearBuilt": 1928
+  },
+  {
+   "bbl": "2031690051",
+   "address": "2083 CRESTON AVENUE",
+   "unitsRes": 25,
+   "buildingClass": "D1",
+   "yearBuilt": 1921
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 60188,
+   "name": "JOSEPH MURIANA",
+   "businessAddress": "2751 GRAND CONCOURSE, BRONX NY",
+   "isMasked": true,
+   "bbls": [
+    "2028690034",
+    "2028690040",
+    "2028700016",
+    "2031000001",
+    "2031690051"
+   ]
+  }
+ ],
+ "edges": [],
+ "pluto": [
+  {
+   "bbl": "2028690034",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028690040",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028700016",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031000001",
+   "assem_dist": "78"
+  },
+  {
+   "bbl": "2031690051",
+   "assem_dist": "86"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2028690034",
+   "documentId": "BK_7720032500721",
+   "docType": "DEED",
+   "recordedDate": "1977-01-26",
+   "amount": 0,
+   "grantees": [],
+   "grantors": [
+    "KINGSMONT REALTY CORP ET AL DEFTS",
+    "ROSEN DAVID J REF"
+   ]
+  },
+  {
+   "bbl": "2028690034",
+   "documentId": "BK_7720034900794",
+   "docType": "DEED",
+   "recordedDate": "1977-12-12",
+   "amount": 0,
+   "grantees": [
+    "JUAN BELTAN"
+   ],
+   "grantors": [
+    "MONTRE REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2028690034",
+   "documentId": "BK_7720034901964",
+   "docType": "DEED",
+   "recordedDate": "1977-12-20",
+   "amount": 0,
+   "grantees": [
+    "MONTRE REALTY CORP"
+   ],
+   "grantors": [
+    "BELTRAN JUAN"
+   ]
+  },
+  {
+   "bbl": "2028690034",
+   "documentId": "BK_7820036800635",
+   "docType": "DEED",
+   "recordedDate": "1978-08-08",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O FNE WYORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW  YORK",
+    "THE CITY OF NEW ;YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEWYORK",
+    "THE CITY OF NY",
+    "THE CITY OFN EW YORK",
+    "THE CITYO FNEW YORK",
+    "THE CITYOF NEW YORK"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK",
+    "COMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONE ROF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O F FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O FFINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF  THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY O FNEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YO RK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFN EW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFNEW YORK",
+    "COMMISSIONER OF FINANCE OF THEC ITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OFTHE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK COMMISSIONER OF FINANCE OF TH",
+    "THE COMMISSIONER OF FINANCE OF THE CITY OF NEW YOR"
+   ]
+  },
+  {
+   "bbl": "2028690034",
+   "documentId": "FT_2880000811088",
+   "docType": "DEED",
+   "recordedDate": "1991-07-03",
+   "amount": 0,
+   "grantees": [
+    "BUILD-MT.HOPE HSNG DEV"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028690034",
+   "documentId": "2011042500078001",
+   "docType": "DEED",
+   "recordedDate": "2011-05-04",
+   "amount": 10421455,
+   "grantees": [
+    "RECLAIM ROUND II HOUSING DEVELOPMENT FUND CORPORAT"
+   ],
+   "grantors": [
+    "BUILD-MT. HOPE HOUSING DEVELOPMENT FUND CORPORATIO"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "BK_7420024201073",
+   "docType": "DEED",
+   "recordedDate": "1974-03-27",
+   "amount": 0,
+   "grantees": [
+    "J P PHILIPS INC"
+   ],
+   "grantors": [
+    "POWERS ESTATES INC"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "BK_7420026201227",
+   "docType": "DEED",
+   "recordedDate": "1974-10-25",
+   "amount": 0,
+   "grantees": [
+    "ALBERT SONTAG",
+    "EDITH SINGER",
+    "HARVEY WOLENITZ",
+    "MARVIN SONTAG",
+    "PHILIP HOLZER"
+   ],
+   "grantors": [
+    "JP PHILIPS INC"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "BK_7520028300920",
+   "docType": "DEED",
+   "recordedDate": "1975-08-01",
+   "amount": 0,
+   "grantees": [
+    "SOLOMON MC DANIEL"
+   ],
+   "grantors": [
+    "HOLZER PHILIP",
+    "SINGER ALBERT",
+    "SINGER EDITH",
+    "SONTAG MARVIN",
+    "WOLINETZ HARVEY"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "BK_7620029801809",
+   "docType": "DEED",
+   "recordedDate": "1976-02-17",
+   "amount": 0,
+   "grantees": [
+    "63 WEST TREMONT AVE CORP"
+   ],
+   "grantors": [
+    "MCDANIEL SOLOMON"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "BK_7820036800635",
+   "docType": "DEED",
+   "recordedDate": "1978-08-08",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O FNE WYORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW  YORK",
+    "THE CITY OF NEW ;YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEWYORK",
+    "THE CITY OF NY",
+    "THE CITY OFN EW YORK",
+    "THE CITYO FNEW YORK",
+    "THE CITYOF NEW YORK"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK",
+    "COMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONE ROF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O F FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O FFINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF  THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY O FNEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YO RK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFN EW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFNEW YORK",
+    "COMMISSIONER OF FINANCE OF THEC ITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OFTHE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK COMMISSIONER OF FINANCE OF TH",
+    "THE COMMISSIONER OF FINANCE OF THE CITY OF NEW YOR"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "FT_2880000811088",
+   "docType": "DEED",
+   "recordedDate": "1991-07-03",
+   "amount": 0,
+   "grantees": [
+    "BUILD-MT.HOPE HSNG DEV"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028690040",
+   "documentId": "2011042500078001",
+   "docType": "DEED",
+   "recordedDate": "2011-05-04",
+   "amount": 10421455,
+   "grantees": [
+    "RECLAIM ROUND II HOUSING DEVELOPMENT FUND CORPORAT"
+   ],
+   "grantors": [
+    "BUILD-MT. HOPE HOUSING DEVELOPMENT FUND CORPORATIO"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "BK_7120016001464",
+   "docType": "DEED",
+   "recordedDate": "1971-07-21",
+   "amount": 0,
+   "grantees": [
+    "CONCOURSE RENTALS INC"
+   ],
+   "grantors": [
+    "ROJAN INVESTING CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "BK_7220019400923",
+   "docType": "DEED",
+   "recordedDate": "1972-10-25",
+   "amount": 0,
+   "grantees": [
+    "MODO SIE REALTY CORP"
+   ],
+   "grantors": [
+    "CONCOURSE RENTALS INC"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "BK_7920039500569",
+   "docType": "DEED",
+   "recordedDate": "1979-07-20",
+   "amount": 0,
+   "grantees": [
+    "ARS HEIGHTS CORP"
+   ],
+   "grantors": [
+    "MODOSIE REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "BK_7920039500571",
+   "docType": "DEED",
+   "recordedDate": "1979-07-20",
+   "amount": 0,
+   "grantees": [
+    "FELICITA REALTY CORP"
+   ],
+   "grantors": [
+    "ARS HEIGHTS CORP"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "BK_8020041000501",
+   "docType": "DEED",
+   "recordedDate": "1980-01-25",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "FT_2880000811088",
+   "docType": "DEED",
+   "recordedDate": "1991-07-03",
+   "amount": 0,
+   "grantees": [
+    "BUILD-MT.HOPE HSNG DEV"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028700016",
+   "documentId": "2011042500078001",
+   "docType": "DEED",
+   "recordedDate": "2011-05-04",
+   "amount": 10421455,
+   "grantees": [
+    "RECLAIM ROUND II HOUSING DEVELOPMENT FUND CORPORAT"
+   ],
+   "grantors": [
+    "BUILD-MT. HOPE HOUSING DEVELOPMENT FUND CORPORATIO"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_6620005400298",
+   "docType": "DEED",
+   "recordedDate": "1966-04-21",
+   "amount": 0,
+   "grantees": [
+    "BORIS SILVERBERG",
+    "IRVING BALSAM",
+    "JOSEPH GOTTEINER",
+    "MAX KAUFMAN"
+   ],
+   "grantors": [
+    "LACHMAN & SONS INC"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_7720033301369",
+   "docType": "DEED",
+   "recordedDate": "1977-05-25",
+   "amount": 0,
+   "grantees": [
+    "COLLORE REALTY CORP"
+   ],
+   "grantors": [
+    "BALSAM IRVING DEFT ETAL",
+    "WEINBLATT IRVING REF"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_7720033301373",
+   "docType": "DEED",
+   "recordedDate": "1977-05-25",
+   "amount": 0,
+   "grantees": [
+    "EASTERN SAVINGS BANK"
+   ],
+   "grantors": [
+    "COLLORE REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_7720033900274",
+   "docType": "DEED",
+   "recordedDate": "1977-08-02",
+   "amount": 0,
+   "grantees": [
+    "GOLDWEP REALTY CORP"
+   ],
+   "grantors": [
+    "EASTERN SAVINGS BANK"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_7720033900288",
+   "docType": "DEED",
+   "recordedDate": "1977-08-02",
+   "amount": 0,
+   "grantees": [
+    "795 MANAGEMENT COMPANY"
+   ],
+   "grantors": [
+    "GOLDWEP REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "BK_7820037001084",
+   "docType": "DEED",
+   "recordedDate": "1978-09-08",
+   "amount": 0,
+   "grantees": [
+    "MKSP MANAGEMENT CORP"
+   ],
+   "grantors": [
+    "795 MANAGEMENT COMPANY"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "FT_2530000598753",
+   "docType": "DEED",
+   "recordedDate": "1984-07-19",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "FT_2020000852502",
+   "docType": "DEED",
+   "recordedDate": "1993-02-05",
+   "amount": 0,
+   "grantees": [
+    "BUILD-ON TOP HDFC"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "FT_2570005394157",
+   "docType": "DEED",
+   "recordedDate": "1996-11-19",
+   "amount": 0,
+   "grantees": [
+    "BRONX UNITED IN LEVERAGING DOLLARS INC."
+   ],
+   "grantors": [
+    "BUILD-ONTOP HOUSINGDEVELOPMENT FUND CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2031000001",
+   "documentId": "FT_2650005394165",
+   "docType": "DEED",
+   "recordedDate": "1996-11-19",
+   "amount": 0,
+   "grantees": [
+    "793-97 GARDEN ST. HOUSING DEVELOPMENT FUND CORP."
+   ],
+   "grantors": [
+    "BRONX UNITED LEVERAGING DOLLARS INC."
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "BK_7620029901445",
+   "docType": "DEED",
+   "recordedDate": "1976-02-27",
+   "amount": 0,
+   "grantees": [
+    "GOLD RAY REALTY CO"
+   ],
+   "grantors": [
+    "GELFMAN CRESTON BUILDING CORP"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "BK_8120043900238",
+   "docType": "DEED",
+   "recordedDate": "1981-03-18",
+   "amount": 0,
+   "grantees": [
+    "ESTELLE PROPERTIES CORP",
+    "SUPERIOR PROPERTIES CORP"
+   ],
+   "grantors": [
+    "GOLD RAY REALTY CO"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "BK_8120045600789",
+   "docType": "DEED",
+   "recordedDate": "1981-10-09",
+   "amount": 0,
+   "grantees": [
+    "DOLLAR SAVINGS BANK OF NEW YORK"
+   ],
+   "grantors": [
+    "HOLDER LOFTON P REFEREE",
+    "SUPERIOR PROPERTIES CORP ET AL DEFTS"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "BK_8120045600794",
+   "docType": "DEED",
+   "recordedDate": "1981-10-09",
+   "amount": 0,
+   "grantees": [
+    "GREENE & MARSHALL ASSOCIATES"
+   ],
+   "grantors": [
+    "DOLLAR SAVINGS BANK OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "FT_2080000686708",
+   "docType": "DEED",
+   "recordedDate": "1987-07-31",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER/FINANCE/NYC"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "FT_2330000809633",
+   "docType": "DEED",
+   "recordedDate": "1991-06-13",
+   "amount": 0,
+   "grantees": [
+    "BUILD-MT. HOPE HSNGETC"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031690051",
+   "documentId": "2011042500044001",
+   "docType": "DEED",
+   "recordedDate": "2011-05-03",
+   "amount": 1923200,
+   "grantees": [
+    "RECLAIM ROUND II HOUSING DEVELOPMENT FUND CORPORAT"
+   ],
+   "grantors": [
+    "BUILD-MT. HOPE HOUSING DEVELOPMENT FUND CORPORATIO"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2028690034",
+   "registrationid": 212251,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028690034",
+   "registrationid": 212251,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM ROUND II HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028690034",
+   "registrationid": 212251,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSEPH",
+   "lastname": "MURIANA",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028690034",
+   "registrationid": 212251,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSE",
+   "lastname": "LAINEZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028690040",
+   "registrationid": 215634,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028690040",
+   "registrationid": 215634,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM ROUND II HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028690040",
+   "registrationid": 215634,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSEPH",
+   "lastname": "MURIANA",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028690040",
+   "registrationid": 215634,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "CARLOS",
+   "lastname": "CASTRO",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028700016",
+   "registrationid": 203454,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028700016",
+   "registrationid": 203454,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM ROUND II HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028700016",
+   "registrationid": 203454,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSEPH",
+   "lastname": "MURIANA",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028700016",
+   "registrationid": 203454,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "GREGORIO",
+   "lastname": "CRUZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031000001",
+   "registrationid": 207522,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "793-797 GARDEN ST HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031000001",
+   "registrationid": 207522,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Officer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031000001",
+   "registrationid": 207522,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031000001",
+   "registrationid": 207522,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSEPH",
+   "lastname": "MURIANA",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031000001",
+   "registrationid": 207522,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "ALEX",
+   "lastname": "SANTANA",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031690051",
+   "registrationid": 211456,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031690051",
+   "registrationid": 211456,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM ROUND II HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031690051",
+   "registrationid": 211456,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JOSEPH",
+   "lastname": "MURIANA",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031690051",
+   "registrationid": 211456,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "BENGIE",
+   "lastname": "VALDINA",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "2751 GRAND CONCOURSE",
+   "nodes": 10,
+   "names": 9,
+   "portfolios": 9,
+   "maskedRows": 10
+  }
+ ],
+ "acris_docs": [
+  {
+   "documentid": "FT_2120004186512",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 500000,
+   "bbls": [
+    "2028690034",
+    "2028690040",
+    "2028700016"
+   ]
+  },
+  {
+   "documentid": "FT_2350000809635",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028690034",
+    "2028690040",
+    "2028700016",
+    "2031690051"
+   ]
+  },
+  {
+   "documentid": "FT_2890000811089",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 9921455,
+   "bbls": [
+    "2028690034",
+    "2028690040",
+    "2028700016"
+   ]
+  }
+ ],
+ "acris_parties": [
+  {
+   "documentid": "FT_2120004186512",
+   "partytype": 1,
+   "name": "BUILD-MT. HOPE HOUSING DEVELOPMENT FUNC CORP"
+  },
+  {
+   "documentid": "FT_2120004186512",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK"
+  },
+  {
+   "documentid": "FT_2350000809635",
+   "partytype": 1,
+   "name": "CITY OF NEW YORK/HPD"
+  },
+  {
+   "documentid": "FT_2350000809635",
+   "partytype": 2,
+   "name": "BUILD-MT. HOPE HSNGETC"
+  },
+  {
+   "documentid": "FT_2890000811089",
+   "partytype": 1,
+   "name": "BUILD-MT HOPE HSNG DEV"
+  },
+  {
+   "documentid": "FT_2890000811089",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK"
+  }
+ ],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2011042500044001",
+   "docdate": "2011-04-20"
+  },
+  {
+   "documentid": "2011042500078001",
+   "docdate": "2011-04-20"
+  },
+  {
+   "documentid": "BK_6620005400298",
+   "docdate": "1966-04-21"
+  },
+  {
+   "documentid": "BK_7120016001464",
+   "docdate": "1971-07-21"
+  },
+  {
+   "documentid": "BK_7220019400923",
+   "docdate": "1972-10-25"
+  },
+  {
+   "documentid": "BK_7420024201073",
+   "docdate": "1974-03-27"
+  },
+  {
+   "documentid": "BK_7420026201227",
+   "docdate": "1974-10-25"
+  },
+  {
+   "documentid": "BK_7520028300920",
+   "docdate": "1975-08-01"
+  },
+  {
+   "documentid": "BK_7620029801809",
+   "docdate": "1976-02-17"
+  },
+  {
+   "documentid": "BK_7620029901445",
+   "docdate": "1976-02-27"
+  },
+  {
+   "documentid": "BK_7720032500721",
+   "docdate": "1977-01-26"
+  },
+  {
+   "documentid": "BK_7720033301369",
+   "docdate": "1977-05-25"
+  },
+  {
+   "documentid": "BK_7720033301373",
+   "docdate": "1977-05-25"
+  },
+  {
+   "documentid": "BK_7720033900274",
+   "docdate": "1977-08-02"
+  },
+  {
+   "documentid": "BK_7720033900288",
+   "docdate": "1977-08-02"
+  },
+  {
+   "documentid": "BK_7720034900794",
+   "docdate": "1977-12-12"
+  },
+  {
+   "documentid": "BK_7720034901964",
+   "docdate": "1977-12-20"
+  },
+  {
+   "documentid": "BK_7820036800635",
+   "docdate": "1978-08-08"
+  },
+  {
+   "documentid": "BK_7820037001084",
+   "docdate": "1978-09-08"
+  },
+  {
+   "documentid": "BK_7920039500569",
+   "docdate": "1979-07-20"
+  },
+  {
+   "documentid": "BK_7920039500571",
+   "docdate": "1979-07-20"
+  },
+  {
+   "documentid": "BK_8020041000501",
+   "docdate": "1980-01-25"
+  },
+  {
+   "documentid": "BK_8120043900238",
+   "docdate": "1981-03-18"
+  },
+  {
+   "documentid": "BK_8120045600789",
+   "docdate": "1981-10-09"
+  },
+  {
+   "documentid": "BK_8120045600794",
+   "docdate": "1981-10-09"
+  },
+  {
+   "documentid": "FT_2020000852502",
+   "docdate": "1993-01-28"
+  },
+  {
+   "documentid": "FT_2080000686708",
+   "docdate": "1987-07-27"
+  },
+  {
+   "documentid": "FT_2080000686708",
+   "docdate": "1987-07-27"
+  },
+  {
+   "documentid": "FT_2330000809633",
+   "docdate": "1991-05-29"
+  },
+  {
+   "documentid": "FT_2530000598753",
+   "docdate": "1984-07-11"
+  },
+  {
+   "documentid": "FT_2570005394157",
+   "docdate": "1996-10-04"
+  },
+  {
+   "documentid": "FT_2650005394165",
+   "docdate": "1996-10-04"
+  },
+  {
+   "documentid": "FT_2880000811088",
+   "docdate": "1991-06-27"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "JOSEPH MURIANA",
+   "lots": 5
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "ALEX SANTANA",
+   "lots": 2
+  },
+  {
+   "name": "BENGIE VALDINA",
+   "lots": 1
+  },
+  {
+   "name": "CARLOS CASTRO",
+   "lots": 2
+  },
+  {
+   "name": "GREGORIO CRUZ",
+   "lots": 1
+  },
+  {
+   "name": "JOSE LAINEZ",
+   "lots": 1
+  },
+  {
+   "name": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "lots": 44
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "BRONX UNITED IN LEVERAGING DOLLARS INC",
+   "dosId": 749496,
+   "entityType": "DOMESTIC NOT-FOR-PROFIT CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "1982-02-02",
+   "processName": "BRONX UNITED IN LEVERAGING DOLLARS, INC.",
+   "processAddress": "2751 GRAND CONCOURSE",
+   "processAddressEntities": 83
+  }
+ ]
+}

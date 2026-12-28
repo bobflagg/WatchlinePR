@@ -1,0 +1,4342 @@
+{
+ "portfolio_id": "53561-1",
+ "ad": 86,
+ "expect": {
+  "lots": 13,
+  "landlords": 1,
+  "edges": 0,
+  "in_ad": [
+   "2028090037",
+   "2028090039",
+   "2028680129",
+   "2028790117",
+   "2030470067",
+   "2031450012",
+   "2031450021",
+   "2031450024",
+   "2031460063",
+   "2031930001"
+  ]
+ },
+ "lots": [
+  {
+   "bbl": "2027000001",
+   "address": "911 EAST 165 STREET",
+   "unitsRes": 18,
+   "buildingClass": "C9",
+   "yearBuilt": 1989
+  },
+  {
+   "bbl": "2028090037",
+   "address": "1911 ANTHONY AVENUE",
+   "unitsRes": 17,
+   "buildingClass": "C7",
+   "yearBuilt": 1905
+  },
+  {
+   "bbl": "2028090039",
+   "address": "263 EAST TREMONT AVENUE",
+   "unitsRes": 14,
+   "buildingClass": "C7",
+   "yearBuilt": 1905
+  },
+  {
+   "bbl": "2028680129",
+   "address": "1982 UNIVERSITY AVENUE",
+   "unitsRes": 21,
+   "buildingClass": "C1",
+   "yearBuilt": 1915
+  },
+  {
+   "bbl": "2028790117",
+   "address": "1821 UNIVERSITY AVENUE",
+   "unitsRes": 32,
+   "buildingClass": "C1",
+   "yearBuilt": 1924
+  },
+  {
+   "bbl": "2030470067",
+   "address": "503 EAST 180 STREET",
+   "unitsRes": 21,
+   "buildingClass": "C1",
+   "yearBuilt": 1911
+  },
+  {
+   "bbl": "2031110010",
+   "address": "2125 SOUTHERN BOULEVARD",
+   "unitsRes": 37,
+   "buildingClass": "C7",
+   "yearBuilt": 1931
+  },
+  {
+   "bbl": "2031190029",
+   "address": "2104 CROTONA PARKWAY",
+   "unitsRes": 42,
+   "buildingClass": "C7",
+   "yearBuilt": 1924
+  },
+  {
+   "bbl": "2031450012",
+   "address": "2242 VALENTINE AVENUE",
+   "unitsRes": 8,
+   "buildingClass": "C1",
+   "yearBuilt": 1925
+  },
+  {
+   "bbl": "2031450021",
+   "address": "308 EAST 183 STREET",
+   "unitsRes": 8,
+   "buildingClass": "C1",
+   "yearBuilt": 1925
+  },
+  {
+   "bbl": "2031450024",
+   "address": "314 EAST 183 STREET",
+   "unitsRes": 8,
+   "buildingClass": "C1",
+   "yearBuilt": 1925
+  },
+  {
+   "bbl": "2031460063",
+   "address": "2321 TIEBOUT AVENUE",
+   "unitsRes": 52,
+   "buildingClass": "C1",
+   "yearBuilt": 1917
+  },
+  {
+   "bbl": "2031930001",
+   "address": "2042 GRAND AVENUE",
+   "unitsRes": 50,
+   "buildingClass": "C7",
+   "yearBuilt": 1923
+  }
+ ],
+ "landlords": [
+  {
+   "nodeId": 62399,
+   "name": "JUMELIA ABRAHAMSON",
+   "businessAddress": "2751 GRAND CONCOURSE, BRONX NY",
+   "isMasked": true,
+   "bbls": [
+    "2027000001",
+    "2028090037",
+    "2028090039",
+    "2028680129",
+    "2028790117",
+    "2030470067",
+    "2031110010",
+    "2031190029",
+    "2031450012",
+    "2031450021",
+    "2031450024",
+    "2031460063",
+    "2031930001"
+   ]
+  }
+ ],
+ "edges": [],
+ "pluto": [
+  {
+   "bbl": "2027000001",
+   "assem_dist": "79"
+  },
+  {
+   "bbl": "2028090037",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028090039",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028680129",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2028790117",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2030470067",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031110010",
+   "assem_dist": "78"
+  },
+  {
+   "bbl": "2031190029",
+   "assem_dist": "87"
+  },
+  {
+   "bbl": "2031450012",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031450021",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031450024",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031460063",
+   "assem_dist": "86"
+  },
+  {
+   "bbl": "2031930001",
+   "assem_dist": "86"
+  }
+ ],
+ "deeds": [
+  {
+   "bbl": "2027000001",
+   "documentId": "BK_7820036800635",
+   "docType": "DEED",
+   "recordedDate": "1978-08-08",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O FNE WYORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW  YORK",
+    "THE CITY OF NEW ;YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEWYORK",
+    "THE CITY OF NY",
+    "THE CITY OFN EW YORK",
+    "THE CITYO FNEW YORK",
+    "THE CITYOF NEW YORK"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK",
+    "COMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONE ROF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O F FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O FFINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF  THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY O FNEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YO RK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFN EW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFNEW YORK",
+    "COMMISSIONER OF FINANCE OF THEC ITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OFTHE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK COMMISSIONER OF FINANCE OF TH",
+    "THE COMMISSIONER OF FINANCE OF THE CITY OF NEW YOR"
+   ]
+  },
+  {
+   "bbl": "2027000001",
+   "documentId": "FT_2950000720995",
+   "docType": "DEED",
+   "recordedDate": "1988-06-28",
+   "amount": 0,
+   "grantees": [
+    "INTERVALE HOLDING CORP"
+   ],
+   "grantors": [
+    "MAREZ REALTY INC"
+   ]
+  },
+  {
+   "bbl": "2027000001",
+   "documentId": "FT_2960000720996",
+   "docType": "DEED",
+   "recordedDate": "1988-06-28",
+   "amount": 0,
+   "grantees": [
+    "MAREZ REALTY INC."
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2027000001",
+   "documentId": "FT_2580000757058",
+   "docType": "DEED",
+   "recordedDate": "1989-08-03",
+   "amount": 0,
+   "grantees": [
+    "BRONX UNITED IN LEVERAG"
+   ],
+   "grantors": [
+    "INTERVALE HOLDING CORP"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "BK_7520026701899",
+   "docType": "DEED",
+   "recordedDate": "1975-01-03",
+   "amount": 0,
+   "grantees": [
+    "VINOCLIFF REALTIES INC"
+   ],
+   "grantors": [
+    "ZIRMAN IDA"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2000000557200",
+   "docType": "DEED",
+   "recordedDate": "1982-02-11",
+   "amount": 0,
+   "grantees": [
+    "J&H BUSINESS SERVICES"
+   ],
+   "grantors": [
+    "VINOCLIFF REALTIES,INC"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2090000592509",
+   "docType": "DEED",
+   "recordedDate": "1984-03-27",
+   "amount": 0,
+   "grantees": [
+    "MESA, MARIA H."
+   ],
+   "grantors": [
+    "J&H BUSINESS SERVICEINC"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2560000635556",
+   "docType": "DEED",
+   "recordedDate": "1986-03-05",
+   "amount": 0,
+   "grantees": [
+    "AMBIKA REALTY INC."
+   ],
+   "grantors": [
+    "MESA, MARIA H."
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2490000743449",
+   "docType": "DEED",
+   "recordedDate": "1989-03-07",
+   "amount": 0,
+   "grantees": [
+    "263 E. TREMONT AVE CORP"
+   ],
+   "grantors": [
+    "AMBIKA REALTY INC."
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2060000761206",
+   "docType": "DEED",
+   "recordedDate": "1989-09-29",
+   "amount": 0,
+   "grantees": [
+    "1911 ANTHONY AVE RLTY CP"
+   ],
+   "grantors": [
+    "263 E. TREMONT AVE CORP"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2960000873096",
+   "docType": "DEED",
+   "recordedDate": "1993-10-08",
+   "amount": 0,
+   "grantees": [
+    "FEDERAL HOME LN MTGECP"
+   ],
+   "grantors": [
+    "1911 ANTHONY AVE RLTY/DF",
+    "263 E TREMONT AVE CP/DF",
+    "CITY OF NEW YORK/DFT",
+    "KLAUSNER, PAUL J/REF",
+    "NYC DEPT/HOUSING/ETC/DFT",
+    "PORAT, DAVID/DFT",
+    "STATE OF NEW YORK/DFT"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2870005569587",
+   "docType": "DEED",
+   "recordedDate": "1997-04-14",
+   "amount": 0,
+   "grantees": [
+    "TREMONT ANTHONY HOUSINIG DEVELOPMENT FUND CORP."
+   ],
+   "grantors": [
+    "FEDERAL HOME LOAN MORTGAGE CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "FT_2400006741940",
+   "docType": "DEED",
+   "recordedDate": "1999-08-20",
+   "amount": 0,
+   "grantees": [
+    "TREMONT ANTHONY APARTMENTS, L.P."
+   ],
+   "grantors": [
+    "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+   ]
+  },
+  {
+   "bbl": "2028090037",
+   "documentId": "2016062100092004",
+   "docType": "DEED",
+   "recordedDate": "2016-07-05",
+   "amount": 1591436,
+   "grantees": [
+    "THE WILTON HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "TREMONT ANTHONY APARTMENTS, L.P."
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "BK_7520026701899",
+   "docType": "DEED",
+   "recordedDate": "1975-01-03",
+   "amount": 0,
+   "grantees": [
+    "VINOCLIFF REALTIES INC"
+   ],
+   "grantors": [
+    "ZIRMAN IDA"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2000000557200",
+   "docType": "DEED",
+   "recordedDate": "1982-02-11",
+   "amount": 0,
+   "grantees": [
+    "J&H BUSINESS SERVICES"
+   ],
+   "grantors": [
+    "VINOCLIFF REALTIES,INC"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2090000592509",
+   "docType": "DEED",
+   "recordedDate": "1984-03-27",
+   "amount": 0,
+   "grantees": [
+    "MESA, MARIA H."
+   ],
+   "grantors": [
+    "J&H BUSINESS SERVICEINC"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2560000635556",
+   "docType": "DEED",
+   "recordedDate": "1986-03-05",
+   "amount": 0,
+   "grantees": [
+    "AMBIKA REALTY INC."
+   ],
+   "grantors": [
+    "MESA, MARIA H."
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2490000743449",
+   "docType": "DEED",
+   "recordedDate": "1989-03-07",
+   "amount": 0,
+   "grantees": [
+    "263 E. TREMONT AVE CORP"
+   ],
+   "grantors": [
+    "AMBIKA REALTY INC."
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2060000761206",
+   "docType": "DEED",
+   "recordedDate": "1989-09-29",
+   "amount": 0,
+   "grantees": [
+    "1911 ANTHONY AVE RLTY CP"
+   ],
+   "grantors": [
+    "263 E. TREMONT AVE CORP"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2960000873096",
+   "docType": "DEED",
+   "recordedDate": "1993-10-08",
+   "amount": 0,
+   "grantees": [
+    "FEDERAL HOME LN MTGECP"
+   ],
+   "grantors": [
+    "1911 ANTHONY AVE RLTY/DF",
+    "263 E TREMONT AVE CP/DF",
+    "CITY OF NEW YORK/DFT",
+    "KLAUSNER, PAUL J/REF",
+    "NYC DEPT/HOUSING/ETC/DFT",
+    "PORAT, DAVID/DFT",
+    "STATE OF NEW YORK/DFT"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2870005569587",
+   "docType": "DEED",
+   "recordedDate": "1997-04-14",
+   "amount": 0,
+   "grantees": [
+    "TREMONT ANTHONY HOUSINIG DEVELOPMENT FUND CORP."
+   ],
+   "grantors": [
+    "FEDERAL HOME LOAN MORTGAGE CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "FT_2400006741940",
+   "docType": "DEED",
+   "recordedDate": "1999-08-20",
+   "amount": 0,
+   "grantees": [
+    "TREMONT ANTHONY APARTMENTS, L.P."
+   ],
+   "grantors": [
+    "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+   ]
+  },
+  {
+   "bbl": "2028090039",
+   "documentId": "2016062100092004",
+   "docType": "DEED",
+   "recordedDate": "2016-07-05",
+   "amount": 1591436,
+   "grantees": [
+    "THE WILTON HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "TREMONT ANTHONY APARTMENTS, L.P."
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_6920010801784",
+   "docType": "DEED",
+   "recordedDate": "1969-05-29",
+   "amount": 0,
+   "grantees": [
+    "KOLFAX REALTY CORP"
+   ],
+   "grantors": [
+    "ECKSTEIN LILLIAN",
+    "KLEIN MARTIN B"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_6920011000278",
+   "docType": "DEED",
+   "recordedDate": "1969-06-18",
+   "amount": 0,
+   "grantees": [
+    "GESELE SEIDENWAR",
+    "IDA SEIDENWAR",
+    "LORA SEIDE"
+   ],
+   "grantors": [
+    "KOLFAX REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_6920011001217",
+   "docType": "DEED",
+   "recordedDate": "1969-06-24",
+   "amount": 0,
+   "grantees": [
+    "1982 UNIVERSITY AVE CORP"
+   ],
+   "grantors": [
+    "SEIDE LORA",
+    "SEIDENWAR GESELE",
+    "SEIDENWAR IDA"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_7320020000668",
+   "docType": "DEED",
+   "recordedDate": "1973-01-11",
+   "amount": 0,
+   "grantees": [
+    "MERY TOM"
+   ],
+   "grantors": [
+    "1982 UNIVERSITY AVENUE CORP"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_7620030801936",
+   "docType": "DEED",
+   "recordedDate": "1976-07-02",
+   "amount": 0,
+   "grantees": [
+    "LING & ELIZABETH CORP"
+   ],
+   "grantors": [
+    "TOM MERY"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "BK_7820036800635",
+   "docType": "DEED",
+   "recordedDate": "1978-08-08",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O FNE WYORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW  YORK",
+    "THE CITY OF NEW ;YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEWYORK",
+    "THE CITY OF NY",
+    "THE CITY OFN EW YORK",
+    "THE CITYO FNEW YORK",
+    "THE CITYOF NEW YORK"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK",
+    "COMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONE ROF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O F FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER O FFINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF  THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY O FNEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW ;YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YO RK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFN EW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OFNEW YORK",
+    "COMMISSIONER OF FINANCE OF THEC ITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OFTHE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW  YORK",
+    "COMMISSIONER OF FINANCE THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK COMMISSIONER OF FINANCE OF TH",
+    "THE COMMISSIONER OF FINANCE OF THE CITY OF NEW YOR"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "FT_2420000738642",
+   "docType": "DEED",
+   "recordedDate": "1989-01-12",
+   "amount": 0,
+   "grantees": [
+    "REBUILD ASSOCIATES"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028680129",
+   "documentId": "2010060100084001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-09",
+   "amount": 6733535,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "REBUILD ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_6720028500316",
+   "docType": "DEED",
+   "recordedDate": "1967-11-14",
+   "amount": 0,
+   "grantees": [
+    "MYSTIC REALTY CORP"
+   ],
+   "grantors": [
+    "ADAR EQUITIES INC"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7120015700934",
+   "docType": "DEED",
+   "recordedDate": "1971-06-09",
+   "amount": 0,
+   "grantees": [
+    "HELLO REALTY CORP"
+   ],
+   "grantors": [
+    "MARKEWICH DANIEL REF",
+    "MYSTIC REALTY CORP ETAL DFDTS"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7120015700936",
+   "docType": "DEED",
+   "recordedDate": "1971-06-09",
+   "amount": 0,
+   "grantees": [
+    "JUNE REALTY CO"
+   ],
+   "grantors": [
+    "HELLO REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7220018400745",
+   "docType": "DEED",
+   "recordedDate": "1972-06-08",
+   "amount": 0,
+   "grantees": [
+    "DAVID TEPPER",
+    "HARRY TALAN",
+    "SOLOMON BERGER"
+   ],
+   "grantors": [
+    "JUNE REALTY CO"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7620030701331",
+   "docType": "DEED",
+   "recordedDate": "1976-06-17",
+   "amount": 0,
+   "grantees": [
+    "BERNARD GENDELS"
+   ],
+   "grantors": [
+    "BERGER SOLOMON",
+    "TEPPER DAVID",
+    "TOLAN HARRY"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7620030800999",
+   "docType": "DEED",
+   "recordedDate": "1976-06-28",
+   "amount": 0,
+   "grantees": [
+    "DELMAR OPERATING CORP"
+   ],
+   "grantors": [
+    "GENDELS BERNARD"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_7920038200408",
+   "docType": "DEED",
+   "recordedDate": "1979-01-24",
+   "amount": 0,
+   "grantees": [
+    "ANTONIO MORALES"
+   ],
+   "grantors": [
+    "DELMAR OPERATING CORP"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_8120045300612",
+   "docType": "DEED",
+   "recordedDate": "1981-09-14",
+   "amount": 0,
+   "grantees": [
+    "EMILIO P GARCIA"
+   ],
+   "grantors": [
+    "MORALES ANTONIO"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "BK_8120045501005",
+   "docType": "DEED",
+   "recordedDate": "1981-10-05",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O F NEW YORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NY"
+   ],
+   "grantors": [
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANC EOF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITYOF NEW YORK",
+    "COMMISSIONER OF FINANCEOF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "FT_2320000769832",
+   "docType": "DEED",
+   "recordedDate": "1990-01-11",
+   "amount": 0,
+   "grantees": [
+    "BUILD ROUND II ASSOCIATE"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2028790117",
+   "documentId": "2010061600442001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-23",
+   "amount": 3639734,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD ROUND II ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "BK_6620014400159",
+   "docType": "DEED",
+   "recordedDate": "1966-11-01",
+   "amount": 0,
+   "grantees": [
+    "LUCILLE S KIMBLE"
+   ],
+   "grantors": [
+    "COLIN FRED",
+    "FISCHER AUGUSTA M",
+    "HANTMAN ABRAHAM",
+    "HANTMAN JOSEPH",
+    "KIMBLE LUCILLE S",
+    "MANN ROSE K",
+    "ROSE LILY H",
+    "ROSENBLATT FRANCES B"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "BK_6620014400165",
+   "docType": "DEED",
+   "recordedDate": "1966-11-01",
+   "amount": 0,
+   "grantees": [
+    "ABRAHAM HANTMAN",
+    "AUGUSTA M FISCHER",
+    "FRANCES B ROSENBLATT",
+    "JOSEPH HANTMAN",
+    "LILY H ROSE",
+    "ROSE K MANN"
+   ],
+   "grantors": [
+    "KIMBLE LUCILLE S"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "BK_7220019900886",
+   "docType": "DEED",
+   "recordedDate": "1972-12-28",
+   "amount": 0,
+   "grantees": [
+    "DAVID J ROSENBLATT",
+    "MATTHEW A ROSENBLATT"
+   ],
+   "grantors": [
+    "ROSENBLATT FRANCES B"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "BK_7520029301574",
+   "docType": "DEED",
+   "recordedDate": "1975-12-05",
+   "amount": 0,
+   "grantees": [
+    "ETIENNE REALTY CORP"
+   ],
+   "grantors": [
+    "FISCHER AUGUSTA",
+    "HANTMAN ABRAHAM",
+    "HANTMAN JOSEPH H",
+    "MANN ROSE K",
+    "ROSE LILY H",
+    "ROSENBLATT DAVID J",
+    "ROSENBLATT FRANCIS B",
+    "ROSENBLATT MATTHEW A"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "FT_2530000598753",
+   "docType": "DEED",
+   "recordedDate": "1984-07-19",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "FT_2320000769832",
+   "docType": "DEED",
+   "recordedDate": "1990-01-11",
+   "amount": 0,
+   "grantees": [
+    "BUILD ROUND II ASSOCIATE"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2030470067",
+   "documentId": "2010061600442001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-23",
+   "amount": 3639734,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD ROUND II ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031110010",
+   "documentId": "BK_7620031801624",
+   "docType": "DEED",
+   "recordedDate": "1976-11-05",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "MANUFACTURERS HANOVER TRUST COMPANY",
+    "THE CITY OF NEW YOR K",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NEWYORK",
+    "THE CITY OF NY"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE OF CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "FIANANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "FINANCE ADM OF CITY OF NEW YORK",
+    "FINANCE ADMINISTRATION OF CITY OF NEW YORK",
+    "FINANCE ADMINISTRATION OF THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF NYC",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW ;YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEW YORK",
+    "FINANCE ADMINISTRATOR OF THE CITY OF NEWYORK",
+    "FINANCE ADMINSITRATOR OF THE CITY OF NEW YORK",
+    "FINANCE ADMINSTRATOR OF THE CITY OF NEW YORK",
+    "LENZO CARMELO",
+    "LENZO TERESA",
+    "THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031110010",
+   "documentId": "FT_2100000743510",
+   "docType": "DEED",
+   "recordedDate": "1989-03-08",
+   "amount": 0,
+   "grantees": [
+    "BUILD-CROTONA ASSOCIATES"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031110010",
+   "documentId": "2010062400586001",
+   "docType": "DEED",
+   "recordedDate": "2010-07-07",
+   "amount": 1931118,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD-CROTONA ASSOCIATES LIMITED PARTNERSHIP"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "BK_7420023500764",
+   "docType": "DEED",
+   "recordedDate": "1974-01-07",
+   "amount": 0,
+   "grantees": [
+    "ALICE L KULICK"
+   ],
+   "grantors": [
+    "MORRIS PARK REALTY CORPORATION"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "BK_7420023500766",
+   "docType": "DEED",
+   "recordedDate": "1974-01-07",
+   "amount": 0,
+   "grantees": [
+    "MORRIS PARK REALTY CORPORATION"
+   ],
+   "grantors": [
+    "KULICK ALICE K"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "BK_7820035500237",
+   "docType": "DEED",
+   "recordedDate": "1978-03-02",
+   "amount": 0,
+   "grantees": [
+    "EVEREST REALTY CORP"
+   ],
+   "grantors": [
+    "KULICK ALICE L"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "BK_7820036801953",
+   "docType": "DEED",
+   "recordedDate": "1978-08-16",
+   "amount": 0,
+   "grantees": [
+    "CHETAN REALTY CORP"
+   ],
+   "grantors": [
+    "EVEREST REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "BK_7920040800572",
+   "docType": "DEED",
+   "recordedDate": "1979-12-31",
+   "amount": 0,
+   "grantees": [
+    "ARUNDHA REALTY CORP"
+   ],
+   "grantors": [
+    "CHETAN REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "FT_2190000556719",
+   "docType": "DEED",
+   "recordedDate": "1982-02-01",
+   "amount": 0,
+   "grantees": [
+    "2104 CROTONA CORP."
+   ],
+   "grantors": [
+    "ARUNDHA REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "FT_2540000570154",
+   "docType": "DEED",
+   "recordedDate": "1982-12-27",
+   "amount": 0,
+   "grantees": [
+    "RUSSANY REALTY CORP."
+   ],
+   "grantors": [
+    "2104 CROTONA CORP."
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "FT_2740000581674",
+   "docType": "DEED",
+   "recordedDate": "1983-08-30",
+   "amount": 0,
+   "grantees": [
+    "CROTERO REALTY CORP."
+   ],
+   "grantors": [
+    "RUSSANY REALTY CORP."
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "FT_2120000625412",
+   "docType": "DEED",
+   "recordedDate": "1985-10-01",
+   "amount": 0,
+   "grantees": [
+    "NYC"
+   ],
+   "grantors": [
+    "COMMISSIONER/FINANCE/NYC"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "FT_2420000738642",
+   "docType": "DEED",
+   "recordedDate": "1989-01-12",
+   "amount": 0,
+   "grantees": [
+    "REBUILD ASSOCIATES"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031190029",
+   "documentId": "2010060100084001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-09",
+   "amount": 6733535,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "REBUILD ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031450012",
+   "documentId": "BK_7420026101564",
+   "docType": "DEED",
+   "recordedDate": "1974-10-17",
+   "amount": 0,
+   "grantees": [
+    "2242 VALENTINE AVENUE CORP"
+   ],
+   "grantors": [
+    "ELMRAY REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031450012",
+   "documentId": "BK_8120045501005",
+   "docType": "DEED",
+   "recordedDate": "1981-10-05",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O F NEW YORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NY"
+   ],
+   "grantors": [
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANC EOF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITYOF NEW YORK",
+    "COMMISSIONER OF FINANCEOF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031450012",
+   "documentId": "FT_2320000769832",
+   "docType": "DEED",
+   "recordedDate": "1990-01-11",
+   "amount": 0,
+   "grantees": [
+    "BUILD ROUND II ASSOCIATE"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031450012",
+   "documentId": "2010061600442001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-23",
+   "amount": 3639734,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD ROUND II ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031450021",
+   "documentId": "BK_7120016400480",
+   "docType": "DEED",
+   "recordedDate": "1971-09-03",
+   "amount": 0,
+   "grantees": [
+    "SARAH HOFFMAN"
+   ],
+   "grantors": [
+    "EAST 183RD STREET CORP"
+   ]
+  },
+  {
+   "bbl": "2031450021",
+   "documentId": "BK_7120016400483",
+   "docType": "DEED",
+   "recordedDate": "1971-09-03",
+   "amount": 0,
+   "grantees": [
+    "ELAINE HALLIGAN"
+   ],
+   "grantors": [
+    "HOFFMAN SARAH"
+   ]
+  },
+  {
+   "bbl": "2031450021",
+   "documentId": "FT_2530000598753",
+   "docType": "DEED",
+   "recordedDate": "1984-07-19",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE"
+   ]
+  },
+  {
+   "bbl": "2031450021",
+   "documentId": "FT_2320000769832",
+   "docType": "DEED",
+   "recordedDate": "1990-01-11",
+   "amount": 0,
+   "grantees": [
+    "BUILD ROUND II ASSOCIATE"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031450021",
+   "documentId": "2010061600442001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-23",
+   "amount": 3639734,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD ROUND II ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7020012700204",
+   "docType": "DEED",
+   "recordedDate": "1970-02-20",
+   "amount": 0,
+   "grantees": [
+    "BOUT REALTY CORP"
+   ],
+   "grantors": [
+    "HARTMAN ALEXANDER ET AL DFDTS",
+    "HECHT HARRIET"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7120015601745",
+   "docType": "DEED",
+   "recordedDate": "1971-06-01",
+   "amount": 0,
+   "grantees": [
+    "FABAC REALTY CORP"
+   ],
+   "grantors": [
+    "BOUT REALTY CORP",
+    "TEE CITY REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7720033500182",
+   "docType": "DEED",
+   "recordedDate": "1977-06-14",
+   "amount": 0,
+   "grantees": [
+    "BHARAT APARTMENTS INC"
+   ],
+   "grantors": [
+    "FABAC REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7920038601561",
+   "docType": "DEED",
+   "recordedDate": "1979-03-23",
+   "amount": 0,
+   "grantees": [
+    "OIL CITY PETROLEUM CO INC"
+   ],
+   "grantors": [
+    "BAHARAT APARTMENTS INC RESPONDENT",
+    "PICHLER EDWARD A",
+    "SHERIFF OF THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7920038601563",
+   "docType": "DEED",
+   "recordedDate": "1979-03-23",
+   "amount": 0,
+   "grantees": [
+    "OIL CITY PROPERTIES INC"
+   ],
+   "grantors": [
+    "OIL CITY PETROLEUM CO INC"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7920039801069",
+   "docType": "DEED",
+   "recordedDate": "1979-08-28",
+   "amount": 0,
+   "grantees": [
+    "OIL CITY PROPERTIES INC"
+   ],
+   "grantors": [
+    "OIL CITY PETROLEUM CO INC"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_7920040800081",
+   "docType": "DEED",
+   "recordedDate": "1979-12-27",
+   "amount": 0,
+   "grantees": [
+    "800 FOX STREET REALTY CORP"
+   ],
+   "grantors": [
+    "OIL CITY PROPERTIES INC"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "BK_8020043101516",
+   "docType": "DEED",
+   "recordedDate": "1980-12-01",
+   "amount": 0,
+   "grantees": [
+    "LAJ REALTY CORP"
+   ],
+   "grantors": [
+    "800 FOX ST REALTY CORP"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "FT_2530000598753",
+   "docType": "DEED",
+   "recordedDate": "1984-07-19",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "FT_2320000769832",
+   "docType": "DEED",
+   "recordedDate": "1990-01-11",
+   "amount": 0,
+   "grantees": [
+    "BUILD ROUND II ASSOCIATE"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031450024",
+   "documentId": "2010061600442001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-23",
+   "amount": 3639734,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "BUILD ROUND II ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031460063",
+   "documentId": "BK_6620011100029",
+   "docType": "DEED",
+   "recordedDate": "1966-08-12",
+   "amount": 0,
+   "grantees": [
+    "PANZY REALTY CORP"
+   ],
+   "grantors": [
+    "2321 TIEBOUT INC"
+   ]
+  },
+  {
+   "bbl": "2031460063",
+   "documentId": "BK_8120045501005",
+   "docType": "DEED",
+   "recordedDate": "1981-10-05",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK",
+    "CITY OF NY",
+    "THE CITY O F NEW YORK",
+    "THE CITY O FNEW YORK",
+    "THE CITY OF NE WYORK",
+    "THE CITY OF NEW YORK",
+    "THE CITY OF NY"
+   ],
+   "grantors": [
+    "COMMISIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANC EOF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NE WYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEW YORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NEWYORK",
+    "COMMISSIONER OF FINANCE OF THE CITY OF NY",
+    "COMMISSIONER OF FINANCE OF THE CITYOF NEW YORK",
+    "COMMISSIONER OF FINANCEOF THE CITY OF NEW YORK",
+    "THE CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031460063",
+   "documentId": "FT_2420000738642",
+   "docType": "DEED",
+   "recordedDate": "1989-01-12",
+   "amount": 0,
+   "grantees": [
+    "REBUILD ASSOCIATES"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031460063",
+   "documentId": "2010060100084001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-09",
+   "amount": 6733535,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "REBUILD ASSOCIATES"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_6620014600190",
+   "docType": "DEED",
+   "recordedDate": "1966-11-07",
+   "amount": 0,
+   "grantees": [
+    "BURNSIDE EQUITIES CORP"
+   ],
+   "grantors": [
+    "2042 GRAND AVENUE CORPORATION",
+    "2042 GRAND AVENUE INC"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_6720017800144",
+   "docType": "DEED",
+   "recordedDate": "1967-02-01",
+   "amount": 0,
+   "grantees": [
+    "BURNSIDE EQUITIES CO"
+   ],
+   "grantors": [
+    "BURNSIDE EQUITIES CORP"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_6720024100235",
+   "docType": "DEED",
+   "recordedDate": "1967-07-28",
+   "amount": 0,
+   "grantees": [
+    "LEA ZIPERMAN"
+   ],
+   "grantors": [
+    "BURNSIDE EQUITIES CO",
+    "LAMPERT JACOB S",
+    "SOLTZER STANLEY PARTNERS"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_6820009300930",
+   "docType": "DEED",
+   "recordedDate": "1968-10-07",
+   "amount": 0,
+   "grantees": [
+    "2042 REALTY CORP"
+   ],
+   "grantors": [
+    "ZIPERMAN LEA"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_7020012401822",
+   "docType": "DEED",
+   "recordedDate": "1970-01-19",
+   "amount": 0,
+   "grantees": [
+    "HARLEM SAVINGS BANK"
+   ],
+   "grantors": [
+    "BURNSIDE EQUITIES CORP ET AL DFDTS",
+    "LEVIN WILLIAM REF"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_7220018601009",
+   "docType": "DEED",
+   "recordedDate": "1972-07-07",
+   "amount": 0,
+   "grantees": [
+    "819 PROPERTIES INC"
+   ],
+   "grantors": [
+    "HARLEM SAVINGS BANK"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_7220018601796",
+   "docType": "DEED",
+   "recordedDate": "1972-07-13",
+   "amount": 0,
+   "grantees": [
+    "BURTON A GOLDBERG",
+    "HARRY M WILES",
+    "HOWARD PARNES",
+    "MURRAY STARK"
+   ],
+   "grantors": [
+    "819 PROPERTIES INC"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "BK_7720034801524",
+   "docType": "DEED",
+   "recordedDate": "1977-12-05",
+   "amount": 0,
+   "grantees": [
+    "BHARAT APARTMENTS INC"
+   ],
+   "grantors": [
+    "GOLDBERG BURTON A",
+    "PARNES HOWARD",
+    "STARK MURRAY",
+    "WILES HARRY M"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "FT_2530000598753",
+   "docType": "DEED",
+   "recordedDate": "1984-07-19",
+   "amount": 0,
+   "grantees": [
+    "CITY OF NEW YORK"
+   ],
+   "grantors": [
+    "COMMISSIONER OF FINANCE"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "FT_2420000738642",
+   "docType": "DEED",
+   "recordedDate": "1989-01-12",
+   "amount": 0,
+   "grantees": [
+    "REBUILD ASSOCIATES"
+   ],
+   "grantors": [
+    "CITY OF NEW YORK"
+   ]
+  },
+  {
+   "bbl": "2031930001",
+   "documentId": "2010060100084001",
+   "docType": "DEED",
+   "recordedDate": "2010-06-09",
+   "amount": 6733535,
+   "grantees": [
+    "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+   ],
+   "grantors": [
+    "REBUILD ASSOCIATES"
+   ]
+  }
+ ],
+ "hpd": [
+  {
+   "bbl": "2027000001",
+   "registrationid": 222691,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "CORP",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2027000001",
+   "registrationid": 222691,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "CORP",
+   "corporationname": "BUILD INC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2027000001",
+   "registrationid": 222691,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "CORP",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2027000001",
+   "registrationid": 222691,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "CORP",
+   "corporationname": null,
+   "firstname": "RAYMOND",
+   "lastname": "RAMOS",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028090037",
+   "registrationid": 210270,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028090037",
+   "registrationid": 210270,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "THE WILTON HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028090037",
+   "registrationid": 210270,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028090037",
+   "registrationid": 210270,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JULIO",
+   "lastname": "DESCHAMPS",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028090039",
+   "registrationid": 207734,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028090039",
+   "registrationid": 207734,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "THE WILTON HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028090039",
+   "registrationid": 207734,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028090039",
+   "registrationid": 207734,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JULIO",
+   "lastname": "DESCHAMPS",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028680129",
+   "registrationid": 215473,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028680129",
+   "registrationid": 215473,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028680129",
+   "registrationid": 215473,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028680129",
+   "registrationid": 215473,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "HECTOR",
+   "lastname": "BONILLA",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2028790117",
+   "registrationid": 209870,
+   "lastregistrationdate": "2026-09-28",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2028790117",
+   "registrationid": 209870,
+   "lastregistrationdate": "2026-09-28",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028790117",
+   "registrationid": 209870,
+   "lastregistrationdate": "2026-09-28",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2028790117",
+   "registrationid": 209870,
+   "lastregistrationdate": "2026-09-28",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "CHRISTOPHER",
+   "lastname": "RUSCALLADA",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2030470067",
+   "registrationid": 209760,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2030470067",
+   "registrationid": 209760,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2030470067",
+   "registrationid": 209760,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2030470067",
+   "registrationid": 209760,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "ANDY",
+   "lastname": "CRUZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031110010",
+   "registrationid": 211189,
+   "lastregistrationdate": "2026-09-28",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031110010",
+   "registrationid": 211189,
+   "lastregistrationdate": "2026-09-28",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031110010",
+   "registrationid": 211189,
+   "lastregistrationdate": "2026-09-28",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031110010",
+   "registrationid": 211189,
+   "lastregistrationdate": "2026-09-28",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "NESTOR",
+   "lastname": "HERNANDEZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031190029",
+   "registrationid": 209885,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031190029",
+   "registrationid": 209885,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031190029",
+   "registrationid": 209885,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031190029",
+   "registrationid": 209885,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "MANUEL",
+   "lastname": "GUERRERO",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031450012",
+   "registrationid": 209413,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031450012",
+   "registrationid": 209413,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450012",
+   "registrationid": 209413,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450012",
+   "registrationid": 209413,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "WELLINGTON",
+   "lastname": "MATOS",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031450021",
+   "registrationid": 206436,
+   "lastregistrationdate": "2026-09-28",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031450021",
+   "registrationid": 206436,
+   "lastregistrationdate": "2026-09-28",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450021",
+   "registrationid": 206436,
+   "lastregistrationdate": "2026-09-28",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450021",
+   "registrationid": 206436,
+   "lastregistrationdate": "2026-09-28",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "WELLINGTOn",
+   "lastname": "MATOs",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031450024",
+   "registrationid": 203312,
+   "lastregistrationdate": "2025-09-17",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031450024",
+   "registrationid": 203312,
+   "lastregistrationdate": "2025-09-17",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450024",
+   "registrationid": 203312,
+   "lastregistrationdate": "2025-09-17",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031450024",
+   "registrationid": 203312,
+   "lastregistrationdate": "2025-09-17",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "ANGEL",
+   "lastname": "ACEVEDO",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031460063",
+   "registrationid": 203391,
+   "lastregistrationdate": "2026-09-20",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031460063",
+   "registrationid": 203391,
+   "lastregistrationdate": "2026-09-20",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031460063",
+   "registrationid": 203391,
+   "lastregistrationdate": "2026-09-20",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031460063",
+   "registrationid": 203391,
+   "lastregistrationdate": "2026-09-20",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "DIONICIO",
+   "lastname": "CRUZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  },
+  {
+   "bbl": "2031930001",
+   "registrationid": 204288,
+   "lastregistrationdate": "2026-09-26",
+   "type": "Agent",
+   "contactdescription": "HDFC",
+   "corporationname": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "firstname": "MARK",
+   "lastname": "BOURBEAU",
+   "businesshousenumber": "869",
+   "businessstreetname": "MORRIS PARK AVENUE",
+   "businessapartment": "2FLOOR",
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10462"
+  },
+  {
+   "bbl": "2031930001",
+   "registrationid": 204288,
+   "lastregistrationdate": "2026-09-26",
+   "type": "CorporateOwner",
+   "contactdescription": "HDFC",
+   "corporationname": "RECLAIM HDFC",
+   "firstname": null,
+   "lastname": null,
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031930001",
+   "registrationid": 204288,
+   "lastregistrationdate": "2026-09-26",
+   "type": "HeadOfficer",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "JUMELIA",
+   "lastname": "ABRAHAMSON",
+   "businesshousenumber": "2751",
+   "businessstreetname": "GRAND CONCOURSE",
+   "businessapartment": null,
+   "businesscity": "Bronx",
+   "businessstate": "NY",
+   "businesszip": "10468"
+  },
+  {
+   "bbl": "2031930001",
+   "registrationid": 204288,
+   "lastregistrationdate": "2026-09-26",
+   "type": "SiteManager",
+   "contactdescription": "HDFC",
+   "corporationname": null,
+   "firstname": "DOMINGO",
+   "lastname": "MELENDEZ",
+   "businesshousenumber": null,
+   "businessstreetname": null,
+   "businessapartment": null,
+   "businesscity": null,
+   "businessstate": null,
+   "businesszip": null
+  }
+ ],
+ "hubs": [
+  {
+   "pre": "2751 GRAND CONCOURSE",
+   "nodes": 10,
+   "names": 9,
+   "portfolios": 9,
+   "maskedRows": 10
+  }
+ ],
+ "acris_docs": [
+  {
+   "documentid": "2008092300277001",
+   "doctype": "AGMT",
+   "docdate": "2005-12-01",
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2010060100084002",
+   "doctype": "AGMT",
+   "docdate": "2010-05-25",
+   "docamount": 6733535,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2010060100084003",
+   "doctype": "AGMT",
+   "docdate": "2010-05-28",
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2010061600442003",
+   "doctype": "AGMT",
+   "docdate": "2010-06-07",
+   "docamount": 3639734,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "2010061600442004",
+   "doctype": "AGMT",
+   "docdate": "2010-06-07",
+   "docamount": 0,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "2016062100092001",
+   "doctype": "SAT",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092002",
+   "doctype": "SAT",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092003",
+   "doctype": "SAT",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092005",
+   "doctype": "ASST",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092007",
+   "doctype": "SAT",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092008",
+   "doctype": "AGMT",
+   "docdate": "2016-06-13",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2016062100092009",
+   "doctype": "MTGE",
+   "docdate": "2016-06-13",
+   "docamount": 1651000,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "2021010701160001",
+   "doctype": "ASST",
+   "docdate": "2020-12-30",
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2021010701160002",
+   "doctype": "ASST",
+   "docdate": "2020-12-30",
+   "docamount": 0,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "2021010701160003",
+   "doctype": "AGMT",
+   "docdate": "2020-12-30",
+   "docamount": 10373269,
+   "bbls": [
+    "2028680129",
+    "2028790117",
+    "2030470067",
+    "2031110010",
+    "2031190029",
+    "2031450012",
+    "2031450021",
+    "2031450024",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2021010701160004",
+   "doctype": "AGMT",
+   "docdate": "2020-12-30",
+   "docamount": 981118,
+   "bbls": [
+    "2028680129",
+    "2028790117",
+    "2030470067",
+    "2031110010",
+    "2031190029",
+    "2031450012",
+    "2031450021",
+    "2031450024",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "2021010701160005",
+   "doctype": "SPRD",
+   "docdate": "2020-12-30",
+   "docamount": 969095,
+   "bbls": [
+    "2028680129",
+    "2028790117",
+    "2030470067",
+    "2031110010",
+    "2031190029",
+    "2031450012",
+    "2031450021",
+    "2031450024",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "BK_7520026701901",
+   "doctype": "MTGE",
+   "docdate": "1975-01-03",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "BK_7920040700676",
+   "doctype": "ASST",
+   "docdate": "1979-12-17",
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2010000557201",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 5000,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2010000657301",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2010005569901",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2070005569807",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 117384,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2090007505709",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2130007473113",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2140000557214",
+   "doctype": "SAT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2150007505715",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 175000,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2190007472119",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2200000636820",
+   "doctype": "SAT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2200007505820",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2210005569821",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 192616,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2310000761231",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2310000769831",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "FT_2310005569931",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2330000769833",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "FT_2340000769834",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 4182234,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "FT_2350000769835",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028790117",
+    "2030470067",
+    "2031450012",
+    "2031450021",
+    "2031450024"
+   ]
+  },
+  {
+   "documentid": "FT_2360007473136",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2430000738643",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 8838785,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "FT_2440000738644",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "FT_2450000738645",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "FT_2460000738646",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028680129",
+    "2031190029",
+    "2031460063",
+    "2031930001"
+   ]
+  },
+  {
+   "documentid": "FT_2490000584549",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 8300,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2500000743450",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 610646,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2500007473150",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2510000743451",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2520000743452",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2530000743453",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2530007446453",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2540000743454",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2550000743455",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2550005569755",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 28332,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2560000743456",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2560006988756",
+   "doctype": "SAT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2570000635557",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 248000,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2570005569857",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2700007473170",
+   "doctype": "ASST",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2710005569771",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 46491,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2820005569782",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 590325,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2870005569887",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2870007506387",
+   "doctype": "AGMT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2900000743190",
+   "doctype": "SAT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2940000635594",
+   "doctype": "SAT",
+   "docdate": null,
+   "docamount": 0,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2950005569795",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 968599,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2970000600797",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 20500,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  },
+  {
+   "documentid": "FT_2980000600798",
+   "doctype": "MTGE",
+   "docdate": null,
+   "docamount": 17500,
+   "bbls": [
+    "2028090037",
+    "2028090039"
+   ]
+  }
+ ],
+ "acris_parties": [
+  {
+   "documentid": "2008092300277001",
+   "partytype": 1,
+   "name": "REBUILD ASSOCIATES"
+  },
+  {
+   "documentid": "2008092300277001",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2010060100084002",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2010060100084002",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK, ACTING THROUGH DEPT OF HPD"
+  },
+  {
+   "documentid": "2010060100084003",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2010060100084003",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK, ACTING THROUGH DEPT OF HPD"
+  },
+  {
+   "documentid": "2010061600442003",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2010061600442003",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2010061600442004",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2010061600442004",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2016062100092001",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092001",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORP"
+  },
+  {
+   "documentid": "2016062100092002",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092002",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORP"
+  },
+  {
+   "documentid": "2016062100092003",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092003",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORP"
+  },
+  {
+   "documentid": "2016062100092005",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "2016062100092005",
+   "partytype": 2,
+   "name": "THE WILTON HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092007",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "2016062100092007",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK THROUGH HPD"
+  },
+  {
+   "documentid": "2016062100092008",
+   "partytype": 1,
+   "name": "NYC HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "2016062100092008",
+   "partytype": 1,
+   "name": "THE WILTON HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092008",
+   "partytype": 2,
+   "name": "THE CITY OF NEW YORK THROUGH HPD"
+  },
+  {
+   "documentid": "2016062100092009",
+   "partytype": 1,
+   "name": "THE WILTON HOUSING DEVELOPMENT FUND CORP"
+  },
+  {
+   "documentid": "2016062100092009",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORP"
+  },
+  {
+   "documentid": "2021010701160001",
+   "partytype": 1,
+   "name": "CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2021010701160001",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "2021010701160002",
+   "partytype": 1,
+   "name": "CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2021010701160002",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "2021010701160003",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2021010701160003",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT COPORATION"
+  },
+  {
+   "documentid": "2021010701160004",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2021010701160004",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK"
+  },
+  {
+   "documentid": "2021010701160005",
+   "partytype": 1,
+   "name": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION"
+  },
+  {
+   "documentid": "2021010701160005",
+   "partytype": 2,
+   "name": "HOUSING TRUST FUND CORPORATION"
+  },
+  {
+   "documentid": "BK_7520026701901",
+   "partytype": 1,
+   "name": "VINOCLIFF REALTIES INC"
+  },
+  {
+   "documentid": "BK_7520026701901",
+   "partytype": 2,
+   "name": "IDA ZIRMAN"
+  },
+  {
+   "documentid": "BK_7920040700676",
+   "partytype": 1,
+   "name": "ZIRMAN IDA"
+  },
+  {
+   "documentid": "BK_7920040700676",
+   "partytype": 2,
+   "name": "CLIFTON CHRISTOPHER"
+  },
+  {
+   "documentid": "FT_2010000557201",
+   "partytype": 1,
+   "name": "J&H BUSINESS SERVICEINC"
+  },
+  {
+   "documentid": "FT_2010000557201",
+   "partytype": 2,
+   "name": "VINOCLIFF REALTY INC"
+  },
+  {
+   "documentid": "FT_2010000657301",
+   "partytype": 1,
+   "name": "MESA, MARIA H."
+  },
+  {
+   "documentid": "FT_2010000657301",
+   "partytype": 2,
+   "name": "GOMEZ, JOSE FERNANDO"
+  },
+  {
+   "documentid": "FT_2010000657301",
+   "partytype": 2,
+   "name": "LEVINE, LEONARD H./A-I-F"
+  },
+  {
+   "documentid": "FT_2010005569901",
+   "partytype": 1,
+   "name": "NYC HPD"
+  },
+  {
+   "documentid": "FT_2010005569901",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2070005569807",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2070005569807",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2090007505709",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "FT_2090007505709",
+   "partytype": 2,
+   "name": "HPD/NYC"
+  },
+  {
+   "documentid": "FT_2130007473113",
+   "partytype": 1,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2130007473113",
+   "partytype": 2,
+   "name": "NYC HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "FT_2140000557214",
+   "partytype": 1,
+   "name": "VINOCLIFF REALTIES INC."
+  },
+  {
+   "documentid": "FT_2140000557214",
+   "partytype": 2,
+   "name": "ZIRMAN, IDA"
+  },
+  {
+   "documentid": "FT_2150007505715",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENT L.P."
+  },
+  {
+   "documentid": "FT_2150007505715",
+   "partytype": 2,
+   "name": "HPD/NYC"
+  },
+  {
+   "documentid": "FT_2190007472119",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "FT_2190007472119",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2190007472119",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2200000636820",
+   "partytype": 1,
+   "name": "J & H BUSINESS SERVICE"
+  },
+  {
+   "documentid": "FT_2200000636820",
+   "partytype": 2,
+   "name": "CAPITAL NATIONAL BNK/NY"
+  },
+  {
+   "documentid": "FT_2200007505820",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P"
+  },
+  {
+   "documentid": "FT_2200007505820",
+   "partytype": 2,
+   "name": "NYC DHPD"
+  },
+  {
+   "documentid": "FT_2210005569821",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2210005569821",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2310000761231",
+   "partytype": 1,
+   "name": "263 E. TREMONT AVE CORP"
+  },
+  {
+   "documentid": "FT_2310000761231",
+   "partytype": 2,
+   "name": "1911 ANTHONY AVE RLTY CP"
+  },
+  {
+   "documentid": "FT_2310000769831",
+   "partytype": 1,
+   "name": "BUILD ROUND II ASSOC."
+  },
+  {
+   "documentid": "FT_2310000769831",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK (HPD)"
+  },
+  {
+   "documentid": "FT_2310005569931",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUNC CORP."
+  },
+  {
+   "documentid": "FT_2310005569931",
+   "partytype": 2,
+   "name": "FEDERAL HOME LOAN MORTGAGE CORPORATION"
+  },
+  {
+   "documentid": "FT_2330000769833",
+   "partytype": 1,
+   "name": "CITY OF NEW YORK (HPD)"
+  },
+  {
+   "documentid": "FT_2330000769833",
+   "partytype": 2,
+   "name": "BUILD ROUND II ASSOC."
+  },
+  {
+   "documentid": "FT_2340000769834",
+   "partytype": 1,
+   "name": "BUILD ROUND II ASSOCIATE"
+  },
+  {
+   "documentid": "FT_2340000769834",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK/HPD"
+  },
+  {
+   "documentid": "FT_2350000769835",
+   "partytype": 1,
+   "name": "BUILD ROUND II ASSOCIATE"
+  },
+  {
+   "documentid": "FT_2350000769835",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK/HPD"
+  },
+  {
+   "documentid": "FT_2360007473136",
+   "partytype": 1,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2360007473136",
+   "partytype": 2,
+   "name": "NYC HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "FT_2430000738643",
+   "partytype": 1,
+   "name": "REBUILD ASSOCIATES"
+  },
+  {
+   "documentid": "FT_2430000738643",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK/HPD"
+  },
+  {
+   "documentid": "FT_2440000738644",
+   "partytype": 1,
+   "name": "REBUILD ASSOCIATES"
+  },
+  {
+   "documentid": "FT_2440000738644",
+   "partytype": 2,
+   "name": "NYC/HPD"
+  },
+  {
+   "documentid": "FT_2450000738645",
+   "partytype": 1,
+   "name": "CITY OF NEW YORK/HPD"
+  },
+  {
+   "documentid": "FT_2450000738645",
+   "partytype": 2,
+   "name": "REBUILD ASSOCIATES"
+  },
+  {
+   "documentid": "FT_2460000738646",
+   "partytype": 1,
+   "name": "REBUILD ASSOCIATES"
+  },
+  {
+   "documentid": "FT_2460000738646",
+   "partytype": 2,
+   "name": "NYC/HPD"
+  },
+  {
+   "documentid": "FT_2490000584549",
+   "partytype": 1,
+   "name": "J&H BUSINESS SERVICES,IN"
+  },
+  {
+   "documentid": "FT_2490000584549",
+   "partytype": 2,
+   "name": "CAPITAL N'TL BK OF NY"
+  },
+  {
+   "documentid": "FT_2500000743450",
+   "partytype": 1,
+   "name": "263 E. TREMONT AVE CORP"
+  },
+  {
+   "documentid": "FT_2500000743450",
+   "partytype": 2,
+   "name": "THE SKYLAKE STATE"
+  },
+  {
+   "documentid": "FT_2500007473150",
+   "partytype": 1,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2500007473150",
+   "partytype": 2,
+   "name": "NEW YORK CITY HOUSING DEVELOPMENT CORPORATION"
+  },
+  {
+   "documentid": "FT_2510000743451",
+   "partytype": 1,
+   "name": "THE SKYLAKE STATE BANK"
+  },
+  {
+   "documentid": "FT_2510000743451",
+   "partytype": 2,
+   "name": "FEDERAL HME LN MTGECORP"
+  },
+  {
+   "documentid": "FT_2520000743452",
+   "partytype": 1,
+   "name": "263 E. TREMONT AVE CORP"
+  },
+  {
+   "documentid": "FT_2520000743452",
+   "partytype": 2,
+   "name": "SKYLAKE STATE BANK"
+  },
+  {
+   "documentid": "FT_2530000743453",
+   "partytype": 1,
+   "name": "263 EAST TREMONT AVECP"
+  },
+  {
+   "documentid": "FT_2530000743453",
+   "partytype": 2,
+   "name": "SKYLAKE STATE BANK"
+  },
+  {
+   "documentid": "FT_2530007446453",
+   "partytype": 1,
+   "name": "NYS DIVISION OF HOUSING & COMMUNITY RENEWAL"
+  },
+  {
+   "documentid": "FT_2530007446453",
+   "partytype": 2,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "FT_2540000743454",
+   "partytype": 1,
+   "name": "SKYLAKE STATE BANK"
+  },
+  {
+   "documentid": "FT_2540000743454",
+   "partytype": 2,
+   "name": "FEDERAL HOME LN MTGECP"
+  },
+  {
+   "documentid": "FT_2550000743455",
+   "partytype": 1,
+   "name": "INTERNATIONAL FIDELITY"
+  },
+  {
+   "documentid": "FT_2550000743455",
+   "partytype": 1,
+   "name": "LEVINE, LEONARD H./AIF"
+  },
+  {
+   "documentid": "FT_2550000743455",
+   "partytype": 2,
+   "name": "MESA, MARIA H."
+  },
+  {
+   "documentid": "FT_2550005569755",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY LHOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2550005569755",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2560000743456",
+   "partytype": 1,
+   "name": "MESA, MARIA H."
+  },
+  {
+   "documentid": "FT_2560000743456",
+   "partytype": 2,
+   "name": "SKYLAKE STATE BANK"
+  },
+  {
+   "documentid": "FT_2560006988756",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT CORP."
+  },
+  {
+   "documentid": "FT_2560006988756",
+   "partytype": 2,
+   "name": "FEDERAL HOME LOAN MORTGAGE CORP"
+  },
+  {
+   "documentid": "FT_2570000635557",
+   "partytype": 1,
+   "name": "AMBIKA REALTY, INC."
+  },
+  {
+   "documentid": "FT_2570000635557",
+   "partytype": 2,
+   "name": "MESA, MARIA H."
+  },
+  {
+   "documentid": "FT_2570005569857",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2570005569857",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2700007473170",
+   "partytype": 1,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2700007473170",
+   "partytype": 2,
+   "name": "HPD/NYC"
+  },
+  {
+   "documentid": "FT_2710005569771",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2710005569771",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2820005569782",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2820005569782",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2870005569887",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY AVENUE HOUSING DEVEL. FUND CORP."
+  },
+  {
+   "documentid": "FT_2870005569887",
+   "partytype": 2,
+   "name": "CITY OF NEW YORK CITY"
+  },
+  {
+   "documentid": "FT_2870007506387",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY APARTMENTS, L.P."
+  },
+  {
+   "documentid": "FT_2870007506387",
+   "partytype": 2,
+   "name": "NYC HPD"
+  },
+  {
+   "documentid": "FT_2900000743190",
+   "partytype": 1,
+   "name": "MESA, MARIA"
+  },
+  {
+   "documentid": "FT_2900000743190",
+   "partytype": 2,
+   "name": "CENTRAL FEDERAL SVS,FSB"
+  },
+  {
+   "documentid": "FT_2940000635594",
+   "partytype": 1,
+   "name": "J & H BUSINESS SERV.,INC"
+  },
+  {
+   "documentid": "FT_2940000635594",
+   "partytype": 2,
+   "name": "VINOCLIFF REALTIES,INC."
+  },
+  {
+   "documentid": "FT_2950005569795",
+   "partytype": 1,
+   "name": "TREMONT ANTHONY HOUSING DEVELOPMENT FUND CORP."
+  },
+  {
+   "documentid": "FT_2950005569795",
+   "partytype": 2,
+   "name": "CHASE MANHATTAN BANK"
+  },
+  {
+   "documentid": "FT_2970000600797",
+   "partytype": 1,
+   "name": "MESA, MARIA"
+  },
+  {
+   "documentid": "FT_2970000600797",
+   "partytype": 2,
+   "name": "CENTRAL FEDERAL SAVS.FSB"
+  },
+  {
+   "documentid": "FT_2980000600798",
+   "partytype": 1,
+   "name": "MESA, MARIA"
+  },
+  {
+   "documentid": "FT_2980000600798",
+   "partytype": 2,
+   "name": "CENTRAL FEDERAL SAVS.FSB"
+  }
+ ],
+ "prov_deeds": [],
+ "prov_curated": [],
+ "doc_dates": [
+  {
+   "documentid": "2010060100084001",
+   "docdate": "2010-05-25"
+  },
+  {
+   "documentid": "2010061600442001",
+   "docdate": "2010-06-07"
+  },
+  {
+   "documentid": "2010062400586001",
+   "docdate": "2010-06-23"
+  },
+  {
+   "documentid": "2016062100092004",
+   "docdate": "2016-06-13"
+  },
+  {
+   "documentid": "BK_6620011100029",
+   "docdate": "1966-08-12"
+  },
+  {
+   "documentid": "BK_6620014400159",
+   "docdate": "1966-11-01"
+  },
+  {
+   "documentid": "BK_6620014400165",
+   "docdate": "1966-11-01"
+  },
+  {
+   "documentid": "BK_6620014600190",
+   "docdate": "1966-11-07"
+  },
+  {
+   "documentid": "BK_6720017800144",
+   "docdate": "1967-02-01"
+  },
+  {
+   "documentid": "BK_6720024100235",
+   "docdate": "1967-07-28"
+  },
+  {
+   "documentid": "BK_6720028500316",
+   "docdate": "1967-11-14"
+  },
+  {
+   "documentid": "BK_6820009300930",
+   "docdate": "1968-10-07"
+  },
+  {
+   "documentid": "BK_6920010801784",
+   "docdate": "1969-05-29"
+  },
+  {
+   "documentid": "BK_6920011000278",
+   "docdate": "1969-06-18"
+  },
+  {
+   "documentid": "BK_6920011001217",
+   "docdate": "1969-06-24"
+  },
+  {
+   "documentid": "BK_7020012401822",
+   "docdate": "1970-01-19"
+  },
+  {
+   "documentid": "BK_7020012700204",
+   "docdate": "1970-02-20"
+  },
+  {
+   "documentid": "BK_7120015601745",
+   "docdate": "1971-06-01"
+  },
+  {
+   "documentid": "BK_7120015700934",
+   "docdate": "1971-06-09"
+  },
+  {
+   "documentid": "BK_7120015700936",
+   "docdate": "1971-06-09"
+  },
+  {
+   "documentid": "BK_7120016400480",
+   "docdate": "1971-09-03"
+  },
+  {
+   "documentid": "BK_7120016400483",
+   "docdate": "1971-09-03"
+  },
+  {
+   "documentid": "BK_7220018400745",
+   "docdate": "1972-06-08"
+  },
+  {
+   "documentid": "BK_7220018601009",
+   "docdate": "1972-07-07"
+  },
+  {
+   "documentid": "BK_7220018601796",
+   "docdate": "1972-07-13"
+  },
+  {
+   "documentid": "BK_7220019900886",
+   "docdate": "1972-12-28"
+  },
+  {
+   "documentid": "BK_7320020000668",
+   "docdate": "1973-01-11"
+  },
+  {
+   "documentid": "BK_7420023500764",
+   "docdate": "1974-01-07"
+  },
+  {
+   "documentid": "BK_7420023500766",
+   "docdate": "1974-01-07"
+  },
+  {
+   "documentid": "BK_7420026101564",
+   "docdate": "1974-10-17"
+  },
+  {
+   "documentid": "BK_7520026701899",
+   "docdate": "1975-01-03"
+  },
+  {
+   "documentid": "BK_7520029301574",
+   "docdate": "1975-12-05"
+  },
+  {
+   "documentid": "BK_7620030701331",
+   "docdate": "1976-06-17"
+  },
+  {
+   "documentid": "BK_7620030800999",
+   "docdate": "1976-06-28"
+  },
+  {
+   "documentid": "BK_7620030801936",
+   "docdate": "1976-07-02"
+  },
+  {
+   "documentid": "BK_7620031801624",
+   "docdate": "1976-11-05"
+  },
+  {
+   "documentid": "BK_7720033500182",
+   "docdate": "1977-06-14"
+  },
+  {
+   "documentid": "BK_7720034801524",
+   "docdate": "1977-12-05"
+  },
+  {
+   "documentid": "BK_7820035500237",
+   "docdate": "1978-03-02"
+  },
+  {
+   "documentid": "BK_7820036800635",
+   "docdate": "1978-08-08"
+  },
+  {
+   "documentid": "BK_7820036801953",
+   "docdate": "1978-08-16"
+  },
+  {
+   "documentid": "BK_7920038200408",
+   "docdate": "1979-01-24"
+  },
+  {
+   "documentid": "BK_7920038601561",
+   "docdate": "1979-03-23"
+  },
+  {
+   "documentid": "BK_7920038601563",
+   "docdate": "1979-03-23"
+  },
+  {
+   "documentid": "BK_7920039801069",
+   "docdate": "1979-08-28"
+  },
+  {
+   "documentid": "BK_7920040800081",
+   "docdate": "1979-12-27"
+  },
+  {
+   "documentid": "BK_7920040800572",
+   "docdate": "1979-12-31"
+  },
+  {
+   "documentid": "BK_8020043101516",
+   "docdate": "1980-12-01"
+  },
+  {
+   "documentid": "BK_8120045300612",
+   "docdate": "1981-09-14"
+  },
+  {
+   "documentid": "BK_8120045501005",
+   "docdate": "1981-10-05"
+  },
+  {
+   "documentid": "BK_8120045501005",
+   "docdate": "1981-10-05"
+  },
+  {
+   "documentid": "FT_2000000557200",
+   "docdate": "1982-02-05"
+  },
+  {
+   "documentid": "FT_2060000761206",
+   "docdate": "1989-09-08"
+  },
+  {
+   "documentid": "FT_2090000592509",
+   "docdate": "1984-03-19"
+  },
+  {
+   "documentid": "FT_2100000743510",
+   "docdate": "1989-02-10"
+  },
+  {
+   "documentid": "FT_2120000625412",
+   "docdate": "1985-09-30"
+  },
+  {
+   "documentid": "FT_2190000556719",
+   "docdate": "1981-12-30"
+  },
+  {
+   "documentid": "FT_2320000769832",
+   "docdate": "1989-12-28"
+  },
+  {
+   "documentid": "FT_2400006741940",
+   "docdate": "1999-04-14"
+  },
+  {
+   "documentid": "FT_2420000738642",
+   "docdate": "1988-11-23"
+  },
+  {
+   "documentid": "FT_2490000743449",
+   "docdate": "1989-01-25"
+  },
+  {
+   "documentid": "FT_2530000598753",
+   "docdate": "1984-07-11"
+  },
+  {
+   "documentid": "FT_2540000570154",
+   "docdate": "1982-12-21"
+  },
+  {
+   "documentid": "FT_2560000635556",
+   "docdate": "1986-01-14"
+  },
+  {
+   "documentid": "FT_2580000757058",
+   "docdate": "1989-07-25"
+  },
+  {
+   "documentid": "FT_2740000581674",
+   "docdate": "1983-08-15"
+  },
+  {
+   "documentid": "FT_2870005569587",
+   "docdate": "1997-02-06"
+  },
+  {
+   "documentid": "FT_2950000720995",
+   "docdate": "1988-06-17"
+  },
+  {
+   "documentid": "FT_2960000720996",
+   "docdate": "1988-06-17"
+  },
+  {
+   "documentid": "FT_2960000873096",
+   "docdate": "1993-08-10"
+  }
+ ],
+ "prov_company": [],
+ "prov_splink": [],
+ "footprints": [
+  {
+   "name": "JUMELIA ABRAHAMSON",
+   "lots": 13
+  }
+ ],
+ "manager_footprints": [
+  {
+   "name": "ANDY CRUZ",
+   "lots": 1
+  },
+  {
+   "name": "ANGEL ACEVEDO",
+   "lots": 3
+  },
+  {
+   "name": "CHRISTOPHER RUSCALLADA",
+   "lots": 1
+  },
+  {
+   "name": "DIONICIO CRUZ",
+   "lots": 1
+  },
+  {
+   "name": "DOMINGO MELENDEZ",
+   "lots": 1
+  },
+  {
+   "name": "HECTOR BONILLA",
+   "lots": 1
+  },
+  {
+   "name": "JULIO DESCHAMPS",
+   "lots": 2
+  },
+  {
+   "name": "MANUEL GUERRERO",
+   "lots": 1
+  },
+  {
+   "name": "NESTOR HERNANDEZ",
+   "lots": 1
+  },
+  {
+   "name": "RAYMOND RAMOS",
+   "lots": 1
+  },
+  {
+   "name": "SYCAMORE BIRCH MANAGEMENT LLC",
+   "lots": 44
+  },
+  {
+   "name": "WELLINGTON MATOS",
+   "lots": 2
+  }
+ ],
+ "dos": [
+  {
+   "nameKey": "2042 REALTY CORP",
+   "dosId": 7412327,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "2024-09-05",
+   "processName": "2042 REALTY CORP.",
+   "processAddress": "240 GLEN HEAD ROAD",
+   "processAddressEntities": 26
+  },
+  {
+   "nameKey": "MAREZ REALTY INC",
+   "dosId": 1144051,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "1987-02-11",
+   "processName": "MAREZ REALTY INC.",
+   "processAddress": "6305 Kennedy Blvd.",
+   "processAddressEntities": 4
+  },
+  {
+   "nameKey": "MORRIS PARK REALTY CORP",
+   "dosId": 879701,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "1983-12-12",
+   "processName": "MORRIS PARK REALTY CORP.",
+   "processAddress": "1463 MIDLAND AVENUE, SUITE1",
+   "processAddressEntities": 2
+  },
+  {
+   "nameKey": "MORRIS PARK REALTY CORPORATION",
+   "dosId": 117582,
+   "entityType": "DOMESTIC BUSINESS CORPORATION",
+   "jurisdiction": "New York",
+   "filingDate": "1959-02-27",
+   "processName": "E/O I.J. KULICK",
+   "processAddress": "2488 GRAND CONCOURSE",
+   "processAddressEntities": 89
+  },
+  {
+   "nameKey": "RECLAIM HOUSING DEVELOPMENT FUND CORPORATION",
+   "dosId": 3909353,
+   "entityType": "DOMESTIC NOT-FOR-PROFIT CORPORATION (HOUSING DEVELOPMENT FUND COMPANY) (ARTICLE XI)",
+   "jurisdiction": "New York",
+   "filingDate": "2010-02-05",
+   "processName": "C/O BRONX UNITED IN LEVERAGING DOLLARS, INC.",
+   "processAddress": "2751 GRAND CONCOURSE",
+   "processAddressEntities": 83
+  },
+  {
+   "nameKey": "THE WILTON HOUSING DEVELOPMENT FUND CORPORATION",
+   "dosId": 4859595,
+   "entityType": "DOMESTIC NOT-FOR-PROFIT CORPORATION (HOUSING DEVELOPMENT FUND COMPANY) (ARTICLE XI)",
+   "jurisdiction": "New York",
+   "filingDate": "2015-12-07",
+   "processName": "C/O UNHP",
+   "processAddress": "2751 GRAND CONCOURSE",
+   "processAddressEntities": 83
+  },
+  {
+   "nameKey": "TREMONT ANTHONY APARTMENTS LP",
+   "dosId": 2332679,
+   "entityType": "DOMESTIC LIMITED PARTNERSHIP",
+   "jurisdiction": "New York",
+   "filingDate": "1999-01-07",
+   "processName": "THE PARTNERSHIP         C/O UNIVERSITY NEIGHBORHOOD PROGRAM,",
+   "processAddress": "INC/ATTN: EXECUTIVE DIRECTOR",
+   "processAddressEntities": 1
+  }
+ ]
+}

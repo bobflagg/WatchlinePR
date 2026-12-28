@@ -3,7 +3,7 @@
 A LangGraph app that investigates ONE Watchline portfolio within an Assembly District and writes an HTML report on how coherent the portfolio is in that district. Readers: organizers and the Assemblymember's office.
 
 ## Status and rules
-- Planning stage. Docs go in `docs/`, specs in `specs/`, code (later) in `watchline/pr/`.
+- Code started 2026-12-21 (roadmap step 4, evidence collectors). Write code only for the current roadmap step. Docs go in `docs/`, specs in `specs/`, code in `watchline/pr/`, tests in `tests/`.
 - Keep replies short. No walls of text.
 - Postgres and Neo4j connections are read-only. Never write to either.
 - Bob answers the pause prompts (human-in-the-loop lives inside the LangGraph app). Rubric thresholds are agreed (`specs/rubric-thresholds.md`); changes go through Bob.
@@ -14,7 +14,7 @@ A LangGraph app that investigates ONE Watchline portfolio within an Assembly Dis
 - `specs/tech-stack.md` (decisions made) and `specs/roadmap.md` (ordered steps with exit checks).
 - `specs/ledger-and-state.md`: evidence ledger fields, state, node list, pause prompt format (approved).
 - `specs/rubric-thresholds.md`: verdict rules, cut-offs and pause triggers.
-- `specs/test-cases.md`: the calibration cases (6 portfolios) and Bob's conclusions.
+- `specs/test-cases.md`: the calibration cases (8 portfolios) and Bob's conclusions.
 - Skill `watchline-evidence-sources`: data sources, how the portfolios are built, gotchas.
 
 ## Data sources

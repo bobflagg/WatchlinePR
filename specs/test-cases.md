@@ -3,28 +3,17 @@
 Three cases to calibrate the rubric. "Draft reading" is Claude's working conclusion from
 the 2026-12-20 investigation; Bob's own conclusion goes in the empty line for each.
 
-## Case 1: Watchline 17790-1 (network of separate HDFCs)
-- Size: 134 lots, ~4,219 units, 11 landlord nodes; all lots HPD-registered.
-- Landlord nodes: Heng Ly (4 nodes; 3 here), Jumelia Abrahamson, Joseph Muriana, and
-  others (e.g. Ibsam Martinez, Cheryl Harper, George Perez, Frances Hughes, Demetria
-  McLaurin, Chaz Enerio).
-- Graph links among the main nodes: CONNECTED_BY_ADDRESS (weight ~2-3); extra company and
-  Splink links only between duplicate Heng Ly nodes.
-- Shared business address: 2751 Grand Concourse, Bronx = Fordham Bedford Housing
-  Corporation (FBHC), a nonprofit housing sponsor/manager. FBHC is registered Agent on the
-  sampled registrations (Ibsam Martinez).
-- Title (latest deed): 111 lots HDFC-only, 4 HDFC + LLC (Mt. Sharon), 4 LLC-only (Park Gates
-  LLC x3, Tiebout Green LLC x1), 10 other (older nonprofit/individual grantees), 2 City/lender,
-  3 no deed. ~40 distinct HDFCs; largest holds 10 lots.
-- HPD: all registrations in the sample list a corporate owner (CORP, GEN.PART, HDFC, CO-OP).
-  The named individuals appear as head officers, not individual owners. One separate
-  Heng Ly individual-owner registration (single small building) sits outside the cluster;
-  identity unconfirmed, kept out of the cluster.
-- Weak points to verify: the 8 LLC/HDFC+LLC lots (~200 units); 3 lots with no deed;
-  4580 Park Ave (1998 deed to individuals).
-- Draft reading: a network of separately owned HDFC buildings run from one nonprofit's
-  office; not one landlord. Not a good "problem landlord" lead as grouped.
+## Case 1: Watchline 40068-1 (Heng Ly; network of separate HDFCs)
+Replaced 2026-12-21. The case was first written on portfolio `17790-1` (134 lots, about 4,219 units, 11 landlord nodes, including Heng Ly, Abrahamson and Muriana). The portfolio tables were rebuilt afterwards and the masked-address list now covers 2751 Grand Concourse, so that group no longer exists: `17790-1` is a 1-lot portfolio, and its three main landlords sit in `40068-1` (Heng Ly), `53561-1` (Case 7) and `51746-1` (Case 8). The reasoning below was formed on the old group; re-confirm on the numbers below.
+- Size (current build): 110 lots, about 3,328 units, 3 landlord nodes, all named Heng Ly: one node has 108 lots at 2751 Grand Concourse, the others 1 lot each.
+- 2751 Grand Concourse, Bronx = Fordham Bedford Housing Corporation (FBHC), a nonprofit housing sponsor and manager; shared by many unrelated nodes and now flagged as masked.
+- Latest deed owners: 78 lots HDFC-only, 4 HDFC + LLC, 4 LLC-only, 21 other (older nonprofit or individual grantees, to classify), 3 with no deed.
+- AD 86: 57 of 110 lots (about 1,628 units), from the 2026-12-21 capture. The verdict uses the district share of owner types, still to compute once the deeds collector exists.
+- Graph edges: 5 among the three Heng Ly nodes (company 10 x2, Splink 10, name 2.5, address 3.0): they only join same-name duplicates.
+- Pre-rebuild evidence (from `17790-1`): HPD lists corporate owners, with the named individuals as head officers, not individual owners; about 40 distinct HDFCs; the largest holds 10 lots. Weak points then: about 8 LLC and HDFC + LLC lots, 3 lots with no deed, and 4580 Park Ave (1998 deed to individuals).
+- Draft reading: a network of separately owned HDFC buildings run from one nonprofit's office; not one landlord. Not a good "problem landlord" lead as grouped.
 - Bob's conclusion (2026-12-20): Agrees with the draft reading. A network of separately owned HDFC buildings, run from one nonprofit office (FBHC). Not one landlord; not a good lead as grouped. The verdict wording should say "run from one nonprofit office". The 8 LLC and HDFC + LLC lots get their own flag in the report (not a pause), listed separately with their latest owner.
+- Rechecked 2026-12-22 on district-only counts (57 lots, 23 HPD owner entities, largest United Neighbors 10 of 57, 18%): the verdict stays "a network of separate owners"; neither HDFC verdict applies.
 
 ## Case 2: Watchline 12250-1 (private LLC network)
 - Size: 42 lots, 17 landlord nodes (~11 distinct names). AD 86 lots: 8 (1841 and 1970-74
@@ -67,7 +56,7 @@ the 2026-12-20 investigation; Bob's own conclusion goes in the empty line for ea
 - Bob's conclusion (2026-12-21): Agrees: one owner. Verdict wording: "one owner, held through separate companies; owner is coherent; 2 of 3 buildings are in AD 86". The Benhammou/Benhammov spelling variant is merged automatically (the HPD business address matches), with no pause. The merge is recorded in the report appendix.
 
 ## Case 5: Watchline 9201-1 (one officer, many LLCs, shared agent address)
-- Arben Mitaj; 5 Bronx lots, 352 units; 2 in AD 86.
+- Arben Mitaj; 5 Bronx lots, 352 units; 3 in AD 86 (2072 Anthony Ave, Walton Ave, 2183 Morris Ave). Corrected 2026-12-21: planning counted 2 because the PLUTO lookup was pre-filtered on unit count and dropped a new building.
 - Latest owners: 2072 Anthony LLC, 2180 Walton LLC (owns two lots), 3001 A LLC, Euro-Tech Developers LLC.
 - HPD: Mitaj is head officer on every building; agents Eli Fisher or Mayer Kaufman; all at 1245 51st St, Brooklyn. One WoW portfolio (805-1).
 - Two lots were bought 2023-08-16 for $7M as a pair; 3001 Grand Concourse was a $0 transfer in 2025 from 3001 LLC.
@@ -82,6 +71,21 @@ the 2026-12-20 investigation; Bob's own conclusion goes in the empty line for ea
 - Outside source checked 2026-12-21: a commercial property-data profile (Pincus Co) lists "Kenny Nasab" as an alias of a person it calls Kourosh Nasab, shown as an owner of about 21 NYC properties. It does not mention either owner LLC or the Sedgwick Avenue building, and it is a secondary source with some inconsistent counts. Treated as a lead only: it suggests the portfolio may be incomplete, and it ties the alias to a longer legal name, which would be a pause (names differ, no shared record). Nothing from it goes in a report without a primary record.
 - Bob's conclusion (2026-12-21): Keep the case. Coherent: appears to have one owner, a head officer on all three buildings. A head officer who lists one of the buildings as his own address counts for more than one at a distant business address. Old deeds (2007) do not lower confidence: current HPD registration is enough. Outside aggregator profiles are leads, not evidence.
 
+## Case 7: Watchline 53561-1 (Abrahamson; HDFCs)
+- Added 2026-12-21, split from the old `17790-1` group. One landlord node (Jumelia Abrahamson); 13 lots, 328 units; 10 lots in AD 86 (231 units; capture 2026-12-21).
+- Latest deed owners: 12 lots HDFC-only (Wilton HDFC, Reclaim HDFC and others), 1 other (Bronx United in Leveraging Dollars Inc., a nonprofit).
+- Draft reading: HDFC-owned buildings under one named officer; a network of separate owners. The rubric predicts "network of separate owners". Correction 2026-12-22: the earlier draft guessed the FBHC office; HPD shows Sycamore Birch Management LLC (agent on all 13 lots), not FBHC.
+- AD 86 numbers (fixture check 2026-12-22): 10 lots, all HDFC-owned per HPD: Reclaim HDFC 8, The Wilton HDFC 2. The BUILD Inc. lot (nonprofit) is outside AD 86 and is not part of the verdict. Portfolio-wide, Reclaim holds 10 of 13 lots; the verdict uses the district count.
+- Superseded 2026-12-22 (same day, after Case 8): verdict is now "Predominantly held by one HDFC" (Reclaim HDFC 8 of 10, The Wilton HDFC 2 of 10; exactly 80%, so the review trigger fires). Keep the detail, the shared head officer and manager wording and the source rules below.
+- Earlier conclusion (2026-12-22 morning): Agrees: a network of separate owners, counted on the 10 AD 86 lots and two HDFC owners. Put Reclaim's 8-of-10 share in the detail directly below the verdict, not in the verdict line. Supporting evidence names the shared head officer (Jumelia Abrahamson) and the shared management company (Sycamore Birch Management LLC) as links that show shared leadership and management. They do not establish personal ownership or unilateral control, and the report says so. The rubric stays as written: the named-person rule never reaches "appears to have one owner" when HDFC or nonprofit owners are on the lots. Outside sources (UNHP, ProPublica) are leads, not evidence, and stay out of the verdict.
+- Verdict text: "Predominantly held by one HDFC. All 10 AD 86 lots are held by two HDFCs: Reclaim HDFC holds eight and The Wilton HDFC holds two. HPD lists Jumelia Abrahamson as head officer and Sycamore Birch Management LLC as the management company across these lots. These registrations show shared leadership and management; they do not establish personal ownership or unilateral control by Abrahamson. BUILD Inc.'s lot is outside AD 86 and is excluded from the verdict."
+
+## Case 8: Watchline 51746-1 (Muriana; HDFCs)
+- Added 2026-12-21, split from the old `17790-1` group. One landlord node (Joseph Muriana); 5 lots, 248 units; 4 lots in AD 86 (161 units; capture 2026-12-21).
+- Latest deed owners (collector check 2026-12-22): all 5 lots HDFC. Reclaim Round II HDFC holds the 4 AD 86 lots (deeds May 2011); 793-97 Garden St HDFC holds the fifth lot (outside AD 86, 1996 deed). The earlier "1 other (Bronx United...)" line was wrong: that lot belongs to Case 7.
+- Draft reading: not the same pattern as Case 7. All 4 AD 86 lots are held by one HDFC, so "separate owners" does not fit; the rubric's HDFC rule (HDFC share 100% of district lots) predicts "network of separate owners" by its letter. Wording is open (see Bob's conclusion).
+- Bob's conclusion (2026-12-22): Held by one HDFC. Reclaim Round II HDFC holds all 4 AD 86 lots. Supporting detail: HPD lists Joseph Muriana as head officer and Sycamore Birch Management LLC as management company on all four; these roles do not establish Muriana's personal ownership or unilateral control. Reclaim Round II HDFC is a different entity from Case 7's Reclaim HDFC; the report keeps them distinct. The missing graph edges need no qualification: a single owner entity has none to draw, and the district's HPD owner counts support the label. The lot outside AD 86 (793-797 Garden St HDFC) is excluded.
+
 ## What the rubric must separate
 - Case 1 vs Case 2: both look "connected" by address; only Case 2 has shared financing,
   sibling-LLC deeds and a private agent.
@@ -92,3 +96,11 @@ the 2026-12-20 investigation; Bob's own conclusion goes in the empty line for ea
 
 ## Suggested evidence fields per case (draft)
 graph_edges, hpd_roles, deed_summary, acris_links, owner_type_flags, human_conclusion.
+
+## Case 9: 10594-1, AD 86 (added 2026-12-22)
+
+9 of 97 lots in the district. Lagowitz is head officer or individual owner on 9 of 9 through 8 companies, but a colleague's review (and ACRIS) shows the latest deeds fall into three groups: 5 CAP-associated lots (deeds dated 2022-07-26, recorded 2022-08-05, shared co-grantors), 3 lots deeded to MF Blue Valley Apartments LLC in 2026 (from Fannie Mae), and 1 separate lot (265 East 176 St). The HPD role may reflect a court-appointed receivership. Expected verdict: **Several separate owner groups with shared management**, no margin. The old result, "Appears to have one owner", was a false positive. Capture with `uv run python scripts/capture_fixtures.py case9_10594-1`.
+
+
+## Levels for map clusters (2026-12-28)
+Expected levels and the core buildings per case are in `specs/rubric-thresholds.md` (tables "Expected levels" and "Test clusters"); `tests/test_levels.py` and `tests/test_level_pauses.py` check them. Summary: case 9 (10594-1) level 2, with Lagowitz's 46 lots citywide read as manager or receiver; cases 3, 4, 5, 6 level 1; case 7 level 1 (all Reclaim core) and level 2 (mixed Wilton and Reclaim core); case 8 level 1 with the HDFC flag; case 2 level 2; case 1 cluster (a) level 2 (Fordham Bedford as manager). Cases 7 and 8 are not map clusters.
