@@ -135,3 +135,13 @@ def test_addresses_in_the_report_are_clickable_links_and_other_text_stays_escape
     assert '<a href="https://www.courtlistener.com/docket/1/a-v-b/" target="_blank" rel="noopener noreferrer">https://www.courtlistener.com/docket/1/a-v-b/</a> (a court' in out
     assert "&lt;b&gt;x&lt;/b&gt;" in out and "<b>" not in out
     assert str(linkify("see https://a.example/x.")).endswith("</a>.")
+
+
+def test_a_quoted_passage_with_wording_the_report_may_not_use_is_left_on_the_cited_page(tmp_path):
+    url = "https://www.courtlistener.com/docket/9/x-v-y/"
+    page = "The Court appoints Ian Lagowitz as receiver; the defendant owns the premises at 2322 Grand Concourse."
+    claim = {**CLAIM, "url": url, "passage": "The Court appoints Ian Lagowitz as receiver; the defendant owns the premises"}
+    backend = (Tools(pages={url: page}), Script(search(), fetch(url), answer(claim)), JUDGE("supported"))
+    state, asked, out, *_ = drive(tmp_path, [1], research=backend)
+    html = (out / "report.html").read_text()
+    assert state["dropped"] == [] and "(the passage is on the cited page)" in html

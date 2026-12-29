@@ -209,6 +209,12 @@ def test_deed_owner_names_are_shown_to_the_agent():
     assert "CAP 41 WEST 184 PROPERTY OWNER LLC" in agent.prompts[0][1]
 
 
-def test_the_prompt_asks_for_claims_that_stand_alone():
+def test_the_prompt_asks_for_a_passage_not_a_sentence():
     from watchline.pr.research_agent import SYSTEM
-    assert "the same order" in SYSTEM and "stand alone" in SYSTEM
+    assert "Write no sentence of your own" in SYSTEM and '"text"' not in SYSTEM.split("Rules:")[0]
+
+
+def test_a_claim_needs_no_text_from_the_agent():
+    claim = {k: v for k, v in CLAIM.items() if k != "text"}
+    r, led, _ = go(q(), Script(search(), fetch(), answer(claim)))
+    assert r.outcome == "found"

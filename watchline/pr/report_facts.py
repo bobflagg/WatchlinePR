@@ -11,6 +11,7 @@ import re
 from dataclasses import dataclass, replace
 
 from watchline.pr import queries
+from watchline.pr.report_verify import BANNED
 from watchline.pr.analysis import Analysis
 from watchline.pr.ledger import Ledger
 from watchline.pr.names import nice_case
@@ -140,8 +141,11 @@ def couldnt_confirm(a: Analysis, ledger: Ledger) -> list[dict]:
     for item in ledger.items:   # leads from sources that are not a court order or an HPD record
         if item.kind == "lead":
             docket = "a court record archive" in item.source
+            line = item.claim
+            if "\u201c" in line and BANNED.search(line.split("\u201c", 1)[1]):   # the quoted words may not appear in the report; the page still has them
+                line = line.split("\u201c", 1)[0].rstrip(": ") + " (the passage is on the cited page)"
             add(f"{'A lead from a copy of a court docket, not checked against the court' + chr(39) + 's records' if docket else 'A lead, not verified in a court order or an HPD record'}: "
-                f"{item.claim.rstrip('.')} ({item.source.removeprefix('Lead, not verified: ')}).", item.lots, item.in_ad)
+                f"{line.rstrip('.')} ({item.source.removeprefix('Lead, not verified: ')}).", item.lots, item.in_ad)
     leads = [i for i in ledger.items if i.kind == "dos" and any(t in i.claim for t in ("share the name", "same process agent", "were all filed on"))]
     leads.sort(key=lambda i: 0 if "were all filed on" in i.claim else 1 if "at the same address" in i.claim else 2)   # strongest hint first
     for item in leads:   # DOS name matches that are ambiguous, share a process agent or were filed together

@@ -110,3 +110,19 @@ def test_a_court_docket_copy_is_a_lead_that_keeps_the_receiver_label_and_can_ask
     [r] = validate_claims([claim(url=url)], {url: PAGE}, llm_says("supported"), led)
     item = led.get(r.item_id)
     assert r.source_class == "archive" and "a court record archive" in item.source and item.capacity == "receiver" and is_order_lead(item)
+
+
+def test_the_lead_line_is_written_by_code_and_stands_alone():
+    led = Ledger()
+    [r] = validate_claims([claim(text="the same order covers them")], {URL: PAGE}, llm_says("supported"), led)
+    line = led.get(r.item_id).claim
+    assert line.startswith("Pat Rivera is named as a court-appointed receiver or administrator in this passage from ") and PASSAGE in line
+    assert "same order" not in line
+
+
+def test_an_address_in_the_quoted_passage_is_redacted_from_the_lead_line():
+    led = Ledger()
+    page = PAGE + " Pat Rivera of 12 Oak Street"
+    passage = "Pat Rivera of 12 Oak Street"
+    [r] = validate_claims([claim(text="", passage=passage)], {URL: page}, llm_says("supported"), led, private=("12 Oak Street",))
+    assert "12 Oak" not in led.get(r.item_id).claim and "[address]" in led.get(r.item_id).claim

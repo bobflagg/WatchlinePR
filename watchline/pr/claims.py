@@ -1,6 +1,6 @@
 """Claim validator (specs/research-phase.md): checks a researched claim against its source before it reaches the ledger.
 
-A claim from the web agent carries the entity it is about, a short paraphrase, the page URL, the retrieval date and the passage
+A claim from the web agent carries the entity it is about, its role, the page URL, the retrieval date and the passage
 it rests on. Three checks, in this order, and the first failure ends it:
   1. the URL is https, and its site is classed (an official site on the allowlist, or any other site: a lead only);
   2. the passage is really on the fetched page, and it names the entity;
@@ -41,11 +41,22 @@ Judge only the words you are given."""
 @dataclass(frozen=True)
 class Claim:
     entity: str          # the person or company the claim is about
-    text: str            # the claim, in the agent's words
+    text: str            # the agent's own words, if any: only checked for addresses, never shown or kept
     url: str
     retrieved: str       # YYYY-MM-DD
     passage: str         # words from the page the claim rests on (300 characters at most)
     capacity: str | None = None   # "receiver", "operator" or None
+
+    @property
+    def statement(self) -> str:
+        """What the judge is asked about: code-made, so it says no more than that the passage names the party in a role."""
+        role = "a court-appointed receiver or administrator" if self.capacity == "receiver" else "an owner, manager or operator"
+        return f"{self.entity} is named as {role}"
+
+    def sentence(self, private: tuple[str, ...] = ()) -> str:
+        """The line that reaches the ledger. Code-made and stand-alone: who, in what role, where, and the passage itself."""
+        host = (urlparse(self.url).hostname or "a web page").removeprefix("www.")
+        return f"{self.statement} in this passage from {host}: \u201c{redact(self.passage.strip(), private)}\u201d"
 
 
 @dataclass(frozen=True)
@@ -108,7 +119,7 @@ def judge(llm: LLM | None, claim: Claim, before: str = "") -> tuple[str, str]:
     if llm is None:
         return UNRESOLVED, "no model was available to check the claim against its passage"
     try:
-        raw = llm(JUDGE_SYSTEM, f"Claim about {claim.entity}: {claim.text}\n\n" + (f"Text just before the passage: {before}\n\n" if before else "")
+        raw = llm(JUDGE_SYSTEM, f"Claim about {claim.entity}: {claim.statement}\n\n" + (f"Text just before the passage: {before}\n\n" if before else "")
                   + f"Passage: {claim.passage}")
         data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
         verdict = data.get("verdict")
@@ -119,10 +130,10 @@ def judge(llm: LLM | None, claim: Claim, before: str = "") -> tuple[str, str]:
     return UNRESOLVED, "the model's answer could not be read"
 
 
-def _reject(ledger: Ledger, claim: Claim, reason: str) -> str:
+def _reject(ledger: Ledger, claim: Claim, reason: str, private: tuple[str, ...] = ()) -> str:
     return ledger.add(kind="rejected", role="context", tier="none", made_by="llm", query_id="research", entities=(claim.entity,),
                       source=f"Researched claim, not used: {claim.url} (retrieved {claim.retrieved})",
-                      claim=f"Not used ({reason}): {claim.entity}: {claim.text.strip().rstrip('.')}").id
+                      claim=f"Not used ({reason}): {claim.sentence(private)}").id
 
 
 def states_address(text: str, private: tuple[str, ...]) -> bool:
@@ -143,29 +154,29 @@ def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None,
     out: list[Result] = []
     for c in claims:
         if states_address(c.text, private):
-            out.append(Result(c, UNSUPPORTED, "the claim states an address", source_class(c.url), _reject(ledger, replace(c, text=redact(c.text, private)), "the claim states an address")))
+            out.append(Result(c, UNSUPPORTED, "the claim states an address", source_class(c.url), _reject(ledger, c, "the claim states an address", private)))
             continue
         cls = source_class(c.url)
         if cls == "invalid":
-            out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page")))
+            out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page", private)))
             continue
         page = pages.get(c.url)
         if page is None or len(c.passage) > MAX_PASSAGE or not passage_on_page(c.passage, page):
             why = "the page was not fetched" if page is None else "the passage is too long" if len(c.passage) > MAX_PASSAGE else "the passage is not on the page"
-            out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why)))
+            out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why, private)))
             continue
         before = context_before(c.passage, page, c.entity)
         if before is None:
-            out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them")))
+            out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them", private)))
             continue
         verdict, reason = judge(llm, c, before)
         if verdict != SUPPORTED:
             why = f"{verdict}: {reason}" if reason else verdict
-            out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why)))
+            out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why, private)))
             continue
         site = {"official": "an official site", "archive": "a court record archive"}.get(cls, "a site that is not an official record")
         item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),
-                          source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=f"{c.entity}: {c.text.strip()}",
+                          source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=c.sentence(private),
                           capacity=c.capacity if c.capacity != "receiver" or (cls in ("official", "archive") and is_order(c.passage)) else None, as_of=c.retrieved)
         out.append(Result(c, SUPPORTED, reason, cls, item.id))
     return out
