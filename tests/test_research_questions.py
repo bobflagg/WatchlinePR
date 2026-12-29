@@ -67,3 +67,18 @@ def test_the_summary_line():
     b = Budget()
     b.spend_search(); b.spend_fetch(); b.add_tokens(212_000)
     assert b.summary() == "1 of 12 searches, 1 of 20 fetches, 212,000 of 300,000 tokens"
+
+
+def test_case2_asks_who_operates_the_shared_agent_office_without_the_office_address_in_the_text():
+    a = assess("case2_12250-1")
+    qs = build_questions(a)
+    office = [q for q in qs if q.kind == OPERATOR and q.text.startswith("Who operates the managing agent office")]
+    assert office and office[0].capacity == "operator" and office[0].addresses
+    assert not any(addr in office[0].text for addr in office[0].addresses)
+    assert office[0].addresses[-1].upper() in {x.upper() for x in a.hpd.agent_offices}
+
+
+def test_head_officer_questions_name_the_company_and_its_officers_and_stop_at_three():
+    a = assess("case2_12250-1")
+    behind = [q for q in build_questions(a) if q.kind == BEHIND and " as its officer" in q.text]
+    assert behind and len(behind) <= 3 and all(q.entities[0] in q.text and len(q.entities) >= 2 for q in behind)

@@ -1,6 +1,6 @@
 """The research questions (specs/research-agent.md), built from a finished cluster analysis by code, not by a model.
 
-Ranked: (1) operators on links, (2) receivers and administrators, (3) aliases, (4) who stands behind an owner company,
+Ranked: (1) operators on links, (1b) the agents at a shared office, (2) receivers and administrators, (3) aliases, (4) who stands behind an owner company,
 (5) leads Bob supplied, to be verified. A question names people and companies already in the report and the cluster's
 building addresses (buildings) and nothing else in the text. The entities' HPD business addresses ride along in `addresses` for the agent's searches only (Bob, 2026-12-28).
 """
@@ -73,13 +73,13 @@ def build_questions(a, leads: tuple[dict, ...] = ()) -> list[Question]:
     seen: set[str] = set()
     deed_owners = tuple(sorted({canon.get(n, n) for b in core if b in a.deeds.latest for n in a.deeds.latest[b].owners}))[:4]
 
-    def add(kind, text, entities, basis=(), searches=3, fetches=5, capacity=None, buildings=None):
+    def add(kind, text, entities, basis=(), searches=3, fetches=5, capacity=None, buildings=None, office=None):
         key = f"{kind}:{'|'.join(sorted(entities))}"
         if key in seen:
             return
         seen.add(key)
         out.append(Question(f"R{len(out) + 1}", kind, text, tuple(entities), tuple(buildings or where), tuple(basis), searches, fetches, capacity,
-                            deed_owners, entity_addresses(a, tuple(entities))))
+                            deed_owners, tuple(dict.fromkeys(entity_addresses(a, tuple(entities)) + ((office,) if office else ())))))
 
     # 1. Operators: people over the reach limit first (largest footprint first), then managing agents.
     # A cluster held at level 1 (one recorded owner) has no operator to ask about.
@@ -90,6 +90,19 @@ def build_questions(a, leads: tuple[dict, ...] = ()) -> list[Question]:
     for name in people + managers:
         ids = tuple(dict.fromkeys(i for l in a.levels.links if l.key.endswith(f":{name}") for i in l.ids))
         add(OPERATOR, f"Is {name} an owner, a manager or a court-appointed receiver for {_shown(where)}?", (name,), ids, capacity="operator")
+
+    # 1b. A shared agent office: who operates the office HPD lists for these buildings (the agents and site managers registered there).
+    #     The office address rides along in `addresses`; the question text stays free of it.
+    asked = set(people) | set(managers)
+    for l in a.levels.links:
+        if not (ask and l.key.startswith("office:")):
+            continue
+        office = l.key.split(":", 1)[1]
+        agents = sorted({canon.get(n, n) for n, lots in a.hpd.manager_side.items()
+                         if set(lots) & set(core) and office in a.hpd.manager_addresses.get(n, ())} - asked)
+        if agents:
+            add(OPERATOR, f"Who operates the managing agent office that HPD lists for {_shown(where)}? HPD registers {_shown(agents)} there.",
+                tuple(agents), l.ids, capacity="operator", office=office)
 
     # 2. Receivers and administrators: buildings with a 7A case first; one question for the cluster when there is an operator to ask about.
     sevens = [i for i in a.ledger.items if i.kind == "litigation" and i.capacity == "receiver"]
@@ -115,6 +128,14 @@ def build_questions(a, leads: tuple[dict, ...] = ()) -> list[Question]:
             if not a.hpd.officers_of.get(company) and not a.hpd.principals.get(company) and normalize_name(company):
                 add(BEHIND, f"Who stands behind {company}, the owner company of {address.get(bbl, bbl)}?", (company,),
                     searches=2, fetches=3, buildings=[address.get(bbl, bbl)])
+
+    # 4b. Who stands behind an owner company that HPD does show officers for (the officers are named in the report already). At most 3.
+    shown = set(people)
+    for company in sorted({canon.get(n, n) for b in core for n in a.hpd.owner_companies.get(b, ())}):
+        officers = sorted({canon.get(o, o) for o in a.hpd.officers_of.get(company, ())} - shown)
+        if officers and sum(q.kind == BEHIND for q in out) < 6 and sum(q.kind == BEHIND and " as its officer" in q.text for q in out) < 3:
+            add(BEHIND, f"Who stands behind {company}, an owner company for {_shown(where)}? HPD lists {_shown(officers)} as its {'officer' if len(officers) == 1 else 'officers'}.",
+                (company, *officers), searches=2, fetches=3)
 
     # 5. Leads Bob supplied: look for a primary source that says the same thing.
     for lead in leads:
