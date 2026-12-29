@@ -218,3 +218,8 @@ def test_a_claim_needs_no_text_from_the_agent():
     claim = {k: v for k, v in CLAIM.items() if k != "text"}
     r, led, _ = go(q(), Script(search(), fetch(), answer(claim)))
     assert r.outcome == "found"
+
+
+def test_the_prompt_asks_for_the_entity_as_the_passage_spells_it():
+    from watchline.pr.research_agent import SYSTEM
+    assert "exactly as the passage spells it" in SYSTEM
