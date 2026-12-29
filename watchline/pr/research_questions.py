@@ -28,6 +28,7 @@ class Question:
     searches: int = 3                     # this question's own caps
     fetches: int = 5
     capacity: str | None = None           # what a supported claim would say the party is
+    owners: tuple[str, ...] = ()          # latest-deed owner names of the core buildings: search terms for the agent
     addresses: tuple[str, ...] = ()       # HPD business addresses of the entities: the agent may use them to tell people apart in a search;
                                           # they stay out of claims, the ledger, the report and the saved files (see claims.validate_claims)
 
@@ -70,6 +71,7 @@ def build_questions(a, leads: tuple[dict, ...] = ()) -> list[Question]:
     where = [address.get(b, b) for b in core]
     out: list[Question] = []
     seen: set[str] = set()
+    deed_owners = tuple(sorted({canon.get(n, n) for b in core if b in a.deeds.latest for n in a.deeds.latest[b].owners}))[:4]
 
     def add(kind, text, entities, basis=(), searches=3, fetches=5, capacity=None, buildings=None):
         key = f"{kind}:{'|'.join(sorted(entities))}"
@@ -77,7 +79,7 @@ def build_questions(a, leads: tuple[dict, ...] = ()) -> list[Question]:
             return
         seen.add(key)
         out.append(Question(f"R{len(out) + 1}", kind, text, tuple(entities), tuple(buildings or where), tuple(basis), searches, fetches, capacity,
-                            entity_addresses(a, tuple(entities))))
+                            deed_owners, entity_addresses(a, tuple(entities))))
 
     # 1. Operators: people over the reach limit first (largest footprint first), then managing agents.
     # A cluster held at level 1 (one recorded owner) has no operator to ask about.

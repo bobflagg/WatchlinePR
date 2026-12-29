@@ -169,3 +169,41 @@ def test_the_reply_may_have_text_a_fence_or_braces_around_the_json_and_a_failure
 def test_the_result_lists_the_searches_and_pages_with_the_searched_address_redacted():
     r, _, _ = go(q(), Script(search("Pat Rivera 12 Oak Street receiver"), fetch(), answer()))
     assert r.queries == ("Pat Rivera [address] receiver",) and r.urls == (URL,)
+
+
+def test_who_owns_what_is_neither_shown_nor_fetched_and_costs_no_fetch():
+    wow = "https://whoownswhat.justfix.org/en/address/BRONX/5/MAIN/portfolio"
+    tools = Tools(hits=[Hit("WOW", wow, "portfolio"), Hit("Order", URL, "receiver")])
+    agent = Script(search(), fetch(wow), answer())
+    r, _, _ = go(q(), agent, tools=tools)
+    assert tools.fetches == [] and r.fetches == 0
+    shown = agent.prompts[1][1] + agent.prompts[2][1]
+    assert "whoownswhat" not in agent.prompts[1][1] and "not allowed" in agent.prompts[2][1] and URL in shown
+
+
+def test_the_prompt_asks_for_more_than_one_phrasing_without_an_address_in_every_query():
+    from watchline.pr.research_agent import SYSTEM
+    assert "at least two different phrasings" in SYSTEM and "Who Owns What" in SYSTEM
+
+
+def test_an_answer_before_any_page_is_read_is_sent_back_once():
+    agent = Script(search(), answer(), fetch(), answer())
+    r, _, _ = go(q(), agent)
+    assert r.fetches == 1 and "not read any page" in agent.prompts[2][1]
+
+
+def test_the_nudge_is_not_repeated_and_not_made_when_the_search_found_nothing():
+    agent = Script(search(), answer(), answer())
+    r, _, _ = go(q(), agent)
+    assert r.fetches == 0 and r.outcome == "none_found" and len(agent.prompts) == 3
+    empty = Script(search(), answer())
+    none = Tools()
+    none.hits = []
+    go(q(), empty, tools=none)
+    assert len(empty.prompts) == 2
+
+
+def test_deed_owner_names_are_shown_to_the_agent():
+    agent = Script(answer())
+    go(q(owners=("CAP 41 WEST 184 PROPERTY OWNER LLC",)), agent)
+    assert "CAP 41 WEST 184 PROPERTY OWNER LLC" in agent.prompts[0][1]

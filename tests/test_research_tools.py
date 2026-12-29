@@ -87,3 +87,19 @@ def test_a_langchain_style_model_name_loses_its_provider_prefix(monkeypatch):
     agent, judge = research_models(client)
     agent("s", "u"); judge("s", "u")
     assert [c["model"] for c in client.calls][0] == "agent-model" and client.calls[1]["model"]   # an empty value falls back to the default
+
+
+def test_a_rejected_url_is_a_refused_page_but_other_http_errors_still_fail():
+    from watchline.pr.research_tools import HttpError
+
+    def failing(status):
+        def post(path, body):
+            raise HttpError(status)
+        return post
+
+    with pytest.raises(Refused, match="HTTP 400"):
+        TavilyTools(failing(400)).fetch(URL)
+    with pytest.raises(HttpError):
+        TavilyTools(failing(401)).fetch(URL)
+    with pytest.raises(HttpError):
+        TavilyTools(failing(429)).fetch(URL)

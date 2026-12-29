@@ -19,13 +19,24 @@ TIMEOUT = 60
 Post = Callable[[str, dict[str, Any]], dict[str, Any]]
 
 
+class HttpError(RuntimeError):
+    """Tavily answered with an error status."""
+
+    def __init__(self, status: int):
+        super().__init__(f"Tavily answered HTTP {status}")
+        self.status = status
+
+
+PAGE_REJECTED = (400, 404, 413, 415, 422)   # Tavily could not take this one URL; other errors (key, quota, outage) stay failures
+
+
 def _http_post(key: str) -> Post:
     def post(path: str, body: dict[str, Any]) -> dict[str, Any]:
         import httpx
 
         r = httpx.post(f"{TAVILY}{path}", json=body, headers={"Authorization": f"Bearer {key}"}, timeout=TIMEOUT)
         if r.status_code >= 400:
-            raise RuntimeError(f"Tavily answered HTTP {r.status_code}")
+            raise HttpError(r.status_code)
         return r.json()
 
     return post
@@ -45,7 +56,12 @@ class TavilyTools:
         return [Hit(str(r.get("title") or ""), str(r["url"]), str(r.get("content") or "")) for r in data.get("results", []) if r.get("url")]
 
     def fetch(self, url: str) -> str:
-        data = self._post("/extract", {"urls": [url], "extract_depth": "basic"})
+        try:
+            data = self._post("/extract", {"urls": [url], "extract_depth": "basic"})
+        except HttpError as e:
+            if e.status in PAGE_REJECTED:
+                raise Refused(f"the page could not be read (Tavily answered HTTP {e.status})") from e
+            raise
         for r in data.get("results", []):
             if r.get("url") == url or len(data.get("results", [])) == 1:
                 text = str(r.get("raw_content") or "")
