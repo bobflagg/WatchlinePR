@@ -50,13 +50,16 @@ class Claim:
     @property
     def statement(self) -> str:
         """What the judge is asked about: code-made, so it says no more than that the passage names the party in a role."""
-        role = "a court-appointed receiver or administrator" if self.capacity == "receiver" else "an owner, manager or operator"
-        return f"{self.entity} is named as {role}"
+        return self.named([self.entity])
 
-    def sentence(self, private: tuple[str, ...] = ()) -> str:
+    def named(self, entities: list[str] | tuple[str, ...]) -> str:
+        role = "a court-appointed receiver or administrator" if self.capacity == "receiver" else "an owner, manager or operator"
+        return f"{' and '.join(entities)} {'is' if len(entities) == 1 else 'are'} named as {role}"
+
+    def sentence(self, private: tuple[str, ...] = (), entities: list[str] | tuple[str, ...] | None = None) -> str:
         """The line that reaches the ledger. Code-made and stand-alone: who, in what role, where, and the passage itself."""
         host = (urlparse(self.url).hostname or "a web page").removeprefix("www.")
-        return f"{self.statement} in this passage from {host}: \u201c{redact(self.passage.strip(), private)}\u201d"
+        return f"{self.named(entities or [self.entity])} in this passage from {host}: \u201c{redact(self.passage.strip(), private)}\u201d"
 
 
 @dataclass(frozen=True)
@@ -173,6 +176,13 @@ def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None,
         if verdict != SUPPORTED:
             why = f"{verdict}: {reason}" if reason else verdict
             out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why, private)))
+            continue
+        twin = next((i for i in ledger.items if i.kind == "lead" and i.made_by == "llm" and i.capacity == c.capacity
+                     and _flat(c.passage) in _flat(i.claim) and f"({c.url}" in i.source.replace("Lead, not verified: ", "(")), None)
+        if twin is not None:   # the same passage names a second party (a receiver and its principal): one lead, both names
+            if c.entity not in twin.entities:
+                ledger.reword(twin.id, c.sentence(private, twin.entities + (c.entity,)), twin.entities + (c.entity,))
+            out.append(Result(c, SUPPORTED, reason, cls, twin.id))
             continue
         site = {"official": "an official site", "archive": "a court record archive"}.get(cls, "a site that is not an official record")
         item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),

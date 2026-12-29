@@ -126,3 +126,13 @@ def test_an_address_in_the_quoted_passage_is_redacted_from_the_lead_line():
     passage = "Pat Rivera of 12 Oak Street"
     [r] = validate_claims([claim(text="", passage=passage)], {URL: page}, llm_says("supported"), led, private=("12 Oak Street",))
     assert "12 Oak" not in led.get(r.item_id).claim and "[address]" in led.get(r.item_id).claim
+
+
+def test_one_passage_naming_two_parties_makes_one_lead_with_both_names():
+    led = Ledger()
+    page = "The Court appoints Pat Rivera, acting through its principal Sam Lee, as receiver of the premises at 5 Main Street."
+    passage = "appoints Pat Rivera, acting through its principal Sam Lee, as receiver of the premises"
+    rs = validate_claims([claim(passage=passage), claim(entity="Sam Lee", passage=passage)], {URL: page}, llm_says("supported"), led)
+    leads = [i for i in led.items if i.kind == "lead"]
+    assert len(leads) == 1 and rs[0].item_id == rs[1].item_id and leads[0].entities == ("Pat Rivera", "Sam Lee")
+    assert leads[0].claim.startswith("Pat Rivera and Sam Lee are named as a court-appointed receiver or administrator in this passage from ")

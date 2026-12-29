@@ -173,7 +173,7 @@ def build_links(
                         f"and for {_lots(reach)} citywide, which looks more like a manager or court-appointed receiver than an owner", ids)
         # Level 2: a court order the reviewer confirmed names a receiver or administrator for these buildings (research, after a pause)
         for item in orders:
-            who = item.entities[0] if item.entities else "a receiver"
+            who = " and ".join(item.entities) if item.entities else "a receiver"
             add(a, b, 2, f"order:{who}", f"a court order, confirmed by the reviewer, names {who} as receiver or administrator for them", (item.id,))
         # Level 2: a party HPD named as respondent for both buildings (it may be an owner, a manager or a receiver)
         for name, lots in respondents.items():

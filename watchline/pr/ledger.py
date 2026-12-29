@@ -122,6 +122,13 @@ class Ledger:
         self._items[self._items.index(old)] = new
         return new
 
+    def reword(self, item_id: str, claim: str, entities: tuple[str, ...]) -> LedgerItem:
+        """Replace an item's claim text and entities (a second party named by the same passage joins the first one's item)."""
+        old = self.get(item_id)
+        new = replace(old, claim=claim, entities=entities)
+        self._items[self._items.index(old)] = new
+        return new
+
     @property
     def items(self) -> list[LedgerItem]:
         return list(self._items)
