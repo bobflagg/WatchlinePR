@@ -145,3 +145,23 @@ def test_a_quoted_passage_with_wording_the_report_may_not_use_is_left_on_the_cit
     state, asked, out, *_ = drive(tmp_path, [1], research=backend)
     html = (out / "report.html").read_text()
     assert state["dropped"] == [] and "(the passage is on the cited page)" in html
+
+
+OPERATOR_CLAIM = {"entity": "IAN LAGOWITZ", "url": URL, "passage": "appoints Ian Lagowitz as receiver of the premises", "capacity": "operator"}
+
+
+def test_an_official_record_naming_an_operator_pauses_with_a_date_reminder_and_a_yes_adds_a_record_link(tmp_path):
+    backend = (Tools(pages={URL: PAGE}), Script(search(), fetch(URL), answer(OPERATOR_CLAIM)), JUDGE("supported"))
+    state, asked, out, *_ = drive(tmp_path, [1], research=backend)
+    court = [x for x in asked if x["trigger"] == "court_order"]
+    assert len(court) == 1 and "court record on an official site" in court[0]["question"]
+    assert "Check its date too" in court[0]["question"] and not [x for x in asked if x["trigger"] == "unverified_claim"]
+    fx, r = runners()
+    a = analyze(fx["portfolio_id"], fx["ad"], r, decisions_from(state["answers"]), CORES[CASE], research=tuple(state["research"]["items"]))
+    link = next(l for l in a.levels.links if l.key == "record:IAN LAGOWITZ")
+    assert link.level == 2 and "a court record on an official site, confirmed by the reviewer" in link.text
+
+
+def test_the_receiver_order_pause_also_carries_the_date_reminder(tmp_path):
+    state, asked, out, *_ = drive(tmp_path, [2])
+    assert "Check its date too" in [x for x in asked if x["trigger"] == "court_order"][0]["question"]

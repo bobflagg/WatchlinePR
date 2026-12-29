@@ -146,13 +146,18 @@ def find_level_pauses(levels: LevelResult, shares: Shares, resolved: ResolvedEnt
     for lead in (i for i in ledger.items if is_order_lead(i)):   # research found an order on an official site: Bob decides whether it counts (R5)
         who, url = (lead.entities[0] if lead.entities else "a receiver"), lead_url(lead) or ""
         n = len(levels.core)
+        if is_archive_copy(lead):
+            what = ("Research found a copy of a court docket, on a site that is not the court's, that appears to show an order naming a receiver or administrator "
+                    "(it has not been checked against the court's records): ")
+        elif lead.capacity == "receiver":
+            what = "Research found a page on an official site that appears to show a court order naming a receiver or administrator: "
+        else:
+            what = "Research found a court record on an official site that names a party in connection with the owner companies or the operation of these buildings: "
         add(COURT,
-            ("Research found a copy of a court docket, on a site that is not the court's, that appears to show an order naming a receiver or administrator "
-               "(it has not been checked against the court's records): " if is_archive_copy(lead)
-               else "Research found a page on an official site that appears to show a court order naming a receiver or administrator: ") + f"{lead.claim} "
-            f"({url}). Read it first. Does it cover {'both buildings' if n == 2 else f'all {n} core buildings'}?",
+            what + f"{lead.claim} ({url}). Read it first. Does it cover {'both buildings' if n == 2 else f'all {n} core buildings'}? "
+            "Check its date too: is this still the current arrangement?",
             [lead], [
-                Choice(1, f"Yes: count it as a level 2 link for all {n} buildings", "The report adds a level 2 link (one operator) that cites the order; it can lift a lower level to 2.", "count_order"),
+                Choice(1, f"Yes: count it as a level 2 link for all {n} buildings", "The report adds a level 2 link (one operator) that cites the order or record; it can lift a lower level to 2.", "count_order"),
                 Choice(2, "No or not sure: keep it as a lead", "The report lists it under what we couldn't confirm; the level does not change.", "lead_only"),
             ], (who, url))
     for lead in (i for i in ledger.items if i.kind == "lead" and not is_order_lead(i) and on_links & set(i.entities)):

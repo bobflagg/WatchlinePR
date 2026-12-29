@@ -37,9 +37,13 @@ def lead_url(item: LedgerItem) -> str | None:
 
 
 def is_order_lead(item: LedgerItem) -> bool:
-    """A supported claim from an official site or a court record archive, made by the research agent, that an order names a receiver or administrator."""
-    return (item.kind == "lead" and item.made_by == "llm" and item.capacity == "receiver"
-            and ("an official site" in item.source or "a court record archive" in item.source))
+    """A supported claim from the research agent that a reviewer may confirm at a pause (R5): a receiver or administrator named
+    on an official site or a court record archive, or a party named on an official site (a court record) in any other role."""
+    if not (item.kind == "lead" and item.made_by == "llm"):
+        return False
+    if item.capacity == "receiver":
+        return "an official site" in item.source or "a court record archive" in item.source
+    return "an official site" in item.source
 
 
 def is_archive_copy(item: LedgerItem) -> bool:

@@ -174,7 +174,10 @@ def build_links(
         # Level 2: a court order the reviewer confirmed names a receiver or administrator for these buildings (research, after a pause)
         for item in orders:
             who = " and ".join(item.entities) if item.entities else "a receiver"
-            add(a, b, 2, f"order:{who}", f"a court order, confirmed by the reviewer, names {who} as receiver or administrator for them", (item.id,))
+            if item.capacity == "receiver":
+                add(a, b, 2, f"order:{who}", f"a court order, confirmed by the reviewer, names {who} as receiver or administrator for them", (item.id,))
+            else:
+                add(a, b, 2, f"record:{who}", f"a court record on an official site, confirmed by the reviewer, names {who} in connection with them", (item.id,))
         # Level 2: a party HPD named as respondent for both buildings (it may be an owner, a manager or a receiver)
         for name, lots in respondents.items():
             if a in lots and b in lots:
