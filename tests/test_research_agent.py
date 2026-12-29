@@ -223,3 +223,19 @@ def test_a_claim_needs_no_text_from_the_agent():
 def test_the_prompt_asks_for_the_entity_as_the_passage_spells_it():
     from watchline.pr.research_agent import SYSTEM
     assert "exactly as the passage spells it" in SYSTEM
+
+
+def test_a_rejected_claim_gets_one_retry_with_the_judges_reason_and_costs_no_search_or_fetch():
+    verdicts = Script(json.dumps({"verdict": "unsupported", "reason": "it only shows a caption"}), json.dumps({"verdict": "supported", "reason": "ok"}))
+    agent = Script(search(), fetch(), answer(CLAIM), answer(CLAIM))
+    r, led, _ = go(q(), agent, judge=verdicts)
+    assert r.outcome == "found" and (r.searches, r.fetches) == (1, 1) and r.supported == 1 and r.rejected == 1
+    assert "was not accepted: it only shows a caption" in agent.prompts[3][1]
+    assert [led.get(i).kind for i in r.item_ids] == ["check", "rejected", "lead"]
+
+
+def test_the_retry_happens_only_once():
+    verdicts = Script(*[json.dumps({"verdict": "unsupported", "reason": "no"})] * 3)
+    agent = Script(search(), fetch(), answer(CLAIM), answer(CLAIM), answer())
+    r, _, _ = go(q(), agent, judge=verdicts)
+    assert r.outcome == "none_found" and r.rejected == 2 and len(agent.prompts) == 4

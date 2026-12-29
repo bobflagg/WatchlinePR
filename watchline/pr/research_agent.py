@@ -178,7 +178,9 @@ def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | Non
     pages: dict[str, str] = {}
     log: list[str] = []
     tried, fetched = trace
-    bad_replies, seen_hits, nudged = 0, False, False
+    bad_replies, seen_hits, nudged, retried = 0, False, False, False
+    earlier: list = []
+    first_item = None
     for _ in range(MAX_TURNS):
         if budget.tokens_left <= 0:
             return unchecked("the token ceiling was reached")
@@ -234,8 +236,16 @@ def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | Non
             log.append("You have not read any page yet. Search snippets are not evidence. Fetch the most promising page, then answer.")
         else:
             claims = _claims(act.get("claims"), q, today)
-            before = len(ledger.items)
-            results = validate_claims(claims, pages, judge, ledger, private=q.addresses)
+            before = len(ledger.items) if first_item is None else first_item
+            first_item = before
+            results = earlier + validate_claims(claims, pages, judge, ledger, private=q.addresses)
+            missed = [r for r in results[len(earlier):] if r.verdict != "supported" and r.claim.url in pages and r.source_class in ("official", "archive")]
+            if missed and not retried and not any(r.verdict == "supported" for r in results):
+                retried, earlier = True, results   # one more try with what is already read: a better passage costs no search or fetch
+                m = missed[0]
+                log.append(f"Your claim about {m.claim.entity} was not accepted: {m.reason or 'the passage does not show it'}. If a different passage on a page you already "
+                           "read states the role better (an appointment, an interest, a registration), answer once more with only that claim. Otherwise answer with no claims.")
+                continue
             good = [r for r in results if r.verdict == "supported"]
             sources = tuple(Source(r.claim.url, today, hashlib.sha256(pages[r.claim.url].encode()).hexdigest(), redact(r.claim.passage, q.addresses))
                             for r in good)
