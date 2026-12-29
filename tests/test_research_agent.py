@@ -110,7 +110,7 @@ def test_the_agent_may_use_the_addresses_but_a_claim_that_states_one_is_rejected
 
 
 def test_unreadable_replies_fail_and_a_tool_error_fails():
-    r, led, _ = go(q(), Script("hmm", "still no"))
+    r, led, _ = go(q(), Script("hmm", "still no", "nope"))
     assert r.outcome == "failed" and "could not be read" in r.reason and led.get(r.item_ids[0]).outcome == "failed"
 
     class Boom(Tools):
@@ -142,3 +142,25 @@ def test_a_model_error_fails_the_question_and_not_the_run():
     r, led, _ = go(q(), broken)
     assert r.outcome == "failed" and r.reason == "RuntimeError" and "404" not in led.get(r.item_ids[0]).claim
     assert "the model call raised RuntimeError" in led.get(r.item_ids[0]).claim
+
+
+def test_a_tavily_status_is_shown_in_the_failure_but_other_messages_are_not():
+    class Limit(Tools):
+        def fetch(self, url):
+            raise RuntimeError("Tavily answered HTTP 432")
+    r, led, _ = go(q(), Script(search(), fetch()), tools=Limit())
+    assert r.reason == "RuntimeError: Tavily answered HTTP 432" and "HTTP 432" in led.get(r.item_ids[0]).claim
+
+    class Odd(Tools):
+        def fetch(self, url):
+            raise RuntimeError("secret detail")
+    r, _, _ = go(q(), Script(search(), fetch()), tools=Odd())
+    assert r.reason == "RuntimeError"
+
+
+def test_the_reply_may_have_text_a_fence_or_braces_around_the_json_and_a_failure_counts_its_own_calls():
+    wrapped = "Sure, here it is:\n```json\n" + search("a {b} c") + "\n```\nHope {that} helps."
+    r, _, b = go(q(), Script(wrapped, answer()))
+    assert r.outcome == "none_found" and b.searches == 1
+    r, led, _ = go(q(), Script(search(), fetch(), "hmm", "hmm", "hmm"))
+    assert r.outcome == "failed" and (r.searches, r.fetches, r.supported, r.rejected) == (1, 1, 0, 0)

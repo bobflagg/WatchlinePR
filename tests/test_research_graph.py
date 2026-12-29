@@ -116,3 +116,14 @@ def test_the_saved_files_hold_no_searched_address(tmp_path):
     shown_to_agent = " ".join(p[1] for p in agent.prompts)
     assert private and any(addr in shown_to_agent for addr in private)      # the agent was given them
     assert not any(addr in (out / "research" / "questions.json").read_text() + (out / "research" / "sources.json").read_text() for addr in private)
+
+
+def test_a_docket_copy_lead_asks_the_ordinary_lead_question_and_reads_as_a_docket_copy_in_the_report(tmp_path):
+    url = "https://www.courtlistener.com/docket/73440104/fannie-mae-v-cap/"
+    claim = {**CLAIM, "url": url}
+    backend = (Tools(pages={url: PAGE}), Script(search(), fetch(url), answer(claim)), JUDGE("supported"))
+    state, asked, out, *_ = drive(tmp_path, [1], research=backend)
+    assert [x["trigger"] for x in asked] == ["unverified_claim"] and "court_order" not in [x["trigger"] for x in asked]
+    html = (out / "report.html").read_text()
+    assert "a copy of a court docket, not checked against the court&#39;s records" in html and "a court record archive" in html
+    assert state["dropped"] == [] and state["verdict"]["level"] == 2

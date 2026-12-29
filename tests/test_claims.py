@@ -24,6 +24,7 @@ def llm_says(verdict, calls=None):
 
 
 def test_source_classes():
+    assert source_class("https://www.courtlistener.com/docket/1/x/") == "archive" and source_class("https://courtlistener.com.evil.com/x") == "other"
     assert source_class("https://iapps.courts.state.ny.us/x") == "other"
     assert source_class("https://www.nycourts.gov/a") == source_class("https://data.cityofnewyork.us/x") == "official"
     assert source_class("https://nyc.gov.evil.com/a") == "other" and source_class("https://evilnyc.gov/a") == "other"
@@ -86,3 +87,26 @@ def test_a_claim_may_not_state_an_address_the_agent_searched_with_and_saved_text
     assert redact("filed at 12 oak street, Bronx", ("12 OAK STREET",)) == "filed at [address], Bronx"
     [ok] = validate_claims([claim()], {URL: PAGE}, llm_says("supported"), Ledger(), private=("12 OAK STREET",))
     assert ok.verdict == "supported"
+
+
+def test_the_entity_may_be_named_in_the_text_just_before_the_passage_and_the_judge_sees_that_text():
+    page = "The Court appoints Trigild IVL, acting through Pat Rivera, as receiver. " + "x " * 60 + "The same order sets the receiver's bond for the building."
+    c = claim(entity="Trigild IVL", passage="The same order sets the receiver's bond for the building", text="Trigild IVL is the receiver")
+    calls = []
+    [r] = validate_claims([c], {URL: page}, llm_says("supported", calls), Ledger())
+    assert r.verdict == "supported" and "Text just before the passage:" in calls[0] and "Trigild IVL" in calls[0]
+    far = "The Court appoints Trigild IVL as receiver. " + "x " * 400 + "The same order sets the receiver's bond for the building."
+    [r] = validate_claims([c], {URL: far}, llm_says("supported"), Ledger())
+    assert r.verdict == "unsupported" and "does not name them" in r.reason
+    other = "The Court appoints Sam Jones as receiver. The same order sets the receiver's bond for the building."
+    [r] = validate_claims([c], {URL: other}, llm_says("supported"), Ledger())
+    assert r.verdict == "unsupported"
+
+
+def test_a_court_docket_copy_is_a_lead_that_keeps_the_receiver_label_but_never_asks_the_court_order_pause():
+    from watchline.pr.research_run import is_order_lead
+    url = "https://www.courtlistener.com/docket/1/fannie-mae-v-cap/"
+    led = Ledger()
+    [r] = validate_claims([claim(url=url)], {url: PAGE}, llm_says("supported"), led)
+    item = led.get(r.item_id)
+    assert r.source_class == "archive" and "a court record archive" in item.source and item.capacity == "receiver" and not is_order_lead(item)

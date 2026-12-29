@@ -87,5 +87,5 @@ def research_models(client: Any = None) -> tuple[LLM | None, LLM | None]:
     """(agent, judge) from RESEARCH_MODEL and JUDGE_MODEL; (None, None) without an ANTHROPIC_API_KEY."""
     if client is None and not os.environ.get("ANTHROPIC_API_KEY"):
         return None, None
-    return (claude_llm(model_name(os.environ.get("RESEARCH_MODEL")), 2000, client),
+    return (claude_llm(model_name(os.environ.get("RESEARCH_MODEL")), 4000, client),
             claude_llm(model_name(os.environ.get("JUDGE_MODEL")), 300, client))

@@ -101,11 +101,21 @@ def _prompt(q: Question, allow: Allowance, log: list[str]) -> str:
 
 
 def _action(raw: str) -> dict | None:
-    try:
-        data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
-    except (ValueError, TypeError):
-        return None
-    return data if isinstance(data, dict) and data.get("action") in ("search", "fetch", "answer") else None
+    """The first JSON object in the reply that is an action. Text around it, a code fence or a later brace does not matter."""
+    decoder, start = json.JSONDecoder(), 0
+    for _ in range(20):
+        start = (raw or "").find("{", start)
+        if start < 0:
+            return None
+        try:
+            data, _end = decoder.raw_decode(raw[start:])
+        except ValueError:
+            start += 1
+            continue
+        if isinstance(data, dict) and data.get("action") in ("search", "fetch", "answer"):
+            return data
+        start += 1
+    return None
 
 
 def _claims(items, q: Question, today: str) -> list[Claim]:
@@ -115,6 +125,12 @@ def _claims(items, q: Question, today: str) -> list[Claim]:
             cap = c.get("capacity") if c.get("capacity") in ("operator", "receiver") else q.capacity
             out.append(Claim(c["entity"].strip(), c["text"].strip(), c["url"].strip(), today, c["passage"].strip(), cap))
     return out
+
+
+def _why(e: Exception) -> str:
+    """The error's name, with its message when it is one of our own tool errors (a Tavily HTTP status; never a request or key)."""
+    msg = str(e)
+    return f"{type(e).__name__}: {msg[:80]}" if isinstance(e, RuntimeError) and msg.startswith("Tavily answered") else type(e).__name__
 
 
 def _check(ledger: Ledger, q: Question, outcome: str, claim: str) -> str:
@@ -142,15 +158,15 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
         try:
             reply = agent(SYSTEM, _prompt(q, allow, log))
         except Exception as e:   # a model error (a wrong model name, no network) fails this question, not the run
-            return QuestionResult(q, "failed", type(e).__name__, allow.used_searches, allow.used_fetches,
+            return QuestionResult(q, "failed", type(e).__name__, searches=allow.used_searches, fetches=allow.used_fetches,
                                   item_ids=(_check(ledger, q, "failed", f"Research failed (the model call raised {type(e).__name__}): {q.text}"),))
         act = _action(reply)
         if act is None:
             bad_replies += 1
-            if bad_replies >= 2:
-                return QuestionResult(q, "failed", "the model's reply could not be read", allow.used_searches, allow.used_fetches,
+            if bad_replies >= 3:
+                return QuestionResult(q, "failed", "the model's reply could not be read", searches=allow.used_searches, fetches=allow.used_fetches,
                                       item_ids=(_check(ledger, q, "failed", f"Research failed (the model's reply could not be read): {q.text}"),))
-            log.append("Your last reply was not one JSON object with an action. Reply with one.")
+            log.append("Your last reply was not one complete JSON object with an action (search, fetch or answer). Reply with only that object, and keep claims short.")
             continue
         if act["action"] == "search":
             query = str(act.get("query") or "").strip()
@@ -164,8 +180,8 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
             except Refused as e:
                 log.append(f"SEARCH {query!r} was refused: {e}")
             except Exception as e:   # a failed tool is not a finding
-                return QuestionResult(q, "failed", type(e).__name__, allow.used_searches, allow.used_fetches,
-                                      item_ids=(_check(ledger, q, "failed", f"Research failed ({type(e).__name__}): {q.text}"),))
+                return QuestionResult(q, "failed", _why(e), searches=allow.used_searches, fetches=allow.used_fetches,
+                                      item_ids=(_check(ledger, q, "failed", f"Research failed ({_why(e)}): {q.text}"),))
         elif act["action"] == "fetch":
             url = str(act.get("url") or "").strip()
             if source_class(url) == "invalid":
@@ -179,8 +195,8 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
                 except Refused as e:
                     log.append(f"FETCH {url} was refused: {e}")
                 except Exception as e:
-                    return QuestionResult(q, "failed", type(e).__name__, allow.used_searches, allow.used_fetches,
-                                          item_ids=(_check(ledger, q, "failed", f"Research failed ({type(e).__name__}): {q.text}"),))
+                    return QuestionResult(q, "failed", _why(e), searches=allow.used_searches, fetches=allow.used_fetches,
+                                          item_ids=(_check(ledger, q, "failed", f"Research failed ({_why(e)}): {q.text}"),))
         else:
             claims = _claims(act.get("claims"), q, today)
             before = len(ledger.items)

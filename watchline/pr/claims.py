@@ -23,7 +23,9 @@ from watchline.pr.names import normalize_name
 from watchline.pr.report_writer import LLM
 
 OFFICIAL = ("nycourts.gov", "nyc.gov", "ny.gov", "data.cityofnewyork.us")   # may yield a court order or HPD record (R5)
+ARCHIVES = ("courtlistener.com",)   # copies of court dockets: a lead worded as a docket, never an official record (R5)
 MAX_PASSAGE = 300
+NEAR = 500          # characters before the passage in which the entity may be named
 SUPPORTED, UNSUPPORTED, UNRESOLVED = "supported", "unsupported", "unresolved"
 
 JUDGE_SYSTEM = """You check one claim against one passage from a web page. You do not know anything else.
@@ -31,6 +33,7 @@ Answer with JSON only: {"verdict": "supported" | "unsupported" | "unresolved", "
 - supported: the passage states what the claim says, about the same person or company, with no more certainty than the passage has.
 - unsupported: the passage says something different, is about someone else, or the claim says more than the passage does (for example a name match presented as an ownership fact).
 - unresolved: the passage is too vague or cut off to tell.
+You may also be given the text just before the passage. Use it only to see who "the receiver" or "the defendant" refers to; the claim must still rest on the passage.
 Judge only the words you are given."""
 
 
@@ -54,12 +57,13 @@ class Result:
 
 
 def source_class(url: str) -> str:
-    """official for an https page on the allowlist, other for any other https page, invalid for anything else."""
+    """official for an https page on the allowlist, archive for a copy of court dockets, other for any other https page, invalid for anything else."""
     parts = urlparse(url or "")
     host = (parts.hostname or "").lower()
     if parts.scheme != "https" or not host or "." not in host:
         return "invalid"
-    return "official" if any(host == d or host.endswith("." + d) for d in OFFICIAL) else "other"
+    on = lambda ds: any(host == d or host.endswith("." + d) for d in ds)  # noqa: E731
+    return "official" if on(OFFICIAL) else "archive" if on(ARCHIVES) else "other"
 
 
 def _flat(text: str) -> str:
@@ -88,11 +92,23 @@ def is_order(passage: str) -> bool:
     return bool(_ORDER.search(passage) and _ROLE.search(passage))
 
 
-def judge(llm: LLM | None, claim: Claim) -> tuple[str, str]:
+def context_before(passage: str, page_text: str, entity: str) -> str | None:
+    """None when the entity is not named in the passage or in the NEAR characters before it on the page; else those characters
+    ('' when the passage itself names it)."""
+    if names_entity(passage, entity):
+        return ""
+    flat, p = _flat(page_text), _flat(passage)
+    at = flat.find(p)
+    before = flat[max(0, at - NEAR):at] if at >= 0 else ""
+    return before if names_entity(before, entity) else None
+
+
+def judge(llm: LLM | None, claim: Claim, before: str = "") -> tuple[str, str]:
     if llm is None:
         return UNRESOLVED, "no model was available to check the claim against its passage"
     try:
-        raw = llm(JUDGE_SYSTEM, f"Claim about {claim.entity}: {claim.text}\n\nPassage: {claim.passage}")
+        raw = llm(JUDGE_SYSTEM, f"Claim about {claim.entity}: {claim.text}\n\n" + (f"Text just before the passage: {before}\n\n" if before else "")
+                  + f"Passage: {claim.passage}")
         data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
         verdict = data.get("verdict")
         if verdict in (SUPPORTED, UNSUPPORTED, UNRESOLVED):
@@ -137,17 +153,18 @@ def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None,
             why = "the page was not fetched" if page is None else "the passage is too long" if len(c.passage) > MAX_PASSAGE else "the passage is not on the page"
             out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why)))
             continue
-        if not names_entity(c.passage, c.entity):
+        before = context_before(c.passage, page, c.entity)
+        if before is None:
             out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them")))
             continue
-        verdict, reason = judge(llm, c)
+        verdict, reason = judge(llm, c, before)
         if verdict != SUPPORTED:
             why = f"{verdict}: {reason}" if reason else verdict
             out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why)))
             continue
-        site = "an official site" if cls == "official" else "a site that is not an official record"
+        site = {"official": "an official site", "archive": "a court record archive"}.get(cls, "a site that is not an official record")
         item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),
                           source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=f"{c.entity}: {c.text.strip()}",
-                          capacity=c.capacity if c.capacity != "receiver" or (cls == "official" and is_order(c.passage)) else None, as_of=c.retrieved)
+                          capacity=c.capacity if c.capacity != "receiver" or (cls in ("official", "archive") and is_order(c.passage)) else None, as_of=c.retrieved)
         out.append(Result(c, SUPPORTED, reason, cls, item.id))
     return out

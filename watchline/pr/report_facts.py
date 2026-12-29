@@ -139,7 +139,9 @@ def couldnt_confirm(a: Analysis, ledger: Ledger) -> list[dict]:
         add(f"{_plural(len(a.prov.unchecked), 'deed or curated link has', 'deed or curated links have')} no matching record in the build tables, so we did not rely on {'it' if one else 'them'}.")
     for item in ledger.items:   # leads from sources that are not a court order or an HPD record
         if item.kind == "lead":
-            add(f"A lead, not verified in a court order or an HPD record: {item.claim.rstrip('.')} ({item.source.removeprefix('Lead, not verified: ')}).", item.lots, item.in_ad)
+            docket = "a court record archive" in item.source
+            add(f"{'A lead from a copy of a court docket, not checked against the court' + chr(39) + 's records' if docket else 'A lead, not verified in a court order or an HPD record'}: "
+                f"{item.claim.rstrip('.')} ({item.source.removeprefix('Lead, not verified: ')}).", item.lots, item.in_ad)
     leads = [i for i in ledger.items if i.kind == "dos" and any(t in i.claim for t in ("share the name", "same process agent", "were all filed on"))]
     leads.sort(key=lambda i: 0 if "were all filed on" in i.claim else 1 if "at the same address" in i.claim else 2)   # strongest hint first
     for item in leads:   # DOS name matches that are ambiguous, share a process agent or were filed together
