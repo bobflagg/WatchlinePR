@@ -53,7 +53,7 @@ def run_research(a, leads: tuple[dict, ...], tools: Tools, agent: LLM | None, ju
         "items": [item_row(i) for i in a.ledger.items[before:]],
         "questions": [{"id": r.question.id, "kind": r.question.kind, "text": r.question.text, "entities": list(r.question.entities),
                        "outcome": r.outcome, "reason": r.reason, "supported": r.supported, "rejected": r.rejected,
-                       "searches": r.searches, "fetches": r.fetches} for r in results],
+                       "searches": r.searches, "fetches": r.fetches, "queries": list(r.queries), "urls": list(r.urls)} for r in results],
         "sources": [{"url": s.url, "retrieved": s.retrieved, "sha256": s.sha256, "passage": s.passage} for r in results for s in r.sources],
         "budget": budget.summary(),
     }

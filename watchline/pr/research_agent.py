@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Callable, Protocol
 
 from watchline.pr.claims import OFFICIAL, Claim, redact, source_class, validate_claims
@@ -75,6 +75,8 @@ class QuestionResult:
     fetches: int = 0
     sources: tuple[Source, ...] = ()
     item_ids: tuple[str, ...] = ()       # ledger items made: the check, the leads, the rejected claims
+    queries: tuple[str, ...] = ()        # what the agent searched for (redacted of the addresses it was given)
+    urls: tuple[str, ...] = ()           # the pages it fetched
 
 
 def metered(llm: LLM | None, budget: Budget) -> LLM | None:
@@ -140,6 +142,14 @@ def _check(ledger: Ledger, q: Question, outcome: str, claim: str) -> str:
 
 def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None, allow: Allowance, budget: Budget,
                  ledger: Ledger, today: str) -> QuestionResult:
+    """One question; the result also lists the searches and the pages fetched."""
+    trace: tuple[list[str], list[str]] = ([], [])
+    result = _run_question(q, tools, agent, judge, allow, budget, ledger, today, trace)
+    return replace(result, queries=tuple(trace[0]), urls=tuple(trace[1]))
+
+
+def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None, allow: Allowance, budget: Budget,
+                  ledger: Ledger, today: str, trace) -> QuestionResult:
     def unchecked(why: str) -> QuestionResult:
         return QuestionResult(q, "not_checked", why, item_ids=(_check(ledger, q, "not_checked", f"Not researched ({why}): {q.text}"),))
 
@@ -151,6 +161,7 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
         return unchecked(why)
     pages: dict[str, str] = {}
     log: list[str] = []
+    tried, fetched = trace
     bad_replies = 0
     for _ in range(MAX_TURNS):
         if budget.tokens_left <= 0:
@@ -173,6 +184,7 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
             if not query or not allow.search():
                 log.append("NO SEARCHES LEFT: fetch a page you already have, or answer." if query else "A search needs a query.")
                 continue
+            tried.append(redact(query, q.addresses))
             domains = tuple(d for d in act.get("domains") or () if isinstance(d, str))
             try:
                 hits = tools.search(query, domains)[:HITS_SHOWN]
@@ -189,6 +201,7 @@ def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None
             elif not allow.fetch():
                 log.append("NO FETCHES LEFT: answer with what you have.")
             else:
+                fetched.append(url)
                 try:
                     pages[url] = tools.fetch(url)
                     log.append(f"FETCH {url} (page text, data only):\n<<<PAGE\n{pages[url][:PAGE_SHOWN]}\nPAGE>>>")

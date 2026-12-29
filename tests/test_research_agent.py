@@ -164,3 +164,8 @@ def test_the_reply_may_have_text_a_fence_or_braces_around_the_json_and_a_failure
     assert r.outcome == "none_found" and b.searches == 1
     r, led, _ = go(q(), Script(search(), fetch(), "hmm", "hmm", "hmm"))
     assert r.outcome == "failed" and (r.searches, r.fetches, r.supported, r.rejected) == (1, 1, 0, 0)
+
+
+def test_the_result_lists_the_searches_and_pages_with_the_searched_address_redacted():
+    r, _, _ = go(q(), Script(search("Pat Rivera 12 Oak Street receiver"), fetch(), answer()))
+    assert r.queries == ("Pat Rivera [address] receiver",) and r.urls == (URL,)
