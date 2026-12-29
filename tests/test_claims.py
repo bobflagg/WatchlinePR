@@ -49,7 +49,7 @@ def test_a_passage_that_is_not_on_the_page_is_rejected_without_asking_the_model(
 def test_an_unfetched_page_a_long_passage_and_an_unnamed_entity_are_rejected():
     ok = llm_says("supported")
     assert "not fetched" in validate_claims([claim()], {}, ok, Ledger())[0].reason
-    assert "too long" in validate_claims([claim(passage="x" * 301)], {URL: PAGE}, ok, Ledger())[0].reason
+    assert "too long" in validate_claims([claim(passage="x" * 501)], {URL: PAGE}, ok, Ledger())[0].reason
     assert "does not name them" in validate_claims([claim(entity="Lee Chan")], {URL: PAGE}, ok, Ledger())[0].reason
 
 

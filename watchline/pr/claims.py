@@ -24,7 +24,7 @@ from watchline.pr.report_writer import LLM
 
 OFFICIAL = ("nycourts.gov", "nyc.gov", "ny.gov", "data.cityofnewyork.us")   # may yield a court order or HPD record (R5)
 ARCHIVES = ("courtlistener.com",)   # copies of court dockets: a lead worded as a docket, never an official record (R5)
-MAX_PASSAGE = 300
+MAX_PASSAGE = 500
 NEAR = 500          # characters before the passage in which the entity may be named
 SUPPORTED, UNSUPPORTED, UNRESOLVED = "supported", "unsupported", "unresolved"
 
@@ -44,7 +44,7 @@ class Claim:
     text: str            # the agent's own words, if any: only checked for addresses, never shown or kept
     url: str
     retrieved: str       # YYYY-MM-DD
-    passage: str         # words from the page the claim rests on (300 characters at most)
+    passage: str         # words from the page the claim rests on (500 characters at most)
     capacity: str | None = None   # "receiver", "operator" or None
 
     @property
