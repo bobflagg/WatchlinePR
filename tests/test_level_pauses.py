@@ -130,3 +130,12 @@ def test_the_word_current_needs_a_current_registration_behind_it():
     assert any("current" in p for p in check(s, a.ledger, a.verdict))
     if cur:
         assert not any("'current'" in p for p in check({**s, "cites": [cur.id]}, a.ledger, a.verdict))
+
+
+def test_a_court_record_is_asked_before_the_fragile_level_question_and_ids_run_in_order():
+    from watchline.pr.pause_check import COURT
+    a = assess("case2_12250-1")
+    a.ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=("KHOMARI",), capacity="operator",
+                 source="Lead, not verified: https://www.nycourts.gov/x (an official site, retrieved 2026-12-29)", claim="Khomari is named as an operator.")
+    ps = find_level_pauses(a.levels, a.shares, a.resolved, a.ledger)
+    assert [p.trigger for p in ps][:2] == [COURT, FRAGILE] and [p.id for p in ps] == [f"P{i}" for i in range(1, len(ps) + 1)]

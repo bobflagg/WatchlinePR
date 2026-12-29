@@ -9,7 +9,7 @@ human_answer item, so the report can show who decided what.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from watchline.pr.collectors.compute_shares import OUTSIDE_PAUSE_SHARE, Shares
 from watchline.pr.collectors.resolve_entities import ResolvedEntities
@@ -177,7 +177,9 @@ def find_level_pauses(levels: LevelResult, shares: Shares, resolved: ResolvedEnt
                 Choice(2, "No: the same owner under another spelling", "The report keeps the level and notes the check.", "ignore"),
                 Choice(3, "Keep the level and mention the buildings", "The report keeps the level and lists them.", "mention"),
             ])
-    return pauses
+    # Court records first: a confirmed one adds a link, and the fragile-level question is asked again on the new analysis only if it still applies.
+    pauses.sort(key=lambda p: p.trigger != COURT)
+    return [replace(p, id=f"P{i}") for i, p in enumerate(pauses, 1)]
 
 
 def find_pauses(verdict: Verdict, shares: Shares, resolved: ResolvedEntities, ledger: Ledger,
