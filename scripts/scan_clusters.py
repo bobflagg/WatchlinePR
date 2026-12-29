@@ -6,11 +6,15 @@
 from __future__ import annotations
 
 import sys
+from pathlib import Path
 
-from watchline.pr import connect
-from watchline.pr.analysis import Runners, analyze
-from watchline.pr.map_clusters import cluster_ids, load_cluster
-from watchline.pr.research_questions import build_questions
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from watchline.pr import connect  # noqa: E402
+from watchline.pr.analysis import Runners, analyze  # noqa: E402
+from watchline.pr.map_clusters import cluster_ids, load_cluster  # noqa: E402
+from watchline.pr.research_questions import build_questions  # noqa: E402
 
 
 def main(argv: list[str]) -> int:
