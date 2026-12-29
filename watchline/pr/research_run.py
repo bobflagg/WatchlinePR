@@ -37,8 +37,13 @@ def lead_url(item: LedgerItem) -> str | None:
 
 
 def is_order_lead(item: LedgerItem) -> bool:
-    """A supported claim from an official site, made by the research agent, that an order names a receiver or administrator."""
-    return item.kind == "lead" and item.made_by == "llm" and item.capacity == "receiver" and "an official site" in item.source
+    """A supported claim from an official site or a court record archive, made by the research agent, that an order names a receiver or administrator."""
+    return (item.kind == "lead" and item.made_by == "llm" and item.capacity == "receiver"
+            and ("an official site" in item.source or "a court record archive" in item.source))
+
+
+def is_archive_copy(item: LedgerItem) -> bool:
+    return "a court record archive" in item.source
 
 
 def run_research(a, leads: tuple[dict, ...], tools: Tools, agent: LLM | None, judge: LLM | None, today: str, budget: Budget | None = None) -> dict:

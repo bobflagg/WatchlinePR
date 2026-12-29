@@ -118,12 +118,20 @@ def test_the_saved_files_hold_no_searched_address(tmp_path):
     assert not any(addr in (out / "research" / "questions.json").read_text() + (out / "research" / "sources.json").read_text() for addr in private)
 
 
-def test_a_docket_copy_lead_asks_the_ordinary_lead_question_and_reads_as_a_docket_copy_in_the_report(tmp_path):
+def test_a_docket_copy_lead_asks_the_court_order_question_worded_as_a_docket_copy_and_reads_as_one_in_the_report(tmp_path):
     url = "https://www.courtlistener.com/docket/73440104/fannie-mae-v-cap/"
     claim = {**CLAIM, "url": url}
     backend = (Tools(pages={url: PAGE}), Script(search(), fetch(url), answer(claim)), JUDGE("supported"))
     state, asked, out, *_ = drive(tmp_path, [1], research=backend)
-    assert [x["trigger"] for x in asked] == ["unverified_claim"] and "court_order" not in [x["trigger"] for x in asked]
+    assert [x["trigger"] for x in asked] == ["court_order"] and "a copy of a court docket" in asked[0]["question"]
     html = (out / "report.html").read_text()
     assert "a copy of a court docket, not checked against the court&#39;s records" in html and "a court record archive" in html
     assert state["dropped"] == [] and state["verdict"]["level"] == 2
+
+
+def test_addresses_in_the_report_are_clickable_links_and_other_text_stays_escaped():
+    from watchline.pr.report_render import linkify
+    out = str(linkify("Lead: https://www.courtlistener.com/docket/1/a-v-b/ (a court record archive). <b>x</b> & 'q'"))
+    assert '<a href="https://www.courtlistener.com/docket/1/a-v-b/" target="_blank" rel="noopener noreferrer">https://www.courtlistener.com/docket/1/a-v-b/</a> (a court' in out
+    assert "&lt;b&gt;x&lt;/b&gt;" in out and "<b>" not in out
+    assert str(linkify("see https://a.example/x.")).endswith("</a>.")

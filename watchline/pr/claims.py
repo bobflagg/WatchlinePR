@@ -29,10 +29,11 @@ NEAR = 500          # characters before the passage in which the entity may be n
 SUPPORTED, UNSUPPORTED, UNRESOLVED = "supported", "unsupported", "unresolved"
 
 JUDGE_SYSTEM = """You check one claim against one passage from a web page. You do not know anything else.
-Answer with JSON only: {"verdict": "supported" | "unsupported" | "unresolved", "reason": "one short sentence"}.
+Answer with JSON only: {"verdict": "supported" | "unsupported" | "unresolved", "reason": "under 20 words"}.
 - supported: the passage states what the claim says, about the same person or company, with no more certainty than the passage has.
 - unsupported: the passage says something different, is about someone else, or the claim says more than the passage does (for example a name match presented as an ownership fact).
 - unresolved: the passage is too vague or cut off to tell.
+In "reason", say in under 20 words what the passage lacks or contradicts.
 You may also be given the text just before the passage. Use it only to see who "the receiver" or "the defendant" refers to; the claim must still rest on the passage.
 Judge only the words you are given."""
 

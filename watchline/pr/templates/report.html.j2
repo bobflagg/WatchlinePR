@@ -60,7 +60,7 @@
   <h2>Why</h2>
   {% if reasons %}
   <ul class="reasons">
-    {% for s in reasons %}<li>{{ s.text }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
+    {% for s in reasons %}<li>{{ s.text|linkify }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
   </ul>
   {% else %}
   <p class="small">No supported reasons could be written for this report. See the evidence list in the appendix.</p>
@@ -97,23 +97,23 @@
   <h2>What we couldn't confirm</h2>
   <div class="box">
     <ul>
-    {% for s in unconfirmed %}<li>{{ s.text }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
+    {% for s in unconfirmed %}<li>{{ s.text|linkify }}{% for c in s.cites %}<a class="cite" href="#{{ c }}">{{ c }}</a>{% endfor %}</li>{% endfor %}
     </ul>
   </div>
 
   <h2>Appendix</h2>
   {% if answers %}
   <h3>Choices a person made</h3>
-  <ul>{% for a in answers %}<li>{{ a.claim }}<a class="cite" href="#{{ a.id }}">{{ a.id }}</a></li>{% endfor %}</ul>
+  <ul>{% for a in answers %}<li>{{ a.claim|linkify }}<a class="cite" href="#{{ a.id }}">{{ a.id }}</a></li>{% endfor %}</ul>
   {% endif %}
   {% if merges %}
   <h3>Names treated as the same</h3>
-  <ul>{% for m in merges %}<li>{{ m.claim }}<a class="cite" href="#{{ m.id }}">{{ m.id }}</a></li>{% endfor %}</ul>
+  <ul>{% for m in merges %}<li>{{ m.claim|linkify }}<a class="cite" href="#{{ m.id }}">{{ m.id }}</a></li>{% endfor %}</ul>
   {% endif %}
   <h3>Data dates</h3>
   <ul>{% for name, (first, last) in dates %}<li>{{ name }}: records from {{ first }} to {{ last }}</li>{% endfor %}</ul>
   <h3>Sources</h3>
-  <ul>{% for s in sources %}<li>{{ s }}</li>{% endfor %}</ul>
+  <ul>{% for s in sources %}<li>{{ s|linkify }}</li>{% endfor %}</ul>
   {% if dropped %}
   <details><summary>Sentences removed by the checker ({{ dropped|length }})</summary>
     <ul>{% for d in dropped %}<li>{{ d.text }} <span class="small">({{ d.problems|join('; ') }})</span></li>{% endfor %}</ul>
@@ -123,7 +123,7 @@
     <div class="tablewrap"><table>
       <thead><tr><th>Id</th><th>Kind</th><th>Strength</th><th>What it says</th><th>Source</th><th>Date</th></tr></thead>
       <tbody>{% for i in evidence %}
-        <tr id="{{ i.id }}"><td>{{ i.id }}</td><td>{{ i.kind }}</td><td>{{ i.tier }}</td><td>{{ i.claim }}</td><td>{{ i.source }}</td><td>{{ i.source_date or '' }}</td></tr>
+        <tr id="{{ i.id }}"><td>{{ i.id }}</td><td>{{ i.kind }}</td><td>{{ i.tier }}</td><td>{{ i.claim|linkify }}</td><td>{{ i.source|linkify }}</td><td>{{ i.source_date or '' }}</td></tr>
       {% endfor %}</tbody>
     </table></div>
   </details>

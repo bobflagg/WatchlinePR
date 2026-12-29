@@ -207,3 +207,8 @@ def test_deed_owner_names_are_shown_to_the_agent():
     agent = Script(answer())
     go(q(owners=("CAP 41 WEST 184 PROPERTY OWNER LLC",)), agent)
     assert "CAP 41 WEST 184 PROPERTY OWNER LLC" in agent.prompts[0][1]
+
+
+def test_the_prompt_asks_for_claims_that_stand_alone():
+    from watchline.pr.research_agent import SYSTEM
+    assert "the same order" in SYSTEM and "stand alone" in SYSTEM

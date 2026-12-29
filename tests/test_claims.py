@@ -103,10 +103,10 @@ def test_the_entity_may_be_named_in_the_text_just_before_the_passage_and_the_jud
     assert r.verdict == "unsupported"
 
 
-def test_a_court_docket_copy_is_a_lead_that_keeps_the_receiver_label_but_never_asks_the_court_order_pause():
+def test_a_court_docket_copy_is_a_lead_that_keeps_the_receiver_label_and_can_ask_the_court_order_pause():
     from watchline.pr.research_run import is_order_lead
     url = "https://www.courtlistener.com/docket/1/fannie-mae-v-cap/"
     led = Ledger()
     [r] = validate_claims([claim(url=url)], {url: PAGE}, llm_says("supported"), led)
     item = led.get(r.item_id)
-    assert r.source_class == "archive" and "a court record archive" in item.source and item.capacity == "receiver" and not is_order_lead(item)
+    assert r.source_class == "archive" and "a court record archive" in item.source and item.capacity == "receiver" and is_order_lead(item)

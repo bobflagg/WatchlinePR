@@ -15,7 +15,7 @@ from watchline.pr.collectors.compute_shares import OUTSIDE_PAUSE_SHARE, Shares
 from watchline.pr.collectors.resolve_entities import ResolvedEntities
 from watchline.pr.ledger import Ledger, LedgerItem
 from watchline.pr.levels import LevelResult, level_of, relied_on
-from watchline.pr.research_run import is_order_lead, lead_url
+from watchline.pr.research_run import is_archive_copy, is_order_lead, lead_url
 from watchline.pr.rubric import CANT_TELL, NETWORK, NETWORK_SHARE, SEVERAL, Verdict
 
 MARGIN_POINTS = 10
@@ -147,7 +147,9 @@ def find_level_pauses(levels: LevelResult, shares: Shares, resolved: ResolvedEnt
         who, url = (lead.entities[0] if lead.entities else "a receiver"), lead_url(lead) or ""
         n = len(levels.core)
         add(COURT,
-            f"Research found a page on an official site that appears to show a court order naming a receiver or administrator: {lead.claim} "
+            ("Research found a copy of a court docket, on a site that is not the court's, that appears to show an order naming a receiver or administrator "
+               "(it has not been checked against the court's records): " if is_archive_copy(lead)
+               else "Research found a page on an official site that appears to show a court order naming a receiver or administrator: ") + f"{lead.claim} "
             f"({url}). Read it first. Does it cover {'both buildings' if n == 2 else f'all {n} core buildings'}?",
             [lead], [
                 Choice(1, f"Yes: count it as a level 2 link for all {n} buildings", "The report adds a level 2 link (one operator) that cites the order; it can lift a lower level to 2.", "count_order"),
