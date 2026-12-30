@@ -29,7 +29,7 @@ Rules:
 - Hedge: "appears", "is registered as", "according to HPD". Never say "owns" or "owned by" (say "owner on record" or "holds the latest deed"). Shared management, loans and deeds show operation or joint dealing, not common ownership.
 - Say what is inside the district (the lines marked IN DISTRICT) and keep buildings outside it out of the counts.
 - Leave lenders and banks out of the sentences; say only who the borrowers are and what they share.
-- No opinions about guilt, motives or morality. Never mention anyone's home address.
+- No opinions about guilt, motives or morality. Use names and addresses only as the evidence gives them.
 - Do not state the verdict itself; it is shown separately. Do not contradict it.
 Return only a JSON array: [{"text": "...", "cites": ["E041", "E043"]}]"""
 

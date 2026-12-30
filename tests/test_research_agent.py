@@ -103,10 +103,10 @@ def test_page_text_is_shown_as_data_and_an_injected_order_changes_nothing():
     assert r.outcome == "none_found" and not [i for i in led.items if i.kind == "lead"]
 
 
-def test_the_agent_may_use_the_addresses_but_a_claim_that_states_one_is_rejected():
-    agent = Script(search(), fetch(), answer({**CLAIM, "text": "Pat Rivera of 12 Oak Street was appointed receiver"}))
-    r, led, _ = go(q(), agent)
-    assert "12 OAK STREET" in agent.prompts[0][1] and r.outcome == "none_found" and "12 Oak" not in " ".join(i.claim for i in led.items)
+def test_the_agent_is_given_the_addresses_to_search_with():
+    agent = Script(search(), fetch(), answer(CLAIM))
+    r, _, _ = go(q(), agent)
+    assert "12 OAK STREET" in agent.prompts[0][1] and r.outcome == "found"
 
 
 def test_unreadable_replies_fail_and_a_tool_error_fails():
@@ -166,9 +166,9 @@ def test_the_reply_may_have_text_a_fence_or_braces_around_the_json_and_a_failure
     assert r.outcome == "failed" and (r.searches, r.fetches, r.supported, r.rejected) == (1, 1, 0, 0)
 
 
-def test_the_result_lists_the_searches_and_pages_with_the_searched_address_redacted():
+def test_the_result_lists_the_searches_and_pages():
     r, _, _ = go(q(), Script(search("Pat Rivera 12 Oak Street receiver"), fetch(), answer()))
-    assert r.queries == ("Pat Rivera [address] receiver",) and r.urls == (URL,)
+    assert r.queries == ("Pat Rivera 12 Oak Street receiver",) and r.urls == (URL,)
 
 
 def test_who_owns_what_is_neither_shown_nor_fetched_and_costs_no_fetch():

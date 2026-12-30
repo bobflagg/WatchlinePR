@@ -2,7 +2,7 @@
 
 Ranked: (1) operators on links, (1b) the agents at a shared office, (2) receivers and administrators, (3) aliases, (4) who stands behind an owner company,
 (5) leads Bob supplied, to be verified. A question names people and companies already in the report and the cluster's
-building addresses (buildings) and nothing else in the text. The entities' HPD business addresses ride along in `addresses` for the agent's searches only (Bob, 2026-12-28).
+building addresses (buildings) and nothing else in the text. The entities' HPD business addresses ride along in `addresses` for the agent's searches (Bob, 2026-12-28).
 """
 
 from __future__ import annotations
@@ -30,7 +30,7 @@ class Question:
     capacity: str | None = None           # what a supported claim would say the party is
     owners: tuple[str, ...] = ()          # latest-deed owner names of the core buildings: search terms for the agent
     addresses: tuple[str, ...] = ()       # HPD business addresses of the entities: the agent may use them to tell people apart in a search;
-                                          # they stay out of claims, the ledger, the report and the saved files (see claims.validate_claims)
+                                          # nothing is redacted afterwards: they are public records (Bob, 2026-12-30)
 
 
 def _shown(addresses: list[str]) -> str:

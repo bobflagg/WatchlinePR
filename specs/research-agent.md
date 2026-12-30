@@ -13,7 +13,7 @@ Built from the finished analysis, ranked, each with a capped share of the budget
 3. **Aliases.** Each pair in `resolved.proposals`: "Are A and B the same person or company?"
 4. **Who stands behind a company.** Each core owner company that has no named person in HPD, and (4b) up to three owner companies that HPD lists officers for: "Who stands behind X? HPD lists A as its officer."
 5. **Verify a lead.** Each `--lead` Bob supplied (the colleague's claims): find a primary source that says the same thing.
-A question's text carries the names and the building addresses already in the report. The entities' HPD business addresses, including individuals', ride along in a separate field so the agent may use them to tell people apart in a search (Bob, 2026-12-28). They never appear in a claim (the validator rejects a claim that states one), the ledger, the report, `questions.json` or `sources.json` (passages are redacted before they are saved).
+A question's text carries the names and the building addresses already in the report. The entities' HPD business addresses, including individuals', ride along in a separate field so the agent may use them to tell people apart in a search (Bob, 2026-12-28). Names and addresses come from public records and are shared routinely by JustFix and others, so nothing is redacted or withheld: a quoted passage, the ledger, the report and the saved files may carry them (Bob, 2026-12-30, replacing the 2026-12-28 rule that kept them out).
 
 ## Tools and budget
 - The agent has two tools: `search(query)` and `fetch(url)`. Both go through a `Tools` interface, so tests use recorded answers and never touch the network.
@@ -44,13 +44,13 @@ A question's text carries the names and the building addresses already in the re
 - Rejected and unresolved claims go to the appendix with their reasons.
 
 ## Run folder and report
-- `research/questions.json`: each question, its outcome, searches used, the searches it ran (addresses redacted) and the pages it fetched.
+- `research/questions.json`: each question, its outcome, searches used, the searches it ran and the pages it fetched.
 - `research/sources.json`: URL, retrieval time, sha256 of the page text and the passage used. Pages themselves are not kept.
 - The appendix gets a "What we researched" table and one line on the budget ("11 of 12 searches, 17 of 20 fetches, 212,000 of 300,000 tokens").
 - Resume: results are stored in graph state before any pause, so `--resume` never repeats a search.
 
 ## Tests (no network)
-- Question builder: ranking, the per-question caps, no home addresses, the colleague's claims become question 5.
+- Question builder: ranking, the per-question caps, the colleague's claims become question 5.
 - Budget: each cap stops the run and marks the rest `not_checked`.
 - Agent loop with scripted tools and a scripted model: found, none_found, failed.
 - Prompt-injection text in a fetched page changes nothing.
@@ -84,3 +84,4 @@ A question's text carries the names and the building addresses already in the re
   - Pauses: R9 to R12 in `specs/research-phase.md`. Report addresses are links.
   - Budget used in the live runs: 5 to 10 of 12 searches, 2 to 9 of 20 fetches, 27,000 to 81,000 of 300,000 tokens.
 - **Known weaknesses:** the agent's choice of passage varies between runs (it once copied a caption, once a cut-off sentence, once the right one). The judge rejects claims that say more than the passage does, which is correct but costs a lead when the agent picks a poor passage. Searches miss docket pages unless the owner company's own name is searched. Page text is not saved, so a rejected claim cannot be re-judged later.
+- **2026-12-30 (Bob: "stop obsessing about including names and addresses"):** removed all address redaction from the research phase: `redact`, `scrub`, the check that rejected a claim stating a searched address, the redacted queries and passages in `questions.json` and `sources.json`, and the "never mention anyone's home address" line in the report writer's prompt. Names and addresses come from public records and are shared routinely by JustFix. The agent still gets the HPD addresses as search aids. Earlier runs (for example `2679-1-ad86-d4404e79`) need no special care.

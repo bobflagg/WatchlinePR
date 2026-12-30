@@ -78,17 +78,6 @@ def test_an_http_source_is_invalid():
     assert r.source_class == "invalid" and r.verdict == "unsupported"
 
 
-def test_a_claim_may_not_state_an_address_the_agent_searched_with_and_saved_text_is_redacted():
-    from watchline.pr.claims import redact
-    led = Ledger()
-    [r] = validate_claims([claim(text="Pat Rivera lives at 12 Oak Street and was appointed receiver")], {URL: PAGE}, llm_says("supported"), led,
-                          private=("12 OAK STREET",))
-    assert r.verdict == "unsupported" and "states an address" in r.reason and "12 Oak" not in led.get(r.item_id).claim
-    assert redact("filed at 12 oak street, Bronx", ("12 OAK STREET",)) == "filed at [address], Bronx"
-    [ok] = validate_claims([claim()], {URL: PAGE}, llm_says("supported"), Ledger(), private=("12 OAK STREET",))
-    assert ok.verdict == "supported"
-
-
 def test_the_entity_may_be_named_in_the_text_just_before_the_passage_and_the_judge_sees_that_text():
     page = "The Court appoints Trigild IVL, acting through Pat Rivera, as receiver. " + "x " * 60 + "The same order sets the receiver's bond for the building."
     c = claim(entity="Trigild IVL", passage="The same order sets the receiver's bond for the building", text="Trigild IVL is the receiver")
@@ -118,14 +107,6 @@ def test_the_lead_line_is_written_by_code_and_stands_alone():
     line = led.get(r.item_id).claim
     assert line.startswith("Pat Rivera is named as a court-appointed receiver or administrator in this passage from ") and PASSAGE in line
     assert "same order" not in line
-
-
-def test_an_address_in_the_quoted_passage_is_redacted_from_the_lead_line():
-    led = Ledger()
-    page = PAGE + " Pat Rivera of 12 Oak Street"
-    passage = "Pat Rivera of 12 Oak Street"
-    [r] = validate_claims([claim(text="", passage=passage)], {URL: page}, llm_says("supported"), led, private=("12 Oak Street",))
-    assert "12 Oak" not in led.get(r.item_id).claim and "[address]" in led.get(r.item_id).claim
 
 
 def test_one_passage_naming_two_parties_makes_one_lead_with_both_names():

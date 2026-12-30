@@ -1,6 +1,6 @@
 """The rubric node: one verdict from the shares and signals, using only the numbers in specs/rubric-thresholds.md.
 
-No database, no LLM. The verdict carries its plain-language detail (hedged, no individuals' home addresses), the
+No database, no LLM. The verdict carries its plain-language detail (hedged), the
 margin to the nearest threshold (for the pause check), the flags to list separately and the ledger ids it rests on.
 """
 
