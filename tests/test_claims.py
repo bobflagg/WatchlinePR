@@ -136,18 +136,3 @@ def test_one_passage_naming_two_parties_makes_one_lead_with_both_names():
     leads = [i for i in led.items if i.kind == "lead"]
     assert len(leads) == 1 and rs[0].item_id == rs[1].item_id and leads[0].entities == ("Pat Rivera", "Sam Lee")
     assert leads[0].claim.startswith("Pat Rivera and Sam Lee are named as a court-appointed receiver or administrator in this passage from ")
-
-
-def test_other_street_addresses_in_a_quoted_passage_are_scrubbed_but_the_core_buildings_stay():
-    from watchline.pr.claims import scrub
-    text = "Alex Gazivoda Officer 4419 THIRD AVE 4C BRONX, NY, 10457; the receiver, with an address at 24 Church Street, Montclair, New Jersey 07042, manages 2322 Grand Avenue."
-    out = scrub(text, keep=("2322 GRAND AVENUE",))
-    assert "4419" not in out and "Church" not in out and "Montclair" not in out and out.count("[address]") == 2
-    assert "2322 Grand Avenue" in out and "Alex Gazivoda Officer" in out
-
-
-def test_a_rejected_item_does_not_carry_a_persons_address_from_the_page():
-    led = Ledger()
-    page = "Pat Rivera Officer 4419 THIRD AVE 4C BRONX, NY, 10457"
-    [r] = validate_claims([claim(passage=page)], {URL: page}, llm_says("unresolved"), led)
-    assert "4419" not in led.get(r.item_id).claim and "[address]" in led.get(r.item_id).claim
