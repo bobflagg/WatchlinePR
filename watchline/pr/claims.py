@@ -56,10 +56,10 @@ class Claim:
         role = "a court-appointed receiver or administrator" if self.capacity == "receiver" else "an owner, manager or operator"
         return f"{' and '.join(entities)} {'is' if len(entities) == 1 else 'are'} named as {role}"
 
-    def sentence(self, private: tuple[str, ...] = (), entities: list[str] | tuple[str, ...] | None = None) -> str:
+    def sentence(self, private: tuple[str, ...] = (), entities: list[str] | tuple[str, ...] | None = None, keep: tuple[str, ...] = ()) -> str:
         """The line that reaches the ledger. Code-made and stand-alone: who, in what role, where, and the passage itself."""
         host = (urlparse(self.url).hostname or "a web page").removeprefix("www.")
-        return f"{self.named(entities or [self.entity])} in this passage from {host}: \u201c{redact(self.passage.strip(), private)}\u201d"
+        return f"{self.named(entities or [self.entity])} in this passage from {host}: \u201c{scrub(self.passage.strip(), private, keep)}\u201d"
 
 
 @dataclass(frozen=True)
@@ -133,10 +133,10 @@ def judge(llm: LLM | None, claim: Claim, before: str = "") -> tuple[str, str]:
     return UNRESOLVED, "the model's answer could not be read"
 
 
-def _reject(ledger: Ledger, claim: Claim, reason: str, private: tuple[str, ...] = ()) -> str:
+def _reject(ledger: Ledger, claim: Claim, reason: str, private: tuple[str, ...] = (), keep: tuple[str, ...] = ()) -> str:
     return ledger.add(kind="rejected", role="context", tier="none", made_by="llm", query_id="research", entities=(claim.entity,),
                       source=f"Researched claim, not used: {claim.url} (retrieved {claim.retrieved})",
-                      claim=f"Not used ({reason}): {claim.sentence(private)}").id
+                      claim=f"Not used ({scrub(reason, private, keep)}): {claim.sentence(private, keep=keep)}").id
 
 
 def states_address(text: str, private: tuple[str, ...]) -> bool:
@@ -151,42 +151,58 @@ def redact(text: str, private: tuple[str, ...]) -> str:
     return text
 
 
-def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None, ledger: Ledger, private: tuple[str, ...] = ()) -> list[Result]:
+_STREET = r"(?:AVE(?:NUE)?|ST(?:REET)?|RD|ROAD|BLVD|BOULEVARD|PL(?:ACE)?|DRIVE|CONCOURSE|PKWY|PARKWAY|TERRACE|BROADWAY)"
+_ADDRESS = re.compile(
+    rf"\b\d{{1,6}}(?:-\d{{1,4}})?[A-Z]?\s+(?:[A-Z0-9.'-]+\s+){{0,4}}?{_STREET}\b\.?"
+    r"(?:,?\s*(?:APT|UNIT|SUITE|STE|FL|FLOOR|#)\s*[A-Z0-9-]+|\s+\d{1,4}[A-Z]?\b)?"
+    r"(?:,?\s+[A-Z][A-Z. ]*?,\s*(?:NY|NJ|CT|NEW YORK|NEW JERSEY|CONNECTICUT)\s*,?\s*\d{5}(?:-\d{4})?)?", re.I)
+
+
+def scrub(text: str, private: tuple[str, ...] = (), keep: tuple[str, ...] = ()) -> str:
+    """Passage text for the ledger and saved files: the searched addresses, and any other street address a page prints (a person's
+    business address, a company's office), become [address]. The core buildings' own addresses (`keep`) stay."""
+    text = redact(text, private)
+    kept = [_flat(normalize_name(k)) for k in keep if normalize_name(k)]
+    return _ADDRESS.sub(lambda m: m.group(0) if any(k and k in _flat(normalize_name(m.group(0))) for k in kept) else "[address]", text)
+
+
+def validate_claims(claims: list[Claim], pages: dict[str, str], llm: LLM | None, ledger: Ledger, private: tuple[str, ...] = (),
+                    keep: tuple[str, ...] = ()) -> list[Result]:
     """`pages` maps each URL the agent fetched to its text. A claim whose URL was not fetched cannot pass check 2.
     `private` are HPD business addresses the agent searched with: a claim may not state one."""
     out: list[Result] = []
     for c in claims:
         if states_address(c.text, private):
-            out.append(Result(c, UNSUPPORTED, "the claim states an address", source_class(c.url), _reject(ledger, c, "the claim states an address", private)))
+            out.append(Result(c, UNSUPPORTED, "the claim states an address", source_class(c.url), _reject(ledger, c, "the claim states an address", private, keep)))
             continue
         cls = source_class(c.url)
         if cls == "invalid":
-            out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page", private)))
+            out.append(Result(c, UNSUPPORTED, "the source is not an https page", cls, _reject(ledger, c, "the source is not an https page", private, keep)))
             continue
         page = pages.get(c.url)
         if page is None or len(c.passage) > MAX_PASSAGE or not passage_on_page(c.passage, page):
             why = "the page was not fetched" if page is None else "the passage is too long" if len(c.passage) > MAX_PASSAGE else "the passage is not on the page"
-            out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why, private)))
+            out.append(Result(c, UNSUPPORTED, why, cls, _reject(ledger, c, why, private, keep)))
             continue
         before = context_before(c.passage, page, c.entity)
         if before is None:
-            out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them", private)))
+            out.append(Result(c, UNSUPPORTED, "the passage does not name them", cls, _reject(ledger, c, "the passage does not name them", private, keep)))
             continue
         verdict, reason = judge(llm, c, before)
         if verdict != SUPPORTED:
             why = f"{verdict}: {reason}" if reason else verdict
-            out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why, private)))
+            out.append(Result(c, verdict, reason, cls, _reject(ledger, c, why, private, keep)))
             continue
         twin = next((i for i in ledger.items if i.kind == "lead" and i.made_by == "llm" and i.capacity == c.capacity
                      and _flat(c.passage) in _flat(i.claim) and f"({c.url}" in i.source.replace("Lead, not verified: ", "(")), None)
         if twin is not None:   # the same passage names a second party (a receiver and its principal): one lead, both names
             if c.entity not in twin.entities:
-                ledger.reword(twin.id, c.sentence(private, twin.entities + (c.entity,)), twin.entities + (c.entity,))
+                ledger.reword(twin.id, c.sentence(private, twin.entities + (c.entity,), keep), twin.entities + (c.entity,))
             out.append(Result(c, SUPPORTED, reason, cls, twin.id))
             continue
         site = {"official": "an official site", "archive": "a court record archive"}.get(cls, "a site that is not an official record")
         item = ledger.add(kind="lead", role="context", tier="none", made_by="llm", query_id="research", entities=(c.entity,),
-                          source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=c.sentence(private),
+                          source=f"Lead, not verified: {c.url} ({site}, retrieved {c.retrieved})", claim=c.sentence(private, keep=keep),
                           capacity=c.capacity if c.capacity != "receiver" or (cls in ("official", "archive") and is_order(c.passage)) else None, as_of=c.retrieved)
         out.append(Result(c, SUPPORTED, reason, cls, item.id))
     return out

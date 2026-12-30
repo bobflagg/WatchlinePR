@@ -14,7 +14,7 @@ from dataclasses import dataclass, field, replace
 from typing import Callable, Protocol
 from urllib.parse import urlparse
 
-from watchline.pr.claims import OFFICIAL, Claim, redact, source_class, validate_claims
+from watchline.pr.claims import OFFICIAL, Claim, redact, scrub, source_class, validate_claims
 from watchline.pr.ledger import Ledger
 from watchline.pr.report_writer import LLM
 from watchline.pr.research_budget import Allowance, Budget
@@ -238,7 +238,7 @@ def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | Non
             claims = _claims(act.get("claims"), q, today)
             before = len(ledger.items) if first_item is None else first_item
             first_item = before
-            results = earlier + validate_claims(claims, pages, judge, ledger, private=q.addresses)
+            results = earlier + validate_claims(claims, pages, judge, ledger, private=q.addresses, keep=q.buildings)
             missed = [r for r in results[len(earlier):] if r.verdict != "supported" and r.claim.url in pages and r.source_class in ("official", "archive")]
             if missed and not retried and not any(r.verdict == "supported" for r in results):
                 retried, earlier = True, results   # one more try with what is already read: a better passage costs no search or fetch
@@ -247,7 +247,7 @@ def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | Non
                            "read states the role better (an appointment, an interest, a registration), answer once more with only that claim. Otherwise answer with no claims.")
                 continue
             good = [r for r in results if r.verdict == "supported"]
-            sources = tuple(Source(r.claim.url, today, hashlib.sha256(pages[r.claim.url].encode()).hexdigest(), redact(r.claim.passage, q.addresses))
+            sources = tuple(Source(r.claim.url, today, hashlib.sha256(pages[r.claim.url].encode()).hexdigest(), scrub(r.claim.passage, q.addresses, q.buildings))
                             for r in good)
             work = f"{allow.used_searches} {'search' if allow.used_searches == 1 else 'searches'}, {allow.used_fetches} {'page' if allow.used_fetches == 1 else 'pages'} read"
             if good:
