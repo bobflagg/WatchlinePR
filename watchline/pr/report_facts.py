@@ -286,6 +286,8 @@ def link_map_svg(a: Analysis) -> str:
         parts.append(f'<text x="{cols[key]}" y="26" font-size="13" font-weight="700" fill="#111">{html.escape(head)}</text>')
     def box(col: str, yy: int, share, color: str, tag: str, fill: str = "#fff") -> None:
         label = share.name if len(share.name) <= 30 else share.name[:29] + "…"
+        label_w = sum(0.68 if c.isupper() else 0.55 for c in label) * 11.5      # a line of capitals is wider than the box looks
+        label_fit = f' textLength="{box_w - 16}" lengthAdjust="spacingAndGlyphs"' if label_w > box_w - 16 else ""
         hit = len(core & set(share.lots))
         extra = f" ({hit} in cluster)" if core and hit else ""
         line2 = f"{tag}: {share.count} of {sh.n}{extra}".replace("deed group", "group")
@@ -294,7 +296,7 @@ def link_map_svg(a: Analysis) -> str:
         heavy = (4, 1) if hit else (2, 0.45) if core else (2, 1)
         parts.append(f'<g opacity="{heavy[1] if heavy[1] < 1 else 1}"><title>{html.escape(share.name)}: {share.count} of {sh.n} buildings{extra}</title>'
                      f'<rect x="{cols[col]}" y="{yy}" width="{box_w}" height="{box_h}" rx="5" fill="{fill}" stroke="{color}" stroke-width="{heavy[0]}"/>'
-                     f'<text x="{cols[col] + 8}" y="{yy + 15}" font-size="11.5" fill="#111">{html.escape(label)}</text>'
+                     f'<text x="{cols[col] + 8}" y="{yy + 15}" font-size="11.5" fill="#111"{label_fit}>{html.escape(label)}</text>'
                      f'<text x="{cols[col] + 8}" y="{yy + 29}" font-size="10.5" fill="#444"{squeeze}>{html.escape(line2)}</text></g>')
 
     def curve(x1: int, y1: int, x2: int, y2: int, color: str, strong: bool = True) -> str:

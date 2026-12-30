@@ -190,3 +190,14 @@ def test_link_map_puts_each_agent_near_the_owners_it_serves():
     svg = link_map_svg(a)
     ys = [int(y) for y in re.findall(r'<rect x="500" y="(\d+)"', svg)]
     assert ys == sorted(ys)          # one box per row, none overlapping
+
+
+def test_a_long_name_in_capitals_is_squeezed_to_fit_its_box():
+    import re
+    from watchline.pr.report_facts import link_map_svg
+    a = analysis("case1_40068-1")
+    svg = link_map_svg(a)
+    first_lines = re.findall(r'<text x="\d+" y="\d+" font-size="11.5" fill="#111"([^>]*)>([^<]+)</text>', svg)
+    long_caps = [(attrs, name) for attrs, name in first_lines if sum(0.68 if c.isupper() else 0.55 for c in name) * 11.5 > 204]
+    assert long_caps and all('textLength="204"' in attrs for attrs, _ in long_caps)
+    assert any("FORDHAM BEDFORD" in name for _, name in first_lines)
