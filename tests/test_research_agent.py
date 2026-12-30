@@ -239,3 +239,30 @@ def test_the_retry_happens_only_once():
     agent = Script(search(), fetch(), answer(CLAIM), answer(CLAIM), answer())
     r, _, _ = go(q(), agent, judge=verdicts)
     assert r.outcome == "none_found" and r.rejected == 2 and len(agent.prompts) == 4
+
+
+def test_one_shared_search_on_the_owner_companies_runs_first_and_every_question_sees_it():
+    owners = ("CAP 41 WEST 184 PROPERTY OWNER LLC", "CAP 2322 GRAND AVE PROPERTY OWNER LLC")
+    tools, a1, a2 = Tools(), Script(answer()), Script(answer())
+    budget, ledger = Budget(), Ledger()
+    res = research([q(owners=owners), q(id="R2", owners=owners, entities=("Sam Lee",))], tools, a1, JUDGE("supported"), ledger, budget, TODAY)
+    assert len(tools.searches) == 1 and budget.searches == 1
+    query = tools.searches[0][0]
+    assert '"CAP 41 WEST 184 PROPERTY OWNER LLC" OR "CAP 2322 GRAND AVE PROPERTY OWNER LLC" receiver OR foreclosure OR lawsuit' == query
+    assert all("run for you" in p[1] for p in a1.prompts) and res[0].queries[0].startswith("(shared) ") and res[1].queries[0].startswith("(shared) ")
+
+
+def test_no_shared_search_without_owner_names_or_when_it_fails_or_the_budget_is_gone():
+    tools = Tools()
+    research([q()], tools, Script(answer()), JUDGE("supported"), Ledger(), Budget(), TODAY)
+    assert tools.searches == []
+
+    class Down(Tools):
+        def search(self, query, domains=()):
+            raise TimeoutError()
+    r = research([q(owners=("A LLC",))], Down(), Script(answer()), JUDGE("supported"), Ledger(), Budget(), TODAY)
+    assert r[0].outcome == "none_found"
+    gone = Budget(max_searches=0)
+    tools2 = Tools()
+    research([q(owners=("A LLC",))], tools2, Script(answer()), JUDGE("supported"), Ledger(), gone, TODAY)
+    assert tools2.searches == []

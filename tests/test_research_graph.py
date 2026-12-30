@@ -54,7 +54,7 @@ def drive(tmp_path, replies=(), research="default", research_on=True):
 def test_research_runs_once_and_its_items_are_in_the_ledger_and_the_run_folder(tmp_path):
     state, asked, out, agent, nodes = drive(tmp_path, [2])
     r = state["research"]
-    assert r["budget"].startswith("1 of 12 searches, 1 of 20 fetches")
+    assert r["budget"].startswith("2 of 12 searches, 1 of 20 fetches")
     assert r["questions"][0]["id"] == "R1" and r["questions"][0]["outcome"] == "found"
     ledger = json.loads((out / "ledger.json").read_text())
     kinds = {i["kind"] for i in ledger}

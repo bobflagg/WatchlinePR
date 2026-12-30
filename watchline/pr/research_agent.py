@@ -66,6 +66,7 @@ Rules:
 - A claim says no more than its passage does. A shared name is not proof of the same person or company.
 - Who Owns What (justfix.org) shows the same HPD records the map already used, so it cannot confirm anything. Do not fetch it.
 - Search the way a reporter would: a name with a role word (receiver, administrator, 7A, foreclosure, "managing agent", HPD, Supreme Court), a company name alone, or a company with its principal. Do not put a street address in every query; court records and news rarely carry the building address. Try at least two different phrasings, and read at least one page, before you give up.
+- A search on the owner companies may already be shown, run for you. Read its results first, and fetch a docket or order from it before you search again.
 - Prefer official sites. Stop at a login, a CAPTCHA or a refusal; do not look for a way around it.
 - When nothing supports a claim, answer with no claims. Answer as soon as you have what you can find."""
 
@@ -157,15 +158,15 @@ def _check(ledger: Ledger, q: Question, outcome: str, claim: str) -> str:
 
 
 def run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None, allow: Allowance, budget: Budget,
-                 ledger: Ledger, today: str) -> QuestionResult:
-    """One question; the result also lists the searches and the pages fetched."""
-    trace: tuple[list[str], list[str]] = ([], [])
-    result = _run_question(q, tools, agent, judge, allow, budget, ledger, today, trace)
+                 ledger: Ledger, today: str, seed: tuple[str, str] = ("", "")) -> QuestionResult:
+    """One question; the result also lists the searches and the pages fetched. `seed` is the run's shared (query, results text)."""
+    trace: tuple[list[str], list[str]] = ([f"(shared) {seed[0]}"] if seed[0] else [], [])
+    result = _run_question(q, tools, agent, judge, allow, budget, ledger, today, trace, seed[1])
     return replace(result, queries=tuple(trace[0]), urls=tuple(trace[1]))
 
 
 def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | None, allow: Allowance, budget: Budget,
-                  ledger: Ledger, today: str, trace) -> QuestionResult:
+                  ledger: Ledger, today: str, trace, seed_text: str = "") -> QuestionResult:
     def unchecked(why: str) -> QuestionResult:
         return QuestionResult(q, "not_checked", why, item_ids=(_check(ledger, q, "not_checked", f"Not researched ({why}): {q.text}"),))
 
@@ -176,9 +177,9 @@ def _run_question(q: Question, tools: Tools, agent: LLM | None, judge: LLM | Non
     if (why := budget.spent_out()):
         return unchecked(why)
     pages: dict[str, str] = {}
-    log: list[str] = []
+    log: list[str] = [seed_text] if seed_text else []
     tried, fetched = trace
-    bad_replies, seen_hits, nudged, retried = 0, False, False, False
+    bad_replies, seen_hits, nudged, retried = 0, bool(seed_text), False, False
     earlier: list = []
     first_item = None
     for _ in range(MAX_TURNS):
@@ -266,7 +267,24 @@ def research(questions: list[Question], tools: Tools, agent: LLM | None, judge: 
              today: str) -> list[QuestionResult]:
     """Every question in order. Each call is counted; at a cap the rest are recorded as not checked."""
     agent_m, judge_m = metered(agent, budget), metered(judge, budget)
+    seed = seed_search(questions, tools, budget) if agent is not None else ("", "")
     results = []
     for q in questions:
-        results.append(run_question(q, tools, agent_m, judge_m, budget.allowance(q.searches, q.fetches), budget, ledger, today))
+        results.append(run_question(q, tools, agent_m, judge_m, budget.allowance(q.searches, q.fetches), budget, ledger, today, seed))
     return results
+
+
+def seed_search(questions: list[Question], tools: Tools, budget: Budget) -> tuple[str, str]:
+    """One search, run by code before any question, on the cluster's owner companies with "receiver OR foreclosure OR lawsuit".
+    Its results go to every question as starting material, so finding the docket does not depend on which search the model picks.
+    It costs one search from the run's budget. A failure here is not a failure of the run: the questions go on without it."""
+    owners = next((q.owners for q in questions if q.owners), ())
+    if not owners or not budget.spend_search():
+        return "", ""
+    query = " OR ".join(f'"{o}"' for o in owners) + " receiver OR foreclosure OR lawsuit"
+    try:
+        hits = [h for h in tools.search(query, ()) if not same_data(h.url)][:HITS_SHOWN]
+    except Exception:
+        return query, f"SEARCH {query!r} (run for you, shared by every question) failed."
+    shown = "\n".join(f"- {h.title} | {h.url} | {h.snippet[:SNIPPET]}" for h in hits) or "no results"
+    return query, f"SEARCH {query!r} (run for you, shared by every question; it is not counted against your searches):\n{shown}"
