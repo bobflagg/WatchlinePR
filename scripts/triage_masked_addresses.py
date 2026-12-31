@@ -13,6 +13,8 @@ Options:
   --min-surnames N    candidate scan: at least N officer/owner surnames (default 20)
   --extra "ADDRESS|ZIP"   add an address to the review (repeatable)
   --keep-decisions OLD.csv   copy decision and reason columns from an earlier output
+  --skip-decided REVIEWED.csv   leave out addresses that already have a settled decision there (UNSURE and blank
+                             do not count), e.g. masked_addresses_reviewed.csv
 """
 
 from __future__ import annotations
@@ -32,6 +34,7 @@ from watchline.pr.masked_triage import (  # noqa: E402
     carry_decisions,
     read_lists,
     run_triage,
+    skip_decided,
     write_csv,
 )
 
@@ -44,6 +47,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--min-surnames", type=int, default=20)
     ap.add_argument("--extra", action="append", default=[])
     ap.add_argument("--keep-decisions", type=Path)
+    ap.add_argument("--skip-decided", type=Path)
     args = ap.parse_args(argv)
 
     extras = []
@@ -62,6 +66,9 @@ def main(argv: list[str]) -> int:
             getattr(run, "close", lambda: None)()
     if args.keep_decisions:
         print(f"carried over {carry_decisions(rows, args.keep_decisions)} decisions from {args.keep_decisions}")
+    if args.skip_decided:
+        rows, dropped = skip_decided(rows, args.skip_decided)
+        print(f"skipped {dropped} rows with a settled decision in {args.skip_decided}")
     write_csv(rows, args.out)
     counts = Counter((r["status"], r["bucket"]) for r in rows)
     for status in ("existing", "candidate"):

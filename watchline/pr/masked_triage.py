@@ -12,6 +12,9 @@ For every address (existing list rows plus candidates found in HPD) this compute
     separate groups they form when address edges are ignored (the independence test). Counting portfolios is
     not enough for an unmasked address, because the address edges have already merged its landlords.
 
+A `network` row masks one exact address string, suite included, so its graph counts use that string alone; every
+other row is counted by building prefix.
+
 Read-only. Nothing here writes to a database or to the masked-address files.
 """
 
@@ -189,6 +192,14 @@ RETURN p, count(a) AS nodes, count(DISTINCT label) AS groups
 )
 
 
+# A network row masks one exact address string (suite included), so its nodes are counted by that string alone,
+# not by the building prefix the other rows use. Same two queries with the exact-match condition.
+_PREFIX_WHERE = "WHERE l.businessAddress STARTS WITH p + ' ' OR l.businessAddress STARTS WITH p + ','"
+_EXACT_WHERE = "WHERE l.businessAddress STARTS WITH p + ','"
+GRAPH_COUNTS_EXACT = Query("Q-masked-graph-counts-exact", GRAPH_COUNTS.text.replace(_PREFIX_WHERE, _EXACT_WHERE))
+GRAPH_GROUPS_EXACT = Query("Q-masked-graph-groups-exact", GRAPH_GROUPS.text.replace(_PREFIX_WHERE, _EXACT_WHERE))
+
+
 # ---------- reading the lists ----------
 
 @dataclass
@@ -199,6 +210,7 @@ class Row:
     zip: str = ""
     city_state: str = ""
     note: str = ""
+    source: str = ""     # "network" (one exact address string) or "mail_drop" (a whole building) or ""
 
 
 def read_lists(data_dir: Path) -> list[Row]:
@@ -206,11 +218,11 @@ def read_lists(data_dir: Path) -> list[Row]:
     with (data_dir / "masked_addresses.csv").open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             rows.append(Row("existing", f"masked_addresses.csv:{r.get('source', '')}", r["address"], r.get("zip", ""),
-                            "", r.get("kind", "")))
+                            "", r.get("kind", ""), r.get("source", "")))
     with (data_dir / "masked_address_additions.csv").open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             rows.append(Row("existing", "masked_address_additions.csv", r["address"], r.get("zip", ""),
-                            r.get("city_state", ""), r.get("note", "")))
+                            r.get("city_state", ""), r.get("note", ""), (r.get("source") or "mail_drop")))
     return rows
 
 
@@ -245,6 +257,11 @@ def classify(status: str, nodes: int, portfolios: int, masked: int, groups: int 
 
 # ---------- the run ----------
 
+def _scope(r: Row) -> tuple[bool, str]:
+    """How the graph is searched for this row: (True, exact address string) for a network row, else (False, building prefix)."""
+    return (True, r.address.upper().strip()) if r.source == "network" else (False, graph_prefix(r.address))
+
+
 def run_triage(existing: list[Row], run_sql: Runner, run_cypher: Runner, *, min_buildings: int = 10,
                min_surnames: int = 20, extras: list[Row] | None = None, thresholds: Thresholds = Thresholds()
                ) -> list[dict[str, Any]]:
@@ -266,18 +283,25 @@ def run_triage(existing: list[Row], run_sql: Runner, run_cypher: Runner, *, min_
 
     keys = sorted({hpd_key(r.address) for r in rows})
     hpd = {r["key"]: r for r in run_sql(HPD_STATS, {"keys": keys})}
-    prefixes = sorted({graph_prefix(r.address) for r in rows})
-    counts = {r["p"]: r for r in run_cypher(GRAPH_COUNTS, {"ps": prefixes})}
-    unmasked = [p for p, r in counts.items() if r["nodes"] and min(r["masked_nodes"], r["nodes"]) / r["nodes"] < 0.5]
-    groups = {r["p"]: r["groups"] for r in run_cypher(GRAPH_GROUPS, {"ps": unmasked})} if unmasked else {}
+    counts: dict[tuple[bool, str], dict[str, Any]] = {}
+    groups: dict[tuple[bool, str], int] = {}
+    for exact, count_q, group_q in ((False, GRAPH_COUNTS, GRAPH_GROUPS), (True, GRAPH_COUNTS_EXACT, GRAPH_GROUPS_EXACT)):
+        keys_ = sorted({_scope(r)[1] for r in rows if _scope(r)[0] == exact})
+        if not keys_:
+            continue
+        found = {r["p"]: r for r in run_cypher(count_q, {"ps": keys_})}
+        counts.update({(exact, p): r for p, r in found.items()})
+        unmasked = [p for p, r in found.items() if r["nodes"] and min(r["masked_nodes"], r["nodes"]) / r["nodes"] < 0.5]
+        if unmasked:
+            groups.update({(exact, r["p"]): r["groups"] for r in run_cypher(group_q, {"ps": unmasked})})
 
     out: list[dict[str, Any]] = []
     for r in rows:
-        h, g = hpd.get(hpd_key(r.address)), counts.get(graph_prefix(r.address))
+        h, g = hpd.get(hpd_key(r.address)), counts.get(_scope(r))
         nodes = g["nodes"] if g else 0
         officers = h["officer_surnames"] if h else None
         bucket, why, indep = classify(r.status, nodes, g["portfolios"] if g else 0, g["masked_nodes"] if g else 0,
-                                      groups.get(graph_prefix(r.address)), officers, thresholds)
+                                      groups.get(_scope(r)), officers, thresholds)
         out.append({
             "bucket": bucket, "why": why, "status": r.status, "origin": r.origin, "address": r.address, "zip": r.zip,
             "city_state": r.city_state, "note": r.note,
@@ -301,6 +325,18 @@ def carry_decisions(rows: list[dict[str, Any]], previous: Path) -> int:
             r["decision"], r["reason"] = d
             n += 1
     return n
+
+
+def skip_decided(rows: list[dict[str, Any]], previous: Path, *, open_decisions: tuple[str, ...] = ("", "UNSURE")
+                 ) -> tuple[list[dict[str, Any]], int]:
+    """Drop rows whose address and ZIP carry a settled decision in an earlier file. UNSURE and blank do not count.
+
+    Returns the remaining rows and how many were dropped."""
+    with previous.open(newline="", encoding="utf-8") as f:
+        settled = {(r["address"], r["zip"]) for r in csv.DictReader(f)
+                   if (r.get("decision") or "").strip().upper() not in open_decisions}
+    kept = [r for r in rows if (r["address"], r["zip"]) not in settled]
+    return kept, len(rows) - len(kept)
 
 
 def write_csv(rows: list[dict[str, Any]], path: Path) -> None:

@@ -81,6 +81,39 @@ def test_read_lists_labels_the_origin_of_each_row(tmp_path):
     assert rows[2].note == "spelling" and all(r.status == "existing" for r in rows)
 
 
+def test_read_lists_records_the_source_of_each_row_including_the_additions_column(tmp_path):
+    (tmp_path / "masked_addresses.csv").write_text(
+        "source,address,zip,kind\nnetwork,244 WEST 54 STREET 702,,\nmail_drop,50 WEST 17TH ST,10011,management_office\n")
+    (tmp_path / "masked_address_additions.csv").write_text(
+        "address,zip,city_state,note,source\n178 WALWORTH STREET,11205,,spelling\n"
+        "805 THIRD AVENUE 1100,,,suite,network\n2001 MARCUS AVENUE S262,,,suite,network\n")
+    rows = mt.read_lists(tmp_path)
+    assert [r.source for r in rows] == ["network", "mail_drop", "mail_drop", "network", "network"]
+
+
+def test_a_network_row_is_counted_by_its_exact_address_not_the_building(tmp_path):
+    (tmp_path / "masked_addresses.csv").write_text("source,address,zip,kind\n")
+    (tmp_path / "masked_address_additions.csv").write_text(
+        "address,zip,city_state,note,source\n805 THIRD AVENUE 1100,,,suite,network\n805 THIRD AVENUE,10022,,building,mail_drop\n")
+    counts = [
+        {"p": "805 THIRD AVENUE 1100", "nodes": 1, "names": 1, "portfolios": 1, "masked_nodes": 1},
+        {"p": "805 THIRD", "nodes": 15, "names": 12, "portfolios": 1, "masked_nodes": 0},
+    ]
+    cypher = _fake_cypher(counts, [{"p": "805 THIRD", "nodes": 15, "groups": 6}])
+    rows = mt.run_triage(mt.read_lists(tmp_path), _fake_sql([], []), cypher)
+    by = {(r["address"]): r for r in rows}
+    assert by["805 THIRD AVENUE 1100"]["graph_nodes"] == 1 and by["805 THIRD AVENUE 1100"]["masked_nodes"] == 1
+    assert by["805 THIRD AVENUE"]["graph_nodes"] == 15 and by["805 THIRD AVENUE"]["masked_nodes"] == 0
+    calls = {q: p for q, p in cypher.calls}
+    assert calls[mt.GRAPH_COUNTS_EXACT.id] == {"ps": ["805 THIRD AVENUE 1100"]}
+    assert calls[mt.GRAPH_COUNTS.id] == {"ps": ["805 THIRD"]}
+
+
+def test_exact_queries_match_the_address_string_and_comma_only():
+    assert "STARTS WITH p + ','" in mt.GRAPH_COUNTS_EXACT.text and "p + ' '" not in mt.GRAPH_COUNTS_EXACT.text
+    assert "p + ' '" not in mt.GRAPH_GROUPS_EXACT.text and "p + ' '" in mt.GRAPH_COUNTS.text
+
+
 def _fake_sql(candidates, stats):
     calls = []
 
@@ -101,9 +134,9 @@ def _fake_cypher(counts, groups):
 
     def run(query, params):
         calls.append((query.id, params))
-        if query.id == mt.GRAPH_COUNTS.id:
+        if query.id in (mt.GRAPH_COUNTS.id, mt.GRAPH_COUNTS_EXACT.id):
             return [c for c in counts if c["p"] in params["ps"]]
-        if query.id == mt.GRAPH_GROUPS.id:
+        if query.id in (mt.GRAPH_GROUPS.id, mt.GRAPH_GROUPS_EXACT.id):
             return [g for g in groups if g["p"] in params["ps"]]
         raise AssertionError(query.id)
 
@@ -126,7 +159,7 @@ def test_run_triage_end_to_end_with_canned_results(tmp_path):
         {"key": "450|SEVENTH|", "buildings": 89, "officer_surnames": 37, "agent_surnames": 10},
     ]
     counts = [
-        {"p": "244 WEST 54", "nodes": 62, "names": 54, "portfolios": 49, "masked_nodes": 61},
+        {"p": "244 WEST 54 STREET 702", "nodes": 12, "names": 12, "portfolios": 12, "masked_nodes": 12},
         {"p": "50 WEST 17", "nodes": 115, "names": 113, "portfolios": 113, "masked_nodes": 115},
         {"p": "450 SEVENTH", "nodes": 35, "names": 35, "portfolios": 1, "masked_nodes": 0},
     ]
@@ -166,6 +199,22 @@ def test_carry_decisions_copies_by_address_and_zip(tmp_path):
         w.writerow({"address": "450 SEVENTH AVENUE", "zip": "10123", "decision": "MASK", "reason": "office tower"})
     assert mt.carry_decisions(rows, old) == 1
     assert rows[0]["decision"] == "MASK" and rows[1]["decision"] == ""
+
+
+def test_skip_decided_drops_settled_rows_but_keeps_unsure_and_blank(tmp_path):
+    rows = [{"address": "A", "zip": "1"}, {"address": "B", "zip": "2"}, {"address": "C", "zip": "3"},
+            {"address": "D", "zip": "4"}, {"address": "A", "zip": ""}]
+    old = tmp_path / "old.csv"
+    with old.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["address", "zip", "decision", "reason"])
+        w.writeheader()
+        w.writerow({"address": "A", "zip": "1", "decision": "DO NOT MASK", "reason": "x"})
+        w.writerow({"address": "B", "zip": "2", "decision": "UNSURE", "reason": "x"})
+        w.writerow({"address": "C", "zip": "3", "decision": "", "reason": ""})
+        w.writerow({"address": "D", "zip": "4", "decision": "keep masked", "reason": "x"})
+    kept, dropped = mt.skip_decided(rows, old)
+    assert dropped == 2
+    assert [(r["address"], r["zip"]) for r in kept] == [("B", "2"), ("C", "3"), ("A", "")]
 
 
 def test_write_csv_uses_the_fixed_column_order(tmp_path):
