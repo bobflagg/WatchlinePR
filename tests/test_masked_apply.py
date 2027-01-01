@@ -120,3 +120,18 @@ def test_describe_lists_every_action():
     p = ma.plan(LIST, [rev("10 BANK ST", "UNMASK", "10606", approved="yes"), rev("28 LIBERTY ST", "KEEP MASKED", "10005")], date="d")
     text = "\n".join(ma.describe(p))
     assert "REMOVE" in text and "RECORD" in text
+
+
+def test_a_new_row_starts_as_a_copy_of_its_seed_row_and_keeps_its_dos_provenance():
+    seed = [lrow("543 BEDFORD AVE", "11211", kind="unknown", basis="most common process name: X; 1,147 entities",
+                 dos_process_entities="1147", sources="dos_process", snapshot_id="dos_active_corporations-2027-01-01",
+                 review_status="unreviewed")]
+    r = rev("543 BEDFORD AVE", "MASK", "11211", approved="yes", evidence="https://firm.example/about")
+    row = ma.apply_plan([], ma.plan([], [r], date="2027-01-01", seed=seed), date="2027-01-01")[0]
+    assert row["dos_process_entities"] == "1147" and row["kind"] == "unknown"
+    assert row["sources"] == "dos_process; masked_review"
+    assert row["snapshot_id"] == "dos_active_corporations-2027-01-01; masked_review-2027-01-01"
+    assert row["basis"].startswith("most common process name: X; 1,147 entities; evidence: https://firm")
+    assert row["review_status"] == "reviewed"
+    given = ma.apply_plan([], ma.plan([], [{**r, "list_kind": "registered_agent"}], date="d", seed=seed), date="d")[0]
+    assert given["kind"] == "registered_agent"

@@ -12,6 +12,8 @@ watchline/pr/masked_apply.py). The list is rewritten with its columns and line e
 
 Options:
   --date YYYY-MM-DD   the review date written to snapshot_id (default today)
+  --seed STAGING.csv  a staging list (same columns): a new row starts as a copy of its row there, so the DOS count, basis, sources and
+                      snapshot from the staging run are kept and `masked_review` is added
   --write             edit the list file (default: print the plan only)
 """
 
@@ -34,13 +36,15 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--reviewed", required=True, type=Path)
     ap.add_argument("--list", required=True, type=Path, dest="list_path")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--seed", type=Path)
     ap.add_argument("--write", action="store_true")
     args = ap.parse_args(argv)
 
     columns, rows, newline = ma.read_list(args.list_path)
     with args.reviewed.open(newline="", encoding="utf-8") as f:
         reviewed = list(csv.DictReader(f))
-    p = ma.plan(rows, reviewed, date=args.date)
+    seed = ma.read_list(args.seed)[1] if args.seed else None
+    p = ma.plan(rows, reviewed, date=args.date, seed=seed)
     for line in ma.describe(p):
         print(line)
     n = {k: len(p.of(k)) for k in ("add", "remove", "fill", "skip")}

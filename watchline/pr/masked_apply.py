@@ -111,8 +111,12 @@ def _recorded(row: dict[str, str], status: str) -> bool:
     return SOURCE in (row.get("sources") or "").split(SEP) and (cur == STATUS_PERSON or cur == status)
 
 
-def plan(list_rows: list[dict[str, str]], reviewed: list[dict[str, str]], *, date: str) -> Plan:
+def plan(list_rows: list[dict[str, str]], reviewed: list[dict[str, str]], *, date: str,
+         seed: list[dict[str, str]] | None = None) -> Plan:
+    """`seed` is an optional staging list (same columns). A new row starts as a copy of its seed row, so the DOS count, basis,
+    sources and snapshot that the staging run recorded are kept and `masked_review` is added to them."""
     out = Plan()
+    seeds = {identity(r): r for r in seed or []}
     seen: set[tuple[str, str, str, str]] = set()
     for rev in reviewed:
         decision = (rev.get("decision") or "").strip().upper()
@@ -139,10 +143,14 @@ def plan(list_rows: list[dict[str, str]], reviewed: list[dict[str, str]], *, dat
             elif row is None:
                 new = {c: "" for c in ("address", "zip", "city_state", "match", "kind", "note", "basis", "dos_process_entities",
                                        "hpd_agent_registrations", "sources", "snapshot_id", "review_status")}
+                new.update({k: v for k, v in (seeds.get(identity(rev)) or {}).items() if k in new})
+                evidence = _short(rev.get("evidence", ""), 300)
                 new.update(address=addr.strip().upper(), zip=(zip_code or "").strip()[:5], city_state=(rev.get("city_state") or "").strip(),
-                           match=(rev.get("match") or "building").strip() or "building", note=_short(rev.get("reason", "")),
-                           basis=_short(rev.get("evidence", ""), 300))
-                new.update(_provenance(new, status=status, date=date, kind=(rev.get("list_kind") or "unknown")))
+                           match=(rev.get("match") or new["match"] or "building").strip() or "building", note=_short(rev.get("reason", "")),
+                           kind=(rev.get("list_kind") or new["kind"] or "unknown"))
+                if evidence:
+                    new["basis"] = f"{new['basis']}; evidence: {evidence}" if new["basis"] else evidence
+                new.update(_provenance(new, status=status, date=date, kind=new["kind"]))
                 out.actions.append(Action("add", addr, zip_code, decision, "new row", new, status))
             elif _recorded(row, status):
                 skip("already on the list with this provenance")
