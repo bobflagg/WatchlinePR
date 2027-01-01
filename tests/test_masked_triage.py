@@ -259,3 +259,12 @@ def test_proposed_rows_get_candidate_status_and_the_strict_rules(tmp_path):
     by = {r["address"]: r for r in out}
     assert by["50 WEST 17TH ST"]["status"] == "candidate"
     assert by["50 WEST 17TH ST"]["bucket"] in ("REVIEW", "HOLD (one operator?)")    # no HPD surnames: never AUTO MASK
+
+
+def test_skip_decided_matches_spelling_variants_of_the_same_building(tmp_path):
+    prev = tmp_path / "prev.csv"
+    prev.write_text("address,zip,decision\n1360 EAST 14TH STREET,11230,DO NOT MASK\n10 BANK ST,,UNMASK\n5 A ST,10001,UNSURE\n")
+    rows = [{"address": "1360 EAST 14TH", "zip": "11230"}, {"address": "1360 EAST 14TH", "zip": "11229"},
+            {"address": "10 BANK ST", "zip": "10606"}, {"address": "10 BANK STREET", "zip": ""}, {"address": "5 A ST", "zip": "10001"}]
+    kept, dropped = mt.skip_decided(rows, prev)
+    assert dropped == 2 and [(r["address"], r["zip"]) for r in kept] == [("1360 EAST 14TH", "11229"), ("10 BANK ST", "10606"), ("5 A ST", "10001")]

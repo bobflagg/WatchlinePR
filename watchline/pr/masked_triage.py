@@ -345,13 +345,14 @@ def carry_decisions(rows: list[dict[str, Any]], previous: Path) -> int:
 
 def skip_decided(rows: list[dict[str, Any]], previous: Path, *, open_decisions: tuple[str, ...] = ("", "UNSURE")
                  ) -> tuple[list[dict[str, Any]], int]:
-    """Drop rows whose address and ZIP carry a settled decision in an earlier file. UNSURE and blank do not count.
+    """Drop rows whose building and ZIP carry a settled decision in an earlier file. UNSURE and blank do not count.
 
-    Returns the remaining rows and how many were dropped."""
+    A building is matched by hpd_key, so '1360 EAST 14TH' and '1360 EAST 14TH STREET' are the same; a blank ZIP matches only a
+    blank ZIP. Returns the remaining rows and how many were dropped."""
     with previous.open(newline="", encoding="utf-8") as f:
-        settled = {(r["address"], r["zip"]) for r in csv.DictReader(f)
+        settled = {(hpd_key(r["address"]), r["zip"]) for r in csv.DictReader(f)
                    if (r.get("decision") or "").strip().upper() not in open_decisions}
-    kept = [r for r in rows if (r["address"], r["zip"]) not in settled]
+    kept = [r for r in rows if (hpd_key(r["address"]), r["zip"]) not in settled]
     return kept, len(rows) - len(kept)
 
 
