@@ -4,8 +4,8 @@
         --data-dir /Users/rflagg/git-alt/who-owns-what/portfoliograph/data \
         --out masked_addresses_review.csv
 
-Reads masked_addresses.csv and masked_address_additions.csv from --data-dir, scans HPD for addresses with many
-officer surnames that neither file covers, and puts every address in a bucket (see watchline/pr/masked_triage.py).
+Reads masked_addresses.csv (the one list) from --data-dir, scans HPD for addresses with many
+officer surnames that it does not cover, and puts every address in a bucket (see watchline/pr/masked_triage.py).
 Needs JUSTFIX_DATABASE_URL and the NEO4J_* variables in .env. Nothing is written except the output CSV.
 
 Options:

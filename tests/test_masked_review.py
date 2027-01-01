@@ -42,8 +42,8 @@ def answer(decision, reason="Appears to be so.", evidence=("https://firm.example
     return lambda system, user: json.dumps({"decision": decision, "reason": reason, "evidence": list(evidence)})
 
 
-def row(bucket=mr.CANDIDATE_BUCKET, address="543 BEDFORD AVE", zip_code="11211"):
-    return {"bucket": bucket, "why": "mixed", "address": address, "zip": zip_code, "decision": "", "reason": ""}
+def row(bucket=mr.CANDIDATE_BUCKET, address="543 BEDFORD AVE", zip_code="11211", **extra):
+    return {"bucket": bucket, "why": "mixed", "address": address, "zip": zip_code, "decision": "", "reason": "", **extra}
 
 
 # ---------- keys and patterns ----------
@@ -328,3 +328,42 @@ def test_a_change_the_model_does_not_repeat_becomes_unsure():
     assert state["decision"] == "UNSURE" and "second pass" in state["reason"]
     unusable = iter([answer("MASK"), lambda s, u: "not json"])
     assert mr.review_row(row(), mr.Deps(HUB, FakeTools(), lambda s, u: next(unusable)(s, u)))["decision"] == "UNSURE"
+
+
+# ---------- the list's own records as evidence ----------
+
+def test_list_counts_and_the_record_line_read_the_list_columns():
+    r = {"match": "building", "list_kind": "registered_agent", "dos_process_entities": "56,599", "hpd_agent_registrations": "",
+         "basis": "top process names: CT CORP (23,525)"}
+    assert mr.list_count(r, "dos_process_entities") == 56599 and mr.list_count(r, "hpd_agent_registrations") == 0
+    line = mr.list_record(r)
+    assert "match=building" in line and "kind=registered_agent" in line and "56,599 entities use it as their DOS process address" in line
+    assert mr.list_record({}) == ""
+
+
+def test_a_masked_row_with_many_dos_entities_stays_masked_without_search_or_model():
+    tools, calls = FakeTools(), []
+    def llm(system, user):
+        calls.append(user)
+        return answer("UNMASK")(system, user)
+    r = row(bucket=mr.MASKED_BUCKET, status="existing", dos_process_entities="93464")
+    state = mr.review_row(r, mr.Deps(OPERATOR, tools, llm))
+    assert state["decision"] == "KEEP MASKED" and "93,464 entities" in state["reason"] and "official record" in state["reason"]
+    assert tools.queries == [] and calls == []
+    assert mr.banned_words(state["reason"]) == []
+
+
+def test_few_dos_entities_leave_the_normal_review_and_reach_the_prompt():
+    tools, prompts = FakeTools(), []
+    def llm(system, user):
+        prompts.append(user)
+        return answer("KEEP MASKED")(system, user)
+    r = row(bucket=mr.MASKED_BUCKET, status="existing", dos_process_entities="7", list_kind="management_office")
+    assert mr.review_row(r, mr.Deps(OPERATOR, tools, llm))["decision"] == "KEEP MASKED"
+    assert tools.queries and "Masked list record:" in prompts[0] and "kind=management_office" in prompts[0]
+    assert "DOS" in mr.SYSTEM
+
+
+def test_a_candidate_is_never_kept_by_the_dos_rule():
+    r = row(dos_process_entities="93464")          # a candidate row: not on the list, so the columns mean nothing here
+    assert not mr.dos_keeps_masked(r, mr.Limits())

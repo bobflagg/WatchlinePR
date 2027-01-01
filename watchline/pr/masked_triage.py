@@ -12,10 +12,10 @@ For every address (existing list rows plus candidates found in HPD) this compute
     separate groups they form when address edges are ignored (the independence test). Counting portfolios is
     not enough for an unmasked address, because the address edges have already merged its landlords.
 
-A `network` row masks one exact address string, suite included, so its graph counts use that string alone; every
-other row is counted by building prefix.
+The list is one file, masked_addresses.csv. A `match=suite` row masks one exact address string, suite included, so its
+graph counts use that string alone; a `building` row (or a blank `match`) is counted by building prefix.
 
-Read-only. Nothing here writes to a database or to the masked-address files.
+Read-only. Nothing here writes to a database or to the list; scripts/apply_masked_decisions.py does the write-back.
 """
 
 from __future__ import annotations
@@ -50,6 +50,8 @@ COLUMNS = (
     "bucket", "why", "status", "origin", "address", "zip", "city_state", "note",
     "graph_nodes", "graph_names", "graph_portfolios", "masked_nodes", "independent_groups",
     "hpd_buildings", "officer_surnames", "agent_surnames", "decision", "reason",
+    # what the list already records about the row (blank for candidates)
+    "match", "list_kind", "dos_process_entities", "hpd_agent_registrations", "basis", "review_status",
 )
 
 
@@ -192,7 +194,7 @@ RETURN p, count(a) AS nodes, count(DISTINCT label) AS groups
 )
 
 
-# A network row masks one exact address string (suite included), so its nodes are counted by that string alone,
+# A suite row masks one exact address string (suite included), so its nodes are counted by that string alone,
 # not by the building prefix the other rows use. Same two queries with the exact-match condition.
 _PREFIX_WHERE = "WHERE l.businessAddress STARTS WITH p + ' ' OR l.businessAddress STARTS WITH p + ','"
 _EXACT_WHERE = "WHERE l.businessAddress STARTS WITH p + ','"
@@ -210,19 +212,30 @@ class Row:
     zip: str = ""
     city_state: str = ""
     note: str = ""
-    source: str = ""     # "network" (one exact address string) or "mail_drop" (a whole building) or ""
+    match: str = ""      # "suite" (one exact address string) or "building" (a whole building); blank means building
+    list_kind: str = ""  # the list's `kind` column: management_office, registered_agent, law_firm, unknown, or blank
+    dos_process_entities: str = ""    # evidence columns of the list, copied through to the review file
+    hpd_agent_registrations: str = ""
+    basis: str = ""
+    review_status: str = ""
+
+
+MATCH_VALUES = ("", "building", "suite")
 
 
 def read_lists(data_dir: Path) -> list[Row]:
+    """Read data_dir/masked_addresses.csv, the one list. A `match` other than building, suite or blank stops the run,
+    as it does in the build."""
     rows: list[Row] = []
     with (data_dir / "masked_addresses.csv").open(newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            rows.append(Row("existing", f"masked_addresses.csv:{r.get('source', '')}", r["address"], r.get("zip", ""),
-                            "", r.get("kind", ""), r.get("source", "")))
-    with (data_dir / "masked_address_additions.csv").open(newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            rows.append(Row("existing", "masked_address_additions.csv", r["address"], r.get("zip", ""),
-                            r.get("city_state", ""), r.get("note", ""), (r.get("source") or "mail_drop")))
+        for n, r in enumerate(csv.DictReader(f), start=2):
+            match = (r.get("match") or "").strip().lower()
+            if match not in MATCH_VALUES:
+                raise ValueError(f"masked_addresses.csv line {n}: match must be building or suite, got {match!r}")
+            rows.append(Row("existing", f"masked_addresses.csv:{match or 'building'}", r["address"], r.get("zip", ""),
+                            r.get("city_state", ""), r.get("note", ""), match, r.get("kind", ""),
+                            r.get("dos_process_entities", ""), r.get("hpd_agent_registrations", ""), r.get("basis", ""),
+                            r.get("review_status", "")))
     return rows
 
 
@@ -258,8 +271,8 @@ def classify(status: str, nodes: int, portfolios: int, masked: int, groups: int 
 # ---------- the run ----------
 
 def _scope(r: Row) -> tuple[bool, str]:
-    """How the graph is searched for this row: (True, exact address string) for a network row, else (False, building prefix)."""
-    return (True, r.address.upper().strip()) if r.source == "network" else (False, graph_prefix(r.address))
+    """How the graph is searched for this row: (True, exact address string) for a suite row, else (False, building prefix)."""
+    return (True, r.address.upper().strip()) if r.match == "suite" else (False, graph_prefix(r.address))
 
 
 def run_triage(existing: list[Row], run_sql: Runner, run_cypher: Runner, *, min_buildings: int = 10,
@@ -276,7 +289,7 @@ def run_triage(existing: list[Row], run_sql: Runner, run_cypher: Runner, *, min_
             best[c["key"]] = c
     for c in best.values():
         rows.append(Row("candidate", "HPD scan", f"{c['house']} {c['street']}".strip(), c["zip"], "",
-                        f"{min_surnames}+ officer surnames in HPD; not on either list"))
+                        f"{min_surnames}+ officer surnames in HPD; not on the list"))
     for e in extras or []:
         if hpd_key(e.address) not in known and hpd_key(e.address) not in best:
             rows.append(e)
@@ -309,6 +322,8 @@ def run_triage(existing: list[Row], run_sql: Runner, run_cypher: Runner, *, min_
             "masked_nodes": min(g["masked_nodes"], nodes) if g else 0, "independent_groups": indep,
             "hpd_buildings": h["buildings"] if h else "", "officer_surnames": officers if h else "",
             "agent_surnames": h["agent_surnames"] if h else "", "decision": "", "reason": "",
+            "match": r.match, "list_kind": r.list_kind, "dos_process_entities": r.dos_process_entities,
+            "hpd_agent_registrations": r.hpd_agent_registrations, "basis": r.basis, "review_status": r.review_status,
         })
     out.sort(key=lambda x: (BUCKETS.index(x["bucket"]), -x["graph_nodes"], x["address"]))
     return out

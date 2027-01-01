@@ -67,34 +67,51 @@ def test_candidate_without_hpd_stats_is_never_auto_masked():
     assert classify("candidate", nodes=30, portfolios=1, masked=0, groups=30, officers=None)[0] == "REVIEW"
 
 
+LIST_HEADER = ("address,zip,city_state,match,kind,note,basis,dos_process_entities,hpd_agent_registrations,"
+               "sources,snapshot_id,review_status\n")
+
+
 def _lists(tmp_path):
     (tmp_path / "masked_addresses.csv").write_text(
-        "source,address,zip,kind\nnetwork,244 WEST 54 STREET 702,,\nmail_drop,50 WEST 17TH ST,10011,management_office\n")
-    (tmp_path / "masked_address_additions.csv").write_text("address,zip,city_state,note\n178 WALWORTH STREET,11205,,spelling\n")
+        LIST_HEADER
+        + "244 WEST 54 STREET 702,,,suite,,,,,,,,\n"
+        + "50 WEST 17TH ST,10011,,building,management_office,,,,,,,\n"
+        + "178 WALWORTH STREET,11205,,,,spelling,,,,,,\n")
     return tmp_path
 
 
 def test_read_lists_labels_the_origin_of_each_row(tmp_path):
     rows = mt.read_lists(_lists(tmp_path))
     assert [r.origin for r in rows] == [
-        "masked_addresses.csv:network", "masked_addresses.csv:mail_drop", "masked_address_additions.csv"]
+        "masked_addresses.csv:suite", "masked_addresses.csv:building", "masked_addresses.csv:building"]
     assert rows[2].note == "spelling" and all(r.status == "existing" for r in rows)
 
 
-def test_read_lists_records_the_source_of_each_row_including_the_additions_column(tmp_path):
+def test_read_lists_records_match_kind_and_the_evidence_columns(tmp_path):
     (tmp_path / "masked_addresses.csv").write_text(
-        "source,address,zip,kind\nnetwork,244 WEST 54 STREET 702,,\nmail_drop,50 WEST 17TH ST,10011,management_office\n")
-    (tmp_path / "masked_address_additions.csv").write_text(
-        "address,zip,city_state,note,source\n178 WALWORTH STREET,11205,,spelling\n"
-        "805 THIRD AVENUE 1100,,,suite,network\n2001 MARCUS AVENUE S262,,,suite,network\n")
+        LIST_HEADER
+        + '28 LIBERTY ST,10005,,building,registered_agent,,"top names",56599,,dos_process,justfixwow-2026-05-29,unreviewed\n'
+        + "805 THIRD AVENUE 1100,,,suite,,Delta Management suite only,,,,,,\n"
+        + "20 TUCKAHOE RD,,YONKERS NY,building,,blank ZIP,,,,,,\n")
     rows = mt.read_lists(tmp_path)
-    assert [r.source for r in rows] == ["network", "mail_drop", "mail_drop", "network", "network"]
+    assert [r.match for r in rows] == ["building", "suite", "building"]
+    assert (rows[0].list_kind, rows[0].dos_process_entities, rows[0].basis, rows[0].review_status) == (
+        "registered_agent", "56599", "top names", "unreviewed")
+    assert rows[2].city_state == "YONKERS NY" and rows[1].note == "Delta Management suite only"
 
 
-def test_a_network_row_is_counted_by_its_exact_address_not_the_building(tmp_path):
-    (tmp_path / "masked_addresses.csv").write_text("source,address,zip,kind\n")
-    (tmp_path / "masked_address_additions.csv").write_text(
-        "address,zip,city_state,note,source\n805 THIRD AVENUE 1100,,,suite,network\n805 THIRD AVENUE,10022,,building,mail_drop\n")
+def test_a_blank_match_means_building_and_any_other_value_stops_the_read(tmp_path):
+    import pytest
+    (tmp_path / "masked_addresses.csv").write_text(LIST_HEADER + "1 A ST,10001,,,,,,,,,,\n")
+    assert mt.read_lists(tmp_path)[0].origin == "masked_addresses.csv:building"
+    (tmp_path / "masked_addresses.csv").write_text(LIST_HEADER + "1 A ST,10001,,network,,,,,,,,\n")
+    with pytest.raises(ValueError, match="line 2"):
+        mt.read_lists(tmp_path)
+
+
+def test_a_suite_row_is_counted_by_its_exact_address_not_the_building(tmp_path):
+    (tmp_path / "masked_addresses.csv").write_text(
+        LIST_HEADER + "805 THIRD AVENUE 1100,,,suite,,suite,,,,,,\n805 THIRD AVENUE,10022,,building,,building,,,,,,\n")
     counts = [
         {"p": "805 THIRD AVENUE 1100", "nodes": 1, "names": 1, "portfolios": 1, "masked_nodes": 1},
         {"p": "805 THIRD", "nodes": 15, "names": 12, "portfolios": 1, "masked_nodes": 0},
@@ -104,9 +121,18 @@ def test_a_network_row_is_counted_by_its_exact_address_not_the_building(tmp_path
     by = {(r["address"]): r for r in rows}
     assert by["805 THIRD AVENUE 1100"]["graph_nodes"] == 1 and by["805 THIRD AVENUE 1100"]["masked_nodes"] == 1
     assert by["805 THIRD AVENUE"]["graph_nodes"] == 15 and by["805 THIRD AVENUE"]["masked_nodes"] == 0
+    assert by["805 THIRD AVENUE 1100"]["match"] == "suite" and by["805 THIRD AVENUE"]["match"] == "building"
     calls = {q: p for q, p in cypher.calls}
     assert calls[mt.GRAPH_COUNTS_EXACT.id] == {"ps": ["805 THIRD AVENUE 1100"]}
     assert calls[mt.GRAPH_COUNTS.id] == {"ps": ["805 THIRD"]}
+
+
+def test_the_list_evidence_columns_reach_the_review_file(tmp_path):
+    (tmp_path / "masked_addresses.csv").write_text(
+        LIST_HEADER + '28 LIBERTY ST,10005,,building,registered_agent,,"top names",56599,,dos_process,s,unreviewed\n')
+    row = mt.run_triage(mt.read_lists(tmp_path), _fake_sql([], []), _fake_cypher([], []))[0]
+    assert (row["match"], row["list_kind"], row["dos_process_entities"], row["basis"], row["review_status"]) == (
+        "building", "registered_agent", "56599", "top names", "unreviewed")
 
 
 def test_exact_queries_match_the_address_string_and_comma_only():

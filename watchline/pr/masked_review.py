@@ -9,7 +9,9 @@ For each row in the REVIEW and "REVIEW: possibly over-masked" buckets it:
 
 The status quo is always allowed (DO NOT MASK for a candidate, KEEP MASKED for a masked row). Over-masking costs more than
 under-masking, so MASK needs a hub pattern in HPD and UNMASK needs a one-operator pattern. Without a model or search the
-run still fills the HPD signals and returns UNSURE. A person checks every MASK and UNMASK; nothing here edits the lists.
+run still fills the HPD signals and returns UNSURE. A person checks every MASK and UNMASK; nothing here edits the list (scripts/apply_masked_decisions.py does that, after approval).
+
+A masked row whose list record shows 20 or more DOS process-address entities stays masked without a search or a model call.
 
 Read-only. The node functions are plain; `build_graph` wires the same nodes into a LangGraph graph.
 """
@@ -63,6 +65,7 @@ class Limits:
     operator_top_share: float = 0.6 # ... and the two most frequent officers on at least this share
     min_registrations: int = 10     # no change on fewer registrations than this
     name_searches: int = 3          # web searches on top names, after the one on the address
+    dos_keep_entities: int = 20     # a masked row whose list record shows this many DOS process-address entities stays masked
 
 
 # ---------- the SQL collector ----------
@@ -206,6 +209,36 @@ def gather_hits(tools: Search | None, queries: list[str]) -> list[dict[str, str]
     return hits
 
 
+# ---------- what the list already records ----------
+
+def list_count(row: dict[str, str], column: str) -> int:
+    """A count from a list column (blank, or with thousands separators, is read safely); 0 when there is none."""
+    digits = re.sub(r"[^\d]", "", str(row.get(column) or ""))
+    return int(digits) if digits else 0
+
+
+def list_record(row: dict[str, str]) -> str:
+    """One line for the prompt from the list columns of a row (blank for a candidate, which is not on the list)."""
+    parts = []
+    if row.get("match"):
+        parts.append(f"match={row['match']}")
+    if row.get("list_kind"):
+        parts.append(f"kind={row['list_kind']}")
+    if list_count(row, "dos_process_entities"):
+        parts.append(f"{list_count(row, 'dos_process_entities'):,} entities use it as their DOS process address")
+    if list_count(row, "hpd_agent_registrations"):
+        parts.append(f"{list_count(row, 'hpd_agent_registrations'):,} HPD registrations name it as an agent address")
+    if row.get("basis"):
+        parts.append(f"basis: {row['basis'][:200]}")
+    return "; ".join(parts)
+
+
+def dos_keeps_masked(row: dict[str, str], limits: Limits) -> bool:
+    """True for a masked row whose list record shows many entities using it as their DOS process address. That official
+    record is the strongest sign of a shared service address, so the row stays masked without a web search or a model call."""
+    return kind(row) == MASKED_BUCKET and list_count(row, "dos_process_entities") >= limits.dos_keep_entities
+
+
 # ---------- the decision ----------
 
 def kind(row: dict[str, str]) -> str:
@@ -231,6 +264,11 @@ company's own site, or an official or primary record), listed in "evidence"; wit
 DO NOT MASK leave the list as it is: give them when the HPD pattern and the snippets, directories included, point that way, and
 say in the reason how much of it rests on directory pages.
 
+The masked list may record, for the address, how many entities use it as their process address with the NY Department of State
+and how many HPD registrations name it as an agent address. Both are official records, not web leads: a high DOS count
+suggests a shared service address (registered agent or similar) and supports KEEP MASKED or MASK, and a low or missing count
+says little either way.
+
 Wording: hedge ("appears", "suggests", "in the records checked"). Never say that anyone is or is not connected. Do not use
 the words "own", "owns" or "owner of": say "owner on record", "registered as owner" or "listed as owner" instead. Do not use
 "unrelated" or "no connection"; say "no link found in the records checked".
@@ -247,6 +285,7 @@ def prompt(row: dict[str, str], sig: Signals, hits: list[dict[str, str]]) -> str
         f"Bucket: {row['bucket']}   Why flagged: {row.get('why', '')}",
         f"Allowed decisions: {allowed}",
         f"HPD: {sig.summary()}",
+        *([f"Masked list record: {list_record(row)}"] if list_record(row) else []),
         f"Most frequent officers/owners (registrations): {names(sig.top_officers)}",
         f"Most frequent agents (registrations): {names(sig.top_agents)}",
         "Web snippets:",
@@ -320,9 +359,13 @@ def build_nodes(deps: Deps) -> dict[str, Callable[[State], State]]:
 
     def search_web(state: State) -> State:
         row, sig = state["row"], state["signals"]
+        if dos_keeps_masked(row, deps.limits):
+            return {"hits": []}
         return {"hits": gather_hits(deps.tools, search_queries(row["address"], row.get("zip", ""), sig, deps.limits))}
 
     def decide(state: State) -> State:
+        if dos_keeps_masked(state["row"], deps.limits):
+            return {"answer": {}, "second": {}, "raw": ""}
         if deps.llm is None:
             return {"answer": {}, "raw": ""}
         try:
@@ -343,6 +386,11 @@ def build_nodes(deps: Deps) -> dict[str, Callable[[State], State]]:
             return {"answer": {"decision": "UNSURE", "reason": f"The model call failed ({type(e).__name__})."}}
 
     def guard_node(state: State) -> State:
+        if dos_keeps_masked(state["row"], deps.limits):
+            n = list_count(state["row"], "dos_process_entities")
+            return {"decision": "KEEP MASKED", "evidence": [],
+                    "reason": f"The masked list records {n:,} entities that use this address as their DOS process address, "
+                              f"an official record that points to a shared service address."}
         if deps.llm is None:
             return {"decision": "UNSURE", "reason": f"No model was configured; HPD signals only: {state['signals'].summary()}.", "evidence": []}
         which = kind(state["row"])

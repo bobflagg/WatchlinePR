@@ -5,6 +5,9 @@
 Takes the rows in the REVIEW and "REVIEW: possibly over-masked" buckets, reads who sits at each address in HPD, runs a few web
 searches, asks a model for a decision and keeps any MASK or UNMASK only when HPD and a cited web source back it (see
 watchline/pr/masked_review.py). Everything else is UNSURE or the status quo. A person should check every MASK and UNMASK.
+The list columns that the triage copies into the review file (kind, DOS process-address entities, HPD agent registrations,
+basis) go into the prompt as official records. A masked row with 20 or more DOS process-address entities stays masked
+(KEEP MASKED) without a search or a model call. Approved decisions are written to the list by apply_masked_decisions.py.
 Needs JUSTFIX_DATABASE_URL in .env; TAVILY_API_KEY and ANTHROPIC_API_KEY are optional (without them the run fills the HPD
 signals and answers UNSURE). The model comes from JUDGE_MODEL, or the report writer's default.
 
