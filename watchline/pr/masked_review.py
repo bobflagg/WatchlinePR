@@ -11,7 +11,7 @@ The status quo is always allowed (DO NOT MASK for a candidate, KEEP MASKED for a
 under-masking, so MASK needs a hub pattern in HPD and UNMASK needs a one-operator pattern. Without a model or search the
 run still fills the HPD signals and returns UNSURE. A person checks every MASK and UNMASK; nothing here edits the list (scripts/apply_masked_decisions.py does that, after approval).
 
-A masked row whose list record shows 1,000 or more DOS process-address entities stays masked without a search or a model call.
+1,000 or more DOS process-address entities settle a row without a search or a model call: a masked row stays masked, a proposed row becomes a MASK for a person to approve.
 
 Read-only. The node functions are plain; `build_graph` wires the same nodes into a LangGraph graph.
 """
@@ -233,10 +233,18 @@ def list_record(row: dict[str, str]) -> str:
     return "; ".join(parts)
 
 
+def dos_decision(row: dict[str, str], limits: Limits) -> str:
+    """The decision that the list's DOS count alone settles, or "". 1,000 or more entities using the address as their DOS
+    process address (an official record) points to a shared service address: a masked row stays masked, and a proposed row
+    becomes a MASK that a person still has to approve. Fewer is not enough, since one operator with a few hundred LLCs can use
+    its own office as the process address."""
+    if list_count(row, "dos_process_entities") < limits.dos_keep_entities:
+        return ""
+    return "KEEP MASKED" if kind(row) == MASKED_BUCKET else "MASK"
+
+
 def dos_keeps_masked(row: dict[str, str], limits: Limits) -> bool:
-    """True for a masked row whose list record shows many entities using it as their DOS process address. That official
-    record is the strongest sign of a shared service address, so the row stays masked without a web search or a model call."""
-    return kind(row) == MASKED_BUCKET and list_count(row, "dos_process_entities") >= limits.dos_keep_entities
+    return bool(dos_decision(row, limits))
 
 
 # ---------- the decision ----------
@@ -387,9 +395,10 @@ def build_nodes(deps: Deps) -> dict[str, Callable[[State], State]]:
 
     def guard_node(state: State) -> State:
         if dos_keeps_masked(state["row"], deps.limits):
-            n = list_count(state["row"], "dos_process_entities")
-            return {"decision": "KEEP MASKED", "evidence": [],
-                    "reason": f"The masked list records {n:,} entities that use this address as their DOS process address, "
+            n, d = list_count(state["row"], "dos_process_entities"), dos_decision(state["row"], deps.limits)
+            where = "The masked list records" if d == "KEEP MASKED" else "The DOS records show"
+            return {"decision": d, "evidence": [],
+                    "reason": f"{where} {n:,} entities that use this address as their DOS process address, "
                               f"an official record that points to a shared service address."}
         if deps.llm is None:
             return {"decision": "UNSURE", "reason": f"No model was configured; HPD signals only: {state['signals'].summary()}.", "evidence": []}

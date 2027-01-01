@@ -12,6 +12,8 @@ Options:
   --min-buildings N   candidate scan: addresses with at least N HPD buildings (default 10)
   --min-surnames N    candidate scan: at least N officer/owner surnames (default 20)
   --extra "ADDRESS|ZIP"   add an address to the review (repeatable)
+  --propose           treat the rows of the list as proposals, not masks in force (a staging list for a rebuild): they get the
+                             strict candidate rules, and a MASK needs evidence
   --keep-decisions OLD.csv   copy decision and reason columns from an earlier output
   --skip-decided REVIEWED.csv   leave out addresses that already have a settled decision there (UNSURE and blank
                              do not count), e.g. masked_addresses_reviewed.csv
@@ -46,6 +48,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--min-buildings", type=int, default=10)
     ap.add_argument("--min-surnames", type=int, default=20)
     ap.add_argument("--extra", action="append", default=[])
+    ap.add_argument("--propose", action="store_true")
     ap.add_argument("--keep-decisions", type=Path)
     ap.add_argument("--skip-decided", type=Path)
     args = ap.parse_args(argv)
@@ -59,7 +62,7 @@ def main(argv: list[str]) -> int:
     run_sql = connect.postgres_runner("JUSTFIX_DATABASE_URL")
     run_cypher = connect.neo4j_runner()
     try:
-        rows = run_triage(read_lists(args.data_dir), run_sql, run_cypher, min_buildings=args.min_buildings,
+        rows = run_triage(read_lists(args.data_dir, as_candidates=args.propose), run_sql, run_cypher, min_buildings=args.min_buildings,
                           min_surnames=args.min_surnames, extras=extras)
     finally:
         for run in (run_sql, run_cypher):

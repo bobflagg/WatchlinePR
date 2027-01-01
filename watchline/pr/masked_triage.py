@@ -223,16 +223,17 @@ class Row:
 MATCH_VALUES = ("", "building", "suite")
 
 
-def read_lists(data_dir: Path) -> list[Row]:
+def read_lists(data_dir: Path, *, as_candidates: bool = False) -> list[Row]:
     """Read data_dir/masked_addresses.csv, the one list. A `match` other than building, suite or blank stops the run,
-    as it does in the build."""
+    as it does in the build. With as_candidates the rows are proposals (a staging list for a rebuild), not masks in force:
+    they get the strict candidate rules instead of the keep-what-is-there ones."""
     rows: list[Row] = []
     with (data_dir / "masked_addresses.csv").open(newline="", encoding="utf-8") as f:
         for n, r in enumerate(csv.DictReader(f), start=2):
             match = (r.get("match") or "").strip().lower()
             if match not in MATCH_VALUES:
                 raise ValueError(f"masked_addresses.csv line {n}: match must be building or suite, got {match!r}")
-            rows.append(Row("existing", f"masked_addresses.csv:{match or 'building'}", r["address"], r.get("zip", ""),
+            rows.append(Row("candidate" if as_candidates else "existing", f"masked_addresses.csv:{match or 'building'}", r["address"], r.get("zip", ""),
                             r.get("city_state", ""), r.get("note", ""), match, r.get("kind", ""),
                             r.get("dos_process_entities", ""), r.get("hpd_agent_registrations", ""), r.get("basis", ""),
                             r.get("review_status", "")))

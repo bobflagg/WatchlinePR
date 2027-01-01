@@ -249,3 +249,13 @@ def test_write_csv_uses_the_fixed_column_order(tmp_path):
     out = tmp_path / "out.csv"
     mt.write_csv([row], out)
     assert out.read_text().splitlines()[0].split(",")[:3] == ["bucket", "why", "status"]
+
+
+def test_proposed_rows_get_candidate_status_and_the_strict_rules(tmp_path):
+    rows = mt.read_lists(_lists(tmp_path), as_candidates=True)
+    assert all(r.status == "candidate" for r in rows) and rows[1].origin == "masked_addresses.csv:building"
+    counts = [{"p": "50 WEST 17", "nodes": 35, "names": 35, "portfolios": 1, "masked_nodes": 0}]
+    out = mt.run_triage(rows, _fake_sql([], []), _fake_cypher(counts, [{"p": "50 WEST 17", "nodes": 35, "groups": 35}]))
+    by = {r["address"]: r for r in out}
+    assert by["50 WEST 17TH ST"]["status"] == "candidate"
+    assert by["50 WEST 17TH ST"]["bucket"] in ("REVIEW", "HOLD (one operator?)")    # no HPD surnames: never AUTO MASK

@@ -370,9 +370,11 @@ def test_a_few_hundred_dos_entities_are_not_enough_to_skip_the_review():
     assert not mr.dos_keeps_masked(r, mr.Limits()) and mr.dos_keeps_masked({**r, "dos_process_entities": "1000"}, mr.Limits())
 
 
-def test_a_candidate_is_never_kept_by_the_dos_rule():
-    r = row(dos_process_entities="93464")          # a candidate row: not on the list, so the columns mean nothing here
-    assert not mr.dos_keeps_masked(r, mr.Limits())
+def test_a_proposed_row_with_many_dos_entities_becomes_a_mask_for_a_person_to_approve():
+    state = mr.review_row(row(dos_process_entities="93464"), mr.Deps(HUB, FakeTools(), None))
+    assert state["decision"] == "MASK" and "93,464 entities" in state["reason"] and "DOS records show" in state["reason"]
+    assert mr.dos_decision(row(dos_process_entities="999"), mr.Limits()) == ""
+    assert mr.dos_decision(row(), mr.Limits()) == ""                       # a row from the HPD scan has no DOS column
 
 
 def test_min_nodes_skips_rows_with_few_landlord_nodes(tmp_path):
