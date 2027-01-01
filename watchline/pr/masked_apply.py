@@ -145,7 +145,7 @@ def plan(list_rows: list[dict[str, str]], reviewed: list[dict[str, str]], *, dat
                                        "hpd_agent_registrations", "sources", "snapshot_id", "review_status")}
                 new.update({k: v for k, v in (seeds.get(identity(rev)) or {}).items() if k in new})
                 evidence = _short(rev.get("evidence", ""), 300)
-                new.update(address=addr.strip().upper(), zip=(zip_code or "").strip()[:5], city_state=(rev.get("city_state") or "").strip(),
+                new.update(address=" ".join(addr.upper().split()), zip=(zip_code or "").strip()[:5], city_state=(rev.get("city_state") or "").strip(),
                            match=(rev.get("match") or new["match"] or "building").strip() or "building", note=_short(rev.get("reason", "")),
                            kind=(rev.get("list_kind") or new["kind"] or "unknown"))
                 if evidence:
