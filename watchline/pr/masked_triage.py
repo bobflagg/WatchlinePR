@@ -255,7 +255,7 @@ def classify(status: str, nodes: int, portfolios: int, masked: int, groups: int 
     unmasked = nodes - masked
     surnames = f", {officers} officer surnames" if officers is not None else ""
     if status == "existing" or state == "masked":
-        if state == "partly masked" and unmasked >= t.partly_unmasked:
+        if state in ("partly masked", "unmasked") and unmasked >= t.partly_unmasked and status == "existing":
             return ("REVIEW: partly masked",
                     f"{unmasked} of {nodes} nodes at this address are not masked (spelling or ZIP variants missing?)", indep)
         if indep >= t.keep_groups:

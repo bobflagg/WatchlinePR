@@ -268,3 +268,10 @@ def test_skip_decided_matches_spelling_variants_of_the_same_building(tmp_path):
             {"address": "10 BANK ST", "zip": "10606"}, {"address": "10 BANK STREET", "zip": ""}, {"address": "5 A ST", "zip": "10001"}]
     kept, dropped = mt.skip_decided(rows, prev)
     assert dropped == 2 and [(r["address"], r["zip"]) for r in kept] == [("1360 EAST 14TH", "11229"), ("10 BANK ST", "10606"), ("5 A ST", "10001")]
+
+
+def test_a_listed_row_that_masks_none_of_its_nodes_is_flagged_not_kept():
+    bucket, why, _ = classify("existing", nodes=242, portfolios=240, masked=0, groups=None, officers=251)
+    assert bucket == "REVIEW: partly masked" and "242 of 242 nodes" in why
+    assert classify("existing", nodes=2, portfolios=2, masked=0, groups=None, officers=5)[0] in ("REVIEW: possibly over-masked", "KEEP MASKED")
+    assert classify("candidate", nodes=40, portfolios=1, masked=0, groups=40, officers=50)[0] == "AUTO MASK (strict)"
