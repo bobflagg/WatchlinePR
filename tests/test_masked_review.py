@@ -364,6 +364,23 @@ def test_few_dos_entities_leave_the_normal_review_and_reach_the_prompt():
     assert "DOS" in mr.SYSTEM
 
 
+def test_a_few_hundred_dos_entities_are_not_enough_to_skip_the_review():
+    # one operator with hundreds of LLCs can use its own office as the process address, so the count alone is not enough
+    r = row(bucket=mr.MASKED_BUCKET, status="existing", dos_process_entities="350")
+    assert not mr.dos_keeps_masked(r, mr.Limits()) and mr.dos_keeps_masked({**r, "dos_process_entities": "1000"}, mr.Limits())
+
+
 def test_a_candidate_is_never_kept_by_the_dos_rule():
     r = row(dos_process_entities="93464")          # a candidate row: not on the list, so the columns mean nothing here
     assert not mr.dos_keeps_masked(r, mr.Limits())
+
+
+def test_min_nodes_skips_rows_with_few_landlord_nodes(tmp_path):
+    src, out = tmp_path / "in.csv", tmp_path / "out.csv"
+    src.write_text("bucket,address,zip,graph_nodes,decision,reason\n"
+                   f"{mr.MASKED_BUCKET},1 A ST,10001,2,,\n{mr.MASKED_BUCKET},2 B ST,10002,8,,\n")
+    fake = lambda r: {"decision": "KEEP MASKED", "reason": "ok", "signals": mr.Signals(), "evidence": []}   # noqa: E731
+    counts = mr.review_file(src, out, mr.Deps(None), min_nodes=6, runner=fake)
+    assert counts == {"KEEP MASKED": 1}
+    rows = list(__import__("csv").DictReader(out.open()))
+    assert [r["decision"] for r in rows] == ["", "KEEP MASKED"]

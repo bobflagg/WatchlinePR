@@ -11,7 +11,7 @@ The status quo is always allowed (DO NOT MASK for a candidate, KEEP MASKED for a
 under-masking, so MASK needs a hub pattern in HPD and UNMASK needs a one-operator pattern. Without a model or search the
 run still fills the HPD signals and returns UNSURE. A person checks every MASK and UNMASK; nothing here edits the list (scripts/apply_masked_decisions.py does that, after approval).
 
-A masked row whose list record shows 20 or more DOS process-address entities stays masked without a search or a model call.
+A masked row whose list record shows 1,000 or more DOS process-address entities stays masked without a search or a model call.
 
 Read-only. The node functions are plain; `build_graph` wires the same nodes into a LangGraph graph.
 """
@@ -65,7 +65,7 @@ class Limits:
     operator_top_share: float = 0.6 # ... and the two most frequent officers on at least this share
     min_registrations: int = 10     # no change on fewer registrations than this
     name_searches: int = 3          # web searches on top names, after the one on the address
-    dos_keep_entities: int = 20     # a masked row whose list record shows this many DOS process-address entities stays masked
+    dos_keep_entities: int = 1000    # a masked row whose list record shows this many DOS process-address entities stays masked
 
 
 # ---------- the SQL collector ----------
@@ -461,7 +461,7 @@ def bucket_tally(src: Path) -> dict[str, int]:
 
 
 def review_file(src: Path, out: Path, deps: Deps, *, only: str | None = None, limit: int | None = None,
-                buckets: tuple[str, ...] = DEFAULT_BUCKETS,
+                buckets: tuple[str, ...] = DEFAULT_BUCKETS, min_nodes: int = 0,
                 skip_done: bool = True, runner: Callable[[dict[str, str]], State] | None = None,
                 progress: Callable[[str], None] = lambda _: None) -> dict[str, int]:
     """Review the rows of `buckets` (default: the two REVIEW buckets) and write the whole file, with the extra columns, to `out`."""
@@ -476,6 +476,8 @@ def review_file(src: Path, out: Path, deps: Deps, *, only: str | None = None, li
     done = 0
     for row in rows:
         if row.get("bucket") not in buckets or (only and only.lower() not in row["address"].lower()):
+            continue
+        if int(row.get("graph_nodes") or 0) < min_nodes:
             continue
         if skip_done and row.get("decision"):
             continue

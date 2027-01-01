@@ -6,7 +6,7 @@ Takes the rows in the REVIEW and "REVIEW: possibly over-masked" buckets, reads w
 searches, asks a model for a decision and keeps any MASK or UNMASK only when HPD and a cited web source back it (see
 watchline/pr/masked_review.py). Everything else is UNSURE or the status quo. A person should check every MASK and UNMASK.
 The list columns that the triage copies into the review file (kind, DOS process-address entities, HPD agent registrations,
-basis) go into the prompt as official records. A masked row with 20 or more DOS process-address entities stays masked
+basis) go into the prompt as official records. A masked row with 1,000 or more DOS process-address entities stays masked
 (KEEP MASKED) without a search or a model call. Approved decisions are written to the list by apply_masked_decisions.py.
 Needs JUSTFIX_DATABASE_URL in .env; TAVILY_API_KEY and ANTHROPIC_API_KEY are optional (without them the run fills the HPD
 signals and answers UNSURE). The model comes from JUDGE_MODEL, or the report writer's default.
@@ -14,6 +14,7 @@ signals and answers UNSURE). The model comes from JUDGE_MODEL, or the report wri
 Options:
   --bucket NAME    review this bucket instead of the two REVIEW ones (repeatable); for calibration on rows whose answer is
                    known, e.g. --bucket "REVIEW: partly masked" --bucket "HOLD (one operator?)"
+  --min-nodes N    only rows with at least N landlord nodes in the graph (few nodes means little effect either way)
   --address TEXT   only rows whose address contains TEXT
   --limit N        stop after N rows
   --redo           also redo rows that already have a decision
@@ -42,6 +43,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--in", dest="src", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--bucket", action="append", choices=BUCKETS)
+    ap.add_argument("--min-nodes", type=int, default=0)
     ap.add_argument("--address")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--redo", action="store_true")
@@ -57,7 +59,7 @@ def main(argv: list[str]) -> int:
         llm = claude_llm(model_name(os.environ.get("JUDGE_MODEL")), 1500)
     print(f"web search: {'on' if tools else 'off'}; model: {'on' if llm else 'off'}")
     try:
-        counts = review_file(args.src, args.out, Deps(run_sql, tools, llm), only=args.address, limit=args.limit, buckets=buckets,
+        counts = review_file(args.src, args.out, Deps(run_sql, tools, llm), only=args.address, limit=args.limit, buckets=buckets, min_nodes=args.min_nodes,
                              skip_done=not args.redo, progress=print)
     finally:
         getattr(run_sql, "close", lambda: None)()
